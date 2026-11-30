@@ -1,0 +1,112 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222875321
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222875321
+Order Summary
+Completed
+
+Branch
+
+Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 08:23 PM
+
+Updated At
+
+2026/11/18, 09:07 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 75.2
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98991761	Maple Sriracha Burger - ميبل سيراتشا برجر	Maple Sriracha Burger - ميبل سيراتشا برجر	1	34 SAR	34 SAR	
+
+98991758	Combo Crunchy Maple Serracha XL - كومبو كرنشي ميبل سيراتشا اكس لارج	Combo Crunchy Maple Serracha XL - كومبو كرنشي ميبل سيراتشا اكس لارج	1	40.2 SAR	40.2 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1447683	Choose the drink - اختر المشروب	7810551	7 Up - سفن اب	1	0 SAR	0 SAR	
+
+98991756	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+Print

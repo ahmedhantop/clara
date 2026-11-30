@@ -1,0 +1,110 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221505743
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221505743
+Order Summary
+Completed
+
+Branch
+
+Chinken It - Taif - Al Wessam
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 02:56 PM
+
+Updated At
+
+2026/11/15, 03:42 PM
+
+Payment Summary
+
+Items Qty
+
+4
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 101
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98296870	Maple Sriracha Burger - ميبل سيراتشا برجر	Maple Sriracha Burger - ميبل سيراتشا برجر	1	34 SAR	34 SAR	
+
+98296869	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98296868	Nashville Mozzarella - موزاريلا ناشفل	Nashville Mozzarella - موزاريلا ناشفل	1	32 SAR	32 SAR	
+
+98296867	Nashville Strips - ستربس ناشفل	Nashville Strips - ستربس ناشفل	1	34 SAR	34 SAR	
+Print

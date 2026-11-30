@@ -1,0 +1,99 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Cuisines
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Cuisines
+Search Restaurant
+ID	English Name	Arabic Name	Image	Restaurant	Created At	Actions
+87026	Burger	برجر	
+	Beefo	2026/04/22, 10:00 AM	
+
+87018	Fried Chicken	دجاج مقلي	
+	Chicken It	2026/04/22, 09:44 AM	
+
+87017	Burger	برجر	
+	Chicken It	2026/04/22, 09:44 AM	
+
+87016	American	أمريكي	
+	Chicken It	2026/04/22, 09:44 AM	
+
+86947	Fast Food	مأكولات سريعة	
+	Beefo	2026/04/21, 03:08 PM	
+
+86879	Fast Food	مأكولات سريعة	
+	Chicken It	2026/04/21, 12:11 PM	
+
+86770	Burger	برجر	
+	Burger Diwany	2026/04/20, 01:55 PM	
+
+86755	Fast Food	مأكولات سريعة	
+	Burger Diwany	2026/04/20, 01:30 PM	
+
+
+1-8
+50
+Previous
+Next

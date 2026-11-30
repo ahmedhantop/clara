@@ -1,0 +1,124 @@
+
+-----parsed-----
+[
+ {
+  "id": "1468778415",
+  "store": "hungerstation",
+  "raw": [
+   "ACCEPTED",
+   "1468778415 | Today, 16:11",
+   "BEEFO",
+   "",
+   "SAR 63.99"
+  ],
+  "columns": {
+   "Status": "ACCEPTED",
+   "Order ID": "1468778415 | Today, 16:11",
+   "Restaurant name": "BEEFO",
+   "Issues": "",
+   "Subtotal": "SAR 63.99"
+  },
+  "status": "ACCEPTED",
+  "amount": 63.99,
+  "when": "",
+  "restaurant": "BEEFO",
+  "branch": "",
+  "customer_name": ""
+ },
+ {
+  "id": "1245556836",
+  "store": "hungerstation",
+  "raw": [
+   "RIDER NEAR PICKUP",
+   "1245556836 | Today, 16:06",
+   "Chicken It",
+   "",
+   "SAR 45.00"
+  ],
+  "columns": {
+   "Status": "RIDER NEAR PICKUP",
+   "Order ID": "1245556836 | Today, 16:06",
+   "Restaurant name": "Chicken It",
+   "Issues": "",
+   "Subtotal": "SAR 45.00"
+  },
+  "status": "RIDER NEAR PICKUP",
+  "amount": 45.0,
+  "when": "",
+  "restaurant": "Chicken It",
+  "branch": "",
+  "customer_name": ""
+ },
+ {
+  "id": "1992026692",
+  "store": "hungerstation",
+  "raw": [
+   "RIDER NEAR PICKUP",
+   "1992026692 | Today, 16:02",
+   "BEEFO",
+   "",
+   "SAR 88.99"
+  ],
+  "columns": {
+   "Status": "RIDER NEAR PICKUP",
+   "Order ID": "1992026692 | Today, 16:02",
+   "Restaurant name": "BEEFO",
+   "Issues": "",
+   "Subtotal": "SAR 88.99"
+  },
+  "status": "RIDER NEAR PICKUP",
+  "amount": 88.99,
+  "when": "",
+  "restaurant": "BEEFO",
+  "branch": "",
+  "customer_name": ""
+ },
+ {
+  "id": "1616719599",
+  "store": "hungerstation",
+  "raw": [
+   "PICKED UP",
+   "1616719599 | Today, 15:56",
+   "BEEFO",
+   "",
+   "SAR 94.50"
+  ],
+  "columns": {
+   "Status": "PICKED UP",
+   "Order ID": "1616719599 | Today, 15:56",
+   "Restaurant name": "BEEFO",
+   "Issues": "",
+   "Subtotal": "SAR 94.50"
+  },
+  "status": "PICKED UP",
+  "amount": 94.5,
+  "when": "",
+  "restaurant": "BEEFO",
+  "branch": "",
+  "customer_name": ""
+ },
+ {
+  "id": "1279617202",
+  "store": "hungerstation",
+  "raw": [
+   "PREPARED",
+   "1279617202 | Today, 15:53",
+   "Burger Diwany",
+   "",
+   "SAR 83.00"
+  ],
+  "columns": {
+   "Status": "PREPARED",
+   "Order ID": "1279617202 | Today, 15:53",
+   "Restaurant name": "Burger Diwany",
+   "Issues": "",
+   "Subtotal": "SAR 83.00"
+  },
+  "status": "PREPARED",
+  "amount": 83.0,
+  "when": "",
+  "restaurant": "Burger Diwany",
+  "branch": "",
+  "customer_name": ""
+ }
+]

@@ -1,0 +1,118 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Orders Receiving
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders Receiving
+
+New Orders
+
+You don't have any new orders
+
+In Kitchen
+
+#226250727
+
+Items
+
+x2
+
+Time
+
+19 minutes ago
+
+Total
+
+SAR 221.4
+
+Ready
+
+Ready To Pickup
+
+You don't have any Ready orders
+
+In Delivery
+
+#226252442
+
+Items
+
+x1
+
+Time
+
+15 minutes ago
+
+Total
+
+SAR 70
+-----parsed-----
+[
+ {
+  "label": "Total",
+  "value": "SAR 221.4",
+  "change": ""
+ }
+]

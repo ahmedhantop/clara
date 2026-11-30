@@ -1,0 +1,182 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Toppings
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Toppings
+Search Restaurant
+Create New Topping
+ID	English Name	Arabic Name	Minimum Quantity	Maximum Quantity	Restaurant	Actions
+2702512	Choose Your Flavor	اختر نكهتك	1	1	Chicken It	
+
+2408520	Choice	اختر	2	2	Burger Diwany	
+
+2397047	Choose	اختر	1	1	Burger Diwany	
+
+2397046	Choose	اختر	2	2	Burger Diwany	
+
+2315621	Select Your Drink	اختر المشروب	1	1	Beefo	
+
+2315620	Potato	البطاط	1	1	Beefo	
+
+2315619	Burger Selection	اختيارك من البرجر	1	1	Beefo	
+
+2070538	Choose	اختر	1	1	Burger Diwany	
+
+2070392	Choose Your Sauce	اختر الصوص	1	1	Burger Diwany	
+
+2070390	Bites	بايتس	1	1	Burger Diwany	
+
+2070179	Burger	البرجر	1	1	Burger Diwany	
+
+1977444	1 SR Product	صنف الريال	1	1	Chicken It	
+
+1977443	Choose Your Sandwiches	أختر الساندوتشات	3	3	Chicken It	
+
+1587265	Choose Your 5 SAR Item	اختر منتج الـ5 ريال الخاص بك	1	1	Chicken It	
+
+1587264	Choose Your Shrimp	اختر شرمب	1	1	Chicken It	
+
+1587263	Choose Your Red Sea Balls	اختر ريد سي بولز	1	1	Beefo	
+
+1587262	Choose Your 5 SAR Item	اختر منتج الـ5 ريال الخاص بك	1	1	Beefo	
+
+1587260	Choose Your 5 SAR Item	اختر منتج الـ5 ريال الخاص بك	1	1	Burger Diwany	
+
+1587259	Choose Your Diwaniyah Shrimp	اختر شرمب الديوانية	1	1	Burger Diwany	
+
+1470245	Choose Your Type Of Sause	اختر نوع الصوص الخاص بك	1	1	Chicken It	
+
+1470244	Choose Your Type Of Drink	اختر نوع المشروب الخاص بك	1	1	Chicken It	
+
+1470243	Choose Your Type Of Burger	اختر نوع البرجر الخاص بك	2	2	Chicken It	
+
+1470242	Choose Your Type Of Dessert	اختر نوع الحلا الخاص بك	1	1	Chicken It	
+
+1470241	Choose Your Type Of Fries	اختر نوع البطاطس الخاصة بك	1	1	Chicken It	
+
+1459033	Add	أضف	0	3	Burger Diwany	
+
+1459032	Add	أضف	0	3	Beefo	
+
+1458733	Add	أضف	0	3	Chicken It	
+
+1453878	Choose a drink with your meal	اختر مشروب وجبتك	1	1	Beefo	
+
+1447683	Choose the drink	اختر المشروب	1	1	Chicken It	
+
+1444926	Fries	البطاطس	1	1	Chicken It	
+
+1444925	Fire it	فاير ات	2	2	Chicken It	
+
+1444042	Choose	اختر	1	1	Burger Diwany	
+
+1443971	Fries	البطاطس	1	1	Burger Diwany	
+
+1443970	Choose burger	اختر البرجر	1	1	Burger Diwany	
+
+1443969	Fries	البطاطس	2	2	Burger Diwany	
+
+1443909	Choose burger	اختر البرجر	2	2	Burger Diwany	
+
+1443507	Fries	بطاطس	1	1	Beefo	
+
+1443506	Choose Your Drinks	اختر المشروبات	1	1	Beefo	
+
+1443034	2 Matilda Cakes	2 ماتيلدا كيك	2	2	Beefo	
+
+1443033	Choose the meat	اختر اللحم	1	1	Beefo	
+
+1442867	Choose the chicken	اختر الدجاج	1	1	Beefo	
+
+1442485	Sauce	الصوص	1	1	Beefo	
+
+1442190	Options	اختيارات	2	2	Beefo	
+
+1441573	Choose	اختر	1	1	Burger Diwany	
+
+1441572	type	اختر البرجر	2	2	Burger Diwany	
+
+1441444	Fries	بطاطس	1	1	Beefo	
+
+1411025	Add	أضف	0	3	Beefo	
+
+1410999	Options	اختيارات	1	1	Beefo	
+
+1410915	Options	اختيارات	2	2	Beefo	
+
+1410914	Options	اختيارات	2	2	Beefo	
+
+1410913	Drink Choices	اختيارات المشروب	4	4	Beefo	
+
+1410746	Sauce	الصوص	1	1	Chicken It	
+
+1407200	Choose	اختر	2	2	Burger Diwany	
+
+
+1-53
+100
+Previous
+Next

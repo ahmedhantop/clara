@@ -1,0 +1,120 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222831209
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222831209
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 06:50 PM
+
+Updated At
+
+2026/11/18, 07:09 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 80
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98969374	Red Sea Balls - ريد سي بولز	Red Sea Balls - ريد سي بولز	1	24 SAR	24 SAR	
+
+98969373	Super Beefo Offer - عرض سوبر بيفو	Super Beefo Offer - عرض سوبر بيفو	1	55 SAR	55 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1443507	Fries - بطاطس	7791090	Beefo Fries - بيفو فرايز	1	0 SAR	0 SAR	
+
+1410914	Options - اختيارات	7790187	Crunchy Chicken - دجاج كرنشي	1	0 SAR	0 SAR	
+
+1410914	Options - اختيارات	7783813	Double Beefo Burger - دبل بيفو	1	0 SAR	0 SAR	
+
+1442190	Options - اختيارات	7783788	Original Sauce - اورجينال صوص	1	0 SAR	0 SAR	
+
+1442190	Options - اختيارات	7783789	Marjan Sauce - المرجان صوص	1	0 SAR	0 SAR	
+
+98969372	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+Print

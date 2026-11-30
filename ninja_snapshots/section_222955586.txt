@@ -1,0 +1,112 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222955586
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222955586
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - Al Safa
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 11:22 PM
+
+Updated At
+
+2026/11/18, 11:30 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 46
+
+Items
+order_note
+
+الرجاء تكون حاره وفرش
+
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99037889	Pepsi - بيبسي	Pepsi - بيبسي	1	6 SAR	6 SAR	
+
+99037887	Cheese Fries - بطاطس بالجبن	Cheese Fries - بطاطس بالجبن	1	16 SAR	16 SAR	
+
+99037886	Red Sea Balls - ريد سي بولز	Red Sea Balls - ريد سي بولز	1	24 SAR	24 SAR	
+Print

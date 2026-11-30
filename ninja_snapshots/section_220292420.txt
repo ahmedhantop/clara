@@ -1,0 +1,113 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #220292420
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+220292420
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/12, 04:21 PM
+
+Updated At
+
+2026/11/12, 04:37 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 30
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+97630964	Truffle Beef Burger - ترافل بيف برجر	Truffle Beef Burger - ترافل بيف برجر	1	29 SAR	29 SAR	
+
+97630959	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

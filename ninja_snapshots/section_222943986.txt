@@ -1,0 +1,111 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222943986
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222943986
+Order Summary
+In Kitchen
+
+Branch
+
+Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 10:53 PM
+
+Updated At
+
+2026/11/18, 10:53 PM
+
+Payment Summary
+
+Items Qty
+
+4
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 141
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99031288	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+99031287	Nashville Mozzarella - موزاريلا ناشفل	Nashville Mozzarella - موزاريلا ناشفل	2	32 SAR	64 SAR	
+
+99031286	Cheese Sauce - صوص جبن	Cheese Sauce - صوص جبن	2	4 SAR	8 SAR	
+
+99031285	Nashville Strips - ستربس ناشفل	Nashville Strips - ستربس ناشفل	2	34 SAR	68 SAR	
+Ready
+Print

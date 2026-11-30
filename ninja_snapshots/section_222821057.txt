@@ -1,0 +1,110 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222821057
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222821057
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 06:28 PM
+
+Updated At
+
+2026/11/18, 06:51 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 55
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98964546	Diwaniya Box - ديوانية بوكس	Diwaniya Box - ديوانية بوكس	1	54 SAR	54 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441573	Choose - اختر	7785815	Mix (1 Chicken+1 Beef) - ميكس (١ دجاج +١ لحم )	1	0 SAR	0 SAR	
+
+98964545	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+Print

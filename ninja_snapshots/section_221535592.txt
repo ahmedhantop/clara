@@ -1,0 +1,116 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221535592
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221535592
+Order Summary
+In Delivery
+
+Branch
+
+Chinken It - Jeddah - Al Safa (Cloud Inside Beefo)
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 04:24 PM
+
+Updated At
+
+2026/11/15, 04:40 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 78
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98311211	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98311210	Nashville Crunchy Combo - كومبو ناشفيل كرنشي	Nashville Crunchy Combo - كومبو ناشفيل كرنشي	1	42 SAR	42 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1470245	Choose Your Type Of Sause - اختر نوع الصوص الخاص بك	7940781	Garlic Parmesan Sauce - صوص ثوم بارميزان	1	0 SAR	0 SAR	
+
+1470244	Choose Your Type Of Drink - اختر نوع المشروب الخاص بك	7940782	Pepsi - بيبسي	1	0 SAR	0 SAR	
+
+1444926	Fries - البطاطس	7797913	Chicken it fries - تشكن ات فرايز	1	0 SAR	0 SAR	
+
+98311208	Matilda Cake - كيك ماتيلدا	Matilda Cake - كيك ماتيلدا	1	35 SAR	35 SAR	
+Print

@@ -1,0 +1,121 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221355892
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221355892
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 01:24 AM
+
+Updated At
+
+2026/11/15, 01:46 AM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 90
+
+Items
+order_note
+
+صوص البرجر جبن فقط
+
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98216513	Diwaniya Box - ديوانية بوكس	Diwaniya Box - ديوانية بوكس	1	54 SAR	54 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441573	Choose - اختر	7785815	Mix (1 Chicken+1 Beef) - ميكس (١ دجاج +١ لحم )	1	0 SAR	0 SAR	
+
+98216512	Beef Burger - برجر لحم	Beef Burger - برجر لحم	1	36 SAR	36 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

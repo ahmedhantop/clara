@@ -1,0 +1,112 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222918047
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222918047
+Order Summary
+In Delivery
+
+Branch
+
+Beefo -Taif - Aljal (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 09:53 PM
+
+Updated At
+
+2026/11/18, 10:15 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 42
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99016021	Double Beefo Meal - دبل بيفو ميل	Double Beefo Meal - دبل بيفو ميل	1	42 SAR	42 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1410999	Options - اختيارات	7620650	Original Sauce - اورجينال صوص	1	0 SAR	0 SAR	
+
+1441444	Fries - بطاطس	7776438	Beefo Fries - بيفو فرايز	1	0 SAR	0 SAR	
+
+1453878	Choose a drink with your meal - اختر مشروب وجبتك	7849292	Pepsi - بيبسي	1	0 SAR	0 SAR	
+Print

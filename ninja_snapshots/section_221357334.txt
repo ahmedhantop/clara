@@ -1,0 +1,119 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221357334
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221357334
+Order Summary
+Ready To Pickup
+
+Branch
+
+Beefo - Jeddah - Al Safa
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 01:31 AM
+
+Updated At
+
+2026/11/15, 01:40 AM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 37.95
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98217276	Crunchy Combo - كومبو كرانشي	Crunchy Combo - كومبو كرانشي	1	37.95 SAR	37.95 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441444	Fries - بطاطس	7776438	Beefo Fries - بيفو فرايز	1	0 SAR	0 SAR	
+
+1453878	Choose a drink with your meal - اختر مشروب وجبتك	7849293	Pepsi Diet - بيبسي دايت	1	0 SAR	0 SAR	
+
+1410999	Options - اختيارات	7620650	Original Sauce - اورجينال صوص	1	0 SAR	0 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

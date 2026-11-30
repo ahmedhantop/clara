@@ -1,0 +1,12 @@
+2026/10/30-00:15:28.707 18b28 Reusing MANIFEST /Users/ahmed/ChromeDebugProfile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/10/30-00:15:28.708 18b28 Recovering log #7
+2026/10/30-00:15:28.710 18b28 Reusing old log /Users/ahmed/ChromeDebugProfile/Default/Local Storage/leveldb/000007.log 
+2026/10/30-00:20:11.686 18b2d Level-0 table #11: started
+2026/10/30-00:20:11.694 18b2d Level-0 table #11: 65296 bytes OK
+2026/10/30-00:20:11.704 18b2d Delete type=0 #7
+2026/10/30-00:26:08.527 18b2d Level-0 table #13: started
+2026/10/30-00:26:08.533 18b2d Level-0 table #13: 46326 bytes OK
+2026/10/30-00:26:08.548 18b2d Delete type=0 #10
+2026/10/30-00:35:08.578 18b2d Level-0 table #15: started
+2026/10/30-00:35:08.584 18b2d Level-0 table #15: 44728 bytes OK
+2026/10/30-00:35:08.592 18b2d Delete type=0 #12

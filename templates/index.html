@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Store Orders Dashboard</title>
+    <!-- Link to isolated CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <h1>Store Orders Dashboard</h1>
+    <div class="filter-bar" id="store-filter">
+    <button data-store="all" class="active">All <span class="fcount">0</span></button>
+    <button data-store="keeta">Keeta <span class="fcount">0</span></button>
+    <button data-store="hungerstation">HungerStation <span class="fcount">0</span></button>
+    <button data-store="jahez">Jahez <span class="fcount">0</span></button>
+    <button data-store="ninja">Ninja <span class="fcount">0</span></button>
+</div>
+    <!-- TOP SECTION: Summary Cards with Links and Logos -->
+    <h2>Summary Overview</h2>
+    <div class="summary-grid">
+        <a href="https://merchant.mykeeta.com/m/web/mach/b_pc_order_history_list" target="_blank" class="summary-card-link">
+            <div class="summary-card">
+                <img src="/static/images/keeta.png" alt="Keeta" class="summary-logo" onerror="this.style.display='none'">
+                <h3>Keeta Orders</h3>
+                <p id="count-keeta">0</p>
+            </div>
+        </a>
+        <a href="https://partner-app.hungerstation.com/dashboard" target="_blank" class="summary-card-link">
+            <div class="summary-card">
+                <img src="/static/images/hungerstation.png" alt="hungerstation" class="summary-logo" onerror="this.style.display='none'">
+                <h3>HungerStation</h3>
+                <p id="count-hungerstation">0</p>
+            </div>
+        </a>
+        <a href="https://restaurant-portal.jahez.net/orders-remote/live" target="_blank" class="summary-card-link">
+            <div class="summary-card">
+                <img src="/static/images/jahez.png" alt="Jahez" class="summary-logo" onerror="this.style.display='none'">
+                <h3>Jahez</h3>
+                <p id="count-jahez">0</p>
+            </div>
+        </a>
+        <a href="https://restaurant-portal.ananinja.com/restaurants/orders_receiving" target="_blank" class="summary-card-link">
+            <div class="summary-card">
+                <img src="/static/images/ninja.png" alt="Ninja" class="summary-logo" onerror="this.style.display='none'">
+                <h3>Ninja</h3>
+                <p id="count-ninja">0</p>
+            </div>
+        </a>
+    </div>
+
+    <!-- BOTTOM SECTION: Status Columns for Detailed Orders -->
+    <h2>Orders by Status</h2>
+    <div class="dashboard-grid" id="board">
+        <div class="status-column" id="col-pending">
+            <h3>Pending</h3>
+        </div>
+        <div class="status-column" id="col-out-for-delivery">
+            <h3>Out for Delivery</h3>
+        </div>
+        <div class="status-column" id="col-completed">
+            <h3>Completed</h3>
+        </div>
+        <div class="status-column" id="col-refunded">
+            <h3>Refunds</h3>
+        </div>
+        <div class="status-column" id="col-cancelled">
+            <h3>Cancelled</h3>
+        </div>
+    </div>
+<h2 style="margin-top: 35px;">Meals Overview</h2>
+    <div class="meals-section" id="meals-container">
+        <!-- Dynamic meal cards or summary will render here -->
+        <p style="color: #666; font-size: 14px;">Loading meals data...</p>
+    </div>
+    <!-- Link to isolated JavaScript file -->
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

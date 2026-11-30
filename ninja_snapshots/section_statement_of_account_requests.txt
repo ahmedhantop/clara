@@ -1,0 +1,97 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Statement Of Account Requests
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Statement Of Account Requests
+Search Restaurant
+Search for a User
+Status
+
+Pick a Date
+
+Create
+ID	Starting Period	Ending Period	Status	Restaurant	User	Created At	Actions
+23625	2026-07-01	2026-07-31	
+Done
+	Beefo		2026/08/10, 07:26 AM	
+
+23609	2026-07-01	2026-07-31	
+Done
+	Chicken It		2026/08/10, 07:24 AM	
+
+23586	2026-07-01	2026-07-31	
+Done
+	Burger Diwany		2026/08/10, 07:22 AM	
+
+11256	2026-04-01	2026-06-30	
+Done
+	Burger Diwany		2026/05/06, 11:13 AM	
+
+
+1-4
+50
+Previous
+Next

@@ -1,0 +1,123 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221386773
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221386773
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany - Mecca - Al-Nawariyah
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 05:52 AM
+
+Updated At
+
+2026/11/15, 06:09 AM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 59.4
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98231726	Double Crunchy Maple Sriracha Combo - دبل كومبو كرنشي ميبل سيراتشا	Double Crunchy Maple Sriracha Combo - دبل كومبو كرنشي ميبل سيراتشا	1	59.4 SAR	59.4 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1443909	Choose burger - اختر البرجر	7793441	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443909	Choose burger - اختر البرجر	7793442	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443969	Fries - البطاطس	7793443	Fries - بطاطس	1	0 SAR	0 SAR	
+
+1443969	Fries - البطاطس	7793444	Fries - بطاطس	1	0 SAR	0 SAR	
+
+2397046	Choose - اختر	12541635	Fanta Strawberry - فانتا فراولة	2	0 SAR	0 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

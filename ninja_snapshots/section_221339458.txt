@@ -1,0 +1,115 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221339458
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221339458
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 12:28 AM
+
+Updated At
+
+2026/11/15, 12:37 AM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 51
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98208711	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98208710	Diwany Sauce - صوص الديوانية	Diwany Sauce - صوص الديوانية	1	4 SAR	4 SAR	
+
+98208709	Double Beef Burger - برجر لحم دبل	Double Beef Burger - برجر لحم دبل	1	46 SAR	46 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

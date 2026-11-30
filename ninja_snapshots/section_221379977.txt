@@ -1,0 +1,114 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221379977
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221379977
+Order Summary
+In Kitchen
+
+Branch
+
+Burger Diwany - Mecca - Al-Awali
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 04:26 AM
+
+Updated At
+
+2026/11/15, 04:28 AM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 55
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98229135	Sahara - صحاري	Sahari - صحاري	1	24 SAR	24 SAR	
+
+98229134	Philly Steak Sandwich - ساندويتش فيلي ستيك	Philly Steak Sandwich - ساندويتش فيلي ستيك	1	31 SAR	31 SAR	
+Ready
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

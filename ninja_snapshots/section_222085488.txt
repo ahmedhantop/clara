@@ -1,0 +1,104 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222085488
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222085488
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - Al Murjan
+
+Cancellation Reason
+
+Created At
+
+2026/11/16, 09:59 PM
+
+Updated At
+
+2026/11/16, 10:08 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 35
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98592025	Matilda Cake - ماتيلدا كيك	Matilda Cake - ماتيلدا كيك	1	35 SAR	35 SAR	
+Print

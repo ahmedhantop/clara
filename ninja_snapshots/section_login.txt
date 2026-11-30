@@ -1,0 +1,126 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Orders Receiving
+Beefo
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders Receiving
+
+New Orders
+
+You don't have any new orders
+
+In Kitchen
+
+#219229857
+
+Items
+
+x1
+
+Time
+
+a minute ago
+
+Total
+
+SAR 35
+
+Ready
+
+#219227345
+
+Items
+
+x3
+
+Time
+
+8 minutes ago
+
+Total
+
+SAR 129
+
+Ready
+
+Ready To Pickup
+
+You don't have any Ready orders
+
+In Delivery
+
+#219220754
+
+Items
+
+x3
+
+Time
+
+24 minutes ago
+
+Total
+
+SAR 36

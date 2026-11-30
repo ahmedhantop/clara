@@ -1,0 +1,141 @@
+2026/11/01-14:00:58.739 1c2bc Reusing MANIFEST /Users/ahmed/ChromeDebugProfile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/11/01-14:00:58.743 1c2bc Recovering log #14
+2026/11/01-14:00:58.745 1c2bc Reusing old log /Users/ahmed/ChromeDebugProfile/Default/Local Storage/leveldb/000014.log 
+2026/11/01-14:01:37.444 1c2c1 Level-0 table #18: started
+2026/11/01-14:01:37.455 1c2c1 Level-0 table #18: 43584 bytes OK
+2026/11/01-14:01:37.466 1c2c1 Delete type=0 #14
+2026/11/01-14:01:37.476 1c2bc Compacting 4@0 + 1@1 files
+2026/11/01-14:01:37.485 1c2bc Generated table #19@0: 75 keys, 58835 bytes
+2026/11/01-14:01:37.485 1c2bc Compacted 4@0 + 1@1 files => 58835 bytes
+2026/11/01-14:01:37.487 1c2bc compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-14:01:37.489 1c2bc Delete type=2 #15
+2026/11/01-14:01:37.489 1c2bc Delete type=2 #13
+2026/11/01-14:01:37.489 1c2bc Delete type=2 #11
+2026/11/01-14:01:37.489 1c2bc Delete type=2 #8
+2026/11/01-14:01:37.490 1c2bc Delete type=2 #18
+2026/11/01-14:01:51.823 1c2c1 Level-0 table #21: started
+2026/11/01-14:01:51.831 1c2c1 Level-0 table #21: 39471 bytes OK
+2026/11/01-14:01:51.841 1c2c1 Delete type=0 #17
+2026/11/01-14:10:31.962 1c2bc Level-0 table #23: started
+2026/11/01-14:10:31.984 1c2bc Level-0 table #23: 36152 bytes OK
+2026/11/01-14:10:31.994 1c2bc Delete type=0 #20
+2026/11/01-15:06:31.631 1c2c1 Level-0 table #25: started
+2026/11/01-15:06:31.643 1c2c1 Level-0 table #25: 15413 bytes OK
+2026/11/01-15:06:31.649 1c2c1 Delete type=0 #22
+2026/11/01-16:07:02.998 1c2c1 Level-0 table #27: started
+2026/11/01-16:07:03.009 1c2c1 Level-0 table #27: 19283 bytes OK
+2026/11/01-16:07:03.030 1c2c1 Delete type=0 #24
+2026/11/01-16:07:03.042 1c2c1 Compacting 4@0 + 1@1 files
+2026/11/01-16:07:03.056 1c2c1 Generated table #28@0: 99 keys, 78998 bytes
+2026/11/01-16:07:03.056 1c2c1 Compacted 4@0 + 1@1 files => 78998 bytes
+2026/11/01-16:07:03.060 1c2c1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-16:07:03.065 1c2c1 Delete type=2 #21
+2026/11/01-16:07:03.065 1c2c1 Delete type=2 #23
+2026/11/01-16:07:03.066 1c2c1 Delete type=2 #27
+2026/11/01-16:07:03.066 1c2c1 Delete type=2 #25
+2026/11/01-16:07:03.066 1c2c1 Delete type=2 #19
+2026/11/01-16:16:19.417 1c2c1 Level-0 table #30: started
+2026/11/01-16:16:19.434 1c2c1 Level-0 table #30: 59635 bytes OK
+2026/11/01-16:16:19.439 1c2c1 Delete type=0 #26
+2026/11/01-16:22:40.778 1c2bc Level-0 table #32: started
+2026/11/01-16:22:40.871 1c2bc Level-0 table #32: 65166 bytes OK
+2026/11/01-16:22:40.884 1c2bc Delete type=0 #29
+2026/11/01-16:27:51.426 1c2c1 Level-0 table #34: started
+2026/11/01-16:27:51.437 1c2c1 Level-0 table #34: 38242 bytes OK
+2026/11/01-16:27:51.443 1c2c1 Delete type=0 #31
+2026/11/01-16:27:59.134 1c2c1 Level-0 table #36: started
+2026/11/01-16:27:59.142 1c2c1 Level-0 table #36: 45984 bytes OK
+2026/11/01-16:27:59.147 1c2c1 Delete type=0 #33
+2026/11/01-16:27:59.152 1c2c1 Compacting 4@0 + 1@1 files
+2026/11/01-16:27:59.167 1c2c1 Generated table #37@0: 131 keys, 79601 bytes
+2026/11/01-16:27:59.168 1c2c1 Compacted 4@0 + 1@1 files => 79601 bytes
+2026/11/01-16:27:59.171 1c2c1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-16:27:59.173 1c2c1 Delete type=2 #28
+2026/11/01-16:27:59.173 1c2c1 Delete type=2 #34
+2026/11/01-16:27:59.173 1c2c1 Delete type=2 #36
+2026/11/01-16:27:59.173 1c2c1 Delete type=2 #32
+2026/11/01-16:27:59.174 1c2c1 Delete type=2 #30
+2026/11/01-16:34:19.958 1c2c1 Level-0 table #39: started
+2026/11/01-16:34:19.972 1c2c1 Level-0 table #39: 32702 bytes OK
+2026/11/01-16:34:19.980 1c2c1 Delete type=0 #35
+2026/11/01-16:34:26.826 1c2c1 Level-0 table #41: started
+2026/11/01-16:34:26.836 1c2c1 Level-0 table #41: 39045 bytes OK
+2026/11/01-16:34:26.854 1c2c1 Delete type=0 #38
+2026/11/01-16:38:32.318 1c2c1 Level-0 table #43: started
+2026/11/01-16:38:32.325 1c2c1 Level-0 table #43: 36118 bytes OK
+2026/11/01-16:38:32.331 1c2c1 Delete type=0 #40
+2026/11/01-16:39:46.897 1c2c1 Level-0 table #45: started
+2026/11/01-16:39:46.903 1c2c1 Level-0 table #45: 45166 bytes OK
+2026/11/01-16:39:46.907 1c2c1 Delete type=0 #42
+2026/11/01-16:39:46.909 1c2c1 Compacting 4@0 + 1@1 files
+2026/11/01-16:39:46.923 1c2c1 Generated table #46@0: 153 keys, 80098 bytes
+2026/11/01-16:39:46.923 1c2c1 Compacted 4@0 + 1@1 files => 80098 bytes
+2026/11/01-16:39:46.926 1c2c1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-16:39:46.927 1c2c1 Delete type=2 #39
+2026/11/01-16:39:46.927 1c2c1 Delete type=2 #37
+2026/11/01-16:39:46.927 1c2c1 Delete type=2 #43
+2026/11/01-16:39:46.928 1c2c1 Delete type=2 #41
+2026/11/01-16:39:46.928 1c2c1 Delete type=2 #45
+2026/11/01-16:43:58.809 1c2bc Level-0 table #48: started
+2026/11/01-16:43:58.818 1c2bc Level-0 table #48: 37022 bytes OK
+2026/11/01-16:43:58.829 1c2bc Delete type=0 #44
+2026/11/01-16:45:04.803 1c2c1 Level-0 table #50: started
+2026/11/01-16:45:04.811 1c2c1 Level-0 table #50: 50784 bytes OK
+2026/11/01-16:45:04.819 1c2c1 Delete type=0 #47
+2026/11/01-16:50:27.194 1c2c1 Level-0 table #52: started
+2026/11/01-16:50:27.202 1c2c1 Level-0 table #52: 36525 bytes OK
+2026/11/01-16:50:27.207 1c2c1 Delete type=0 #49
+2026/11/01-16:51:06.940 1c2c1 Level-0 table #54: started
+2026/11/01-16:51:06.946 1c2c1 Level-0 table #54: 39553 bytes OK
+2026/11/01-16:51:06.958 1c2c1 Delete type=0 #51
+2026/11/01-16:51:06.959 1c2c1 Compacting 4@0 + 1@1 files
+2026/11/01-16:51:06.991 1c2c1 Generated table #55@0: 173 keys, 80213 bytes
+2026/11/01-16:51:06.992 1c2c1 Compacted 4@0 + 1@1 files => 80213 bytes
+2026/11/01-16:51:06.994 1c2c1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-16:51:06.995 1c2c1 Delete type=2 #48
+2026/11/01-16:51:06.996 1c2c1 Delete type=2 #54
+2026/11/01-16:51:06.996 1c2c1 Delete type=2 #50
+2026/11/01-16:51:06.996 1c2c1 Delete type=2 #52
+2026/11/01-16:51:06.997 1c2c1 Delete type=2 #46
+2026/11/01-16:54:47.476 1c2c1 Level-0 table #57: started
+2026/11/01-16:54:47.493 1c2c1 Level-0 table #57: 31038 bytes OK
+2026/11/01-16:54:47.504 1c2c1 Delete type=0 #53
+2026/11/01-16:56:01.202 1c2c1 Level-0 table #59: started
+2026/11/01-16:56:01.212 1c2c1 Level-0 table #59: 51536 bytes OK
+2026/11/01-16:56:01.221 1c2c1 Delete type=0 #56
+2026/11/01-17:01:07.069 1c2c1 Level-0 table #61: started
+2026/11/01-17:01:07.083 1c2c1 Level-0 table #61: 63081 bytes OK
+2026/11/01-17:01:07.090 1c2c1 Delete type=0 #58
+2026/11/01-17:06:17.700 1c2c1 Level-0 table #63: started
+2026/11/01-17:06:17.706 1c2c1 Level-0 table #63: 40137 bytes OK
+2026/11/01-17:06:17.716 1c2c1 Delete type=0 #60
+2026/11/01-17:06:17.720 1c2c1 Compacting 4@0 + 1@1 files
+2026/11/01-17:06:17.747 1c2c1 Generated table #64@0: 191 keys, 80784 bytes
+2026/11/01-17:06:17.748 1c2c1 Compacted 4@0 + 1@1 files => 80784 bytes
+2026/11/01-17:06:17.752 1c2c1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-17:06:17.754 1c2c1 Delete type=2 #63
+2026/11/01-17:06:17.754 1c2c1 Delete type=2 #61
+2026/11/01-17:06:17.754 1c2c1 Delete type=2 #59
+2026/11/01-17:06:17.754 1c2c1 Delete type=2 #57
+2026/11/01-17:06:17.755 1c2c1 Delete type=2 #55
+2026/11/01-17:12:22.513 1c2c1 Level-0 table #66: started
+2026/11/01-17:12:22.524 1c2c1 Level-0 table #66: 40729 bytes OK
+2026/11/01-17:12:22.531 1c2c1 Delete type=0 #62
+2026/11/01-17:18:01.040 1c2c1 Level-0 table #68: started
+2026/11/01-17:18:01.047 1c2c1 Level-0 table #68: 40134 bytes OK
+2026/11/01-17:18:01.065 1c2c1 Delete type=0 #65
+2026/11/01-17:24:06.511 1c2c1 Level-0 table #70: started
+2026/11/01-17:24:06.523 1c2c1 Level-0 table #70: 64456 bytes OK
+2026/11/01-17:24:06.534 1c2c1 Delete type=0 #67
+2026/11/01-17:29:44.640 1c2c1 Level-0 table #72: started
+2026/11/01-17:29:44.676 1c2c1 Level-0 table #72: 57062 bytes OK
+2026/11/01-17:29:44.693 1c2c1 Delete type=0 #69
+2026/11/01-17:29:44.705 1c2bc Compacting 4@0 + 1@1 files
+2026/11/01-17:29:44.755 1c2bc Generated table #73@0: 201 keys, 80473 bytes
+2026/11/01-17:29:44.755 1c2bc Compacted 4@0 + 1@1 files => 80473 bytes
+2026/11/01-17:29:44.757 1c2bc compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/01-17:29:44.759 1c2bc Delete type=2 #64
+2026/11/01-17:29:44.759 1c2bc Delete type=2 #70
+2026/11/01-17:29:44.760 1c2bc Delete type=2 #66
+2026/11/01-17:29:44.760 1c2bc Delete type=2 #72
+2026/11/01-17:29:44.760 1c2bc Delete type=2 #68

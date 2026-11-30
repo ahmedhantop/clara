@@ -1,0 +1,507 @@
+Store
+Home
+Monitor my performance
+Performance
+TOP programme
+Orders
+Order history
+Refund orders
+Financials
+Reviews
+Reports
+Manage my store
+Store status
+Settings
+Menu
+Grow my business
+Traffic boost
+Promotion centre
+My promotions
+Explore my resources
+Academy
+Notifications
+3/3 stores
+Order history
+Download
+-
+Filter
+All
+21
+Completed
+20
+In progress
+0
+Cancelled
+1
+Status	Order ID	
+Store name
+	Store ID	Issue	
+Item total
+	
+Earnings
+
+
+Completed
+	
+5956823966807016
+#7016;
+25 Nov at 23:35 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 69.00
+2 items
+	
+SAR 29.42
+
+
+Completed
+	
+5956820395984362
+#4362;
+25 Nov at 23:32 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 55.00
+1 item
+	
+SAR 19.61
+
+
+Completed
+	
+5956823145158361
+#8361;
+25 Nov at 23:19 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 30.50
+2 items
+	
+SAR 16.62
+
+
+Completed
+	
+5956822212307242
+#7242;
+25 Nov at 22:56 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 35.00
+2 items
+	
+SAR 16.95
+
+
+Completed
+	
+5956821719907024
+#7024;
+25 Nov at 22:51 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 130.00
+1 item
+	
+SAR 48.98
+
+
+Completed
+	
+5956820065821121
+#1121;
+25 Nov at 21:02 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 76.90
+3 items
+	
+SAR 38.90
+
+
+Completed
+	
+5956824075818962
+#8962;
+25 Nov at 20:55 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 58.00
+2 items
+	
+SAR 25.61
+
+
+Completed
+	
+5946820624912720
+#2720;
+24 Nov at 22:19 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 120.00
+4 items
+	
+SAR 56.89
+
+
+Completed
+	
+5946820871208881
+#8881;
+24 Nov at 22:06 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 37.00
+4 items
+	
+SAR 18.27
+
+
+Completed
+	
+5946820897080846
+#0846;
+24 Nov at 20:59 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 161.90
+3 items
+	
+SAR 68.61
+
+
+Completed
+	
+5946823384112431
+#2431;
+24 Nov at 20:58 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 130.00
+1 item
+	
+SAR 49.07
+
+
+Completed
+	
+5946820169008626
+#8626;
+24 Nov at 20:27 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 55.00
+1 item
+	
+SAR 20.50
+
+
+Completed
+	
+5936823191016119
+#6119;
+24 Nov at 16:19 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+Preparation delayed
+Delivery delayed
+	
+SAR 55.00
+1 item
+	
+SAR 20.50
+
+
+Completed
+	
+5936823303625317
+#5317;
+24 Nov at 00:29 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 56.90
+4 items
+	
+SAR 32.99
+
+
+Completed
+	
+5936821178264777
+#4777;
+24 Nov at 00:29 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 70.00
+4 items
+	
+SAR 41.11
+
+
+Completed
+	
+5936821129531591
+#1591;
+23 Nov at 20:13 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 152.90
+2 items
+	
+SAR 66.79
+
+
+Completed
+	
+5936824287000751
+#0751;
+23 Nov at 19:45 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 55.00
+1 item
+	
+SAR 19.61
+
+
+Completed
+	
+5926820863077493
+#7493;
+23 Nov at 17:07 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 41.00
+4 items
+	
+SAR 22.46
+
+
+Cancelled
+	
+5926822345069528
+#9528;
+23 Nov at 01:33 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+Full refund
+	
+SAR 55.00
+1 item
+	
+SAR 20.61
+
+
+Completed
+	
+5926822071151934
+#1934;
+23 Nov at 01:08 (GMT+3)
+	
+Om Ghida Shawarma(المنسك)
+	
+1430271782
+	
+	
+SAR 70.00
+2 items
+	
+SAR 32.88
+
+
+Completed
+	
+5926820920461964
+#1964;
+23 Nov at 00:40 (GMT+3)
+	
+Shawarma Um Ghaidaa(البديع)
+	
+1430261808
+	
+	
+SAR 139.00
+2 items
+	
+SAR 57.27
+0
+Was this course helpful to you?
+Yes
+No
+Notifications
+Filter
+Order type
+Pickup
+Delivery
+Delivery provider
+Keeta delivery
+Store delivery
+Order cancelled by
+Other
+Merchant
+Customer
+Customer Service
+Campaign type
+Meal for one
+Percentage off
+Delivery fee discounts
+Amount off
+Voucher
+Promo items
+New customer discount
+Free delivery on all orders
+Stacked discounts
+Customer type
+New customer
+Special order
+Large order
+Transaction issues
+Refund
+Operational issues
+Order preparation delayed
+Delivery delayed
+Avoidable cancellation
+Reset
+Apply
+#
+4362
+5956820395984362
+Keeta delivery
+***
+New customer
+Customer address: ***
+Courier
+25 Nov at 23:56 - Order delivered
+Order completed
+Order placed
+25 Nov at 23:32 (GMT+3)
+Order to be accepted
+25 Nov at 23:32 (GMT+3)
+Order accepted
+25 Nov at 23:32 (GMT+3)
+Finding courier
+25 Nov at 23:35 (GMT+3)
+Order accepted by courier
+25 Nov at 23:36 (GMT+3)
+Courier arrived at store
+25 Nov at 23:37 (GMT+3)
+Detailed process
+Item details1 item
+Upload meal-ready proof
+Customer note
+Need cutlery
+1x
+كومبو الشاورما
+كومبو الشاورما
+Promo item, 30% off, now SAR 38.50
+SAR 55.00
+1x
+Arabic Shawarma
+Arabic Shawarma
+SAR 0.00
+1x
+Classic Shawarma
+Classic Shawarma
+SAR 0.00
+1x
+Pepsi
+Pepsi
+SAR 0.00
+Total (VAT incl.)
+SAR 55.00
+Promotion funded by merchant
+-SAR 27.50
+Promo items
+-SAR 16.50
+Delivery fee discounts
+-SAR 11.00
+Commission
+-SAR 6.78
+Basic commission
+-SAR 5.78
+Distance fee
+-SAR 1.00
+Online payment fee
+-SAR 1.11
+Top-up to minimum
+SAR 0.00
+Earnings
+SAR 19.61
+Customer paid SAR 40.15 with Apple Pay
+Need help? Go to Help centre for assistance
+Block the courier

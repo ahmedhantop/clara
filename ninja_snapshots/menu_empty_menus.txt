@@ -1,0 +1,122 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Menus
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Menus
+Search Restaurant
+Create New Menu
+Chicken It Menu - منيو تشكن ات -الجفيلي
+a day ago
+Enabled
+
+13 Categories
+
+Burger Diwany Menu - منيو ديوانية برجر مكة
+a month ago
+Enabled
+
+9 Categories
+
+Burger Diwany All Branches without Nawariya - منيو ديوانية برجر - كل الفروع ما عدا النوارية
+2 months ago
+Enabled
+
+9 Categories
+
+Chicken It Safa, Naseem - منيو تشكن ات الصفا والنسيم
+3 months ago
+Enabled
+
+13 Categories
+
+Burger Diwany Menu dup - منيو ديوانية برجر dup
+5 months ago
+Disabled
+
+9 Categories
+
+Beefo Menu - منيو بيفو
+7 months ago
+Enabled
+
+8 Categories
+
+Chicken It Menu - منيو تشكن ات
+7 months ago
+Enabled
+
+13 Categories
+
+Burger Diwany Menu - منيو ديوانية برجر
+7 months ago
+Enabled
+
+9 Categories
+
+1-8
+100
+Previous
+Next

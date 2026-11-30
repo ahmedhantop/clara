@@ -1,0 +1,6 @@
+2026/11/01-14:01:32.118 1c268 Reusing MANIFEST /Users/ahmed/ChromeDebugProfile/Default/IndexedDB/https_partner-app.hungerstation.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/01-14:01:32.118 1c268 Recovering log #3
+2026/11/01-14:01:32.147 1c268 Reusing old log /Users/ahmed/ChromeDebugProfile/Default/IndexedDB/https_partner-app.hungerstation.com_0.indexeddb.leveldb/000003.log 
+2026/11/01-16:42:40.157 1c27a Level-0 table #5: started
+2026/11/01-16:42:40.265 1c27a Level-0 table #5: 999780 bytes OK
+2026/11/01-16:42:40.512 1c27a Delete type=0 #3

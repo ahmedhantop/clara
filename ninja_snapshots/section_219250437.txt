@@ -1,0 +1,123 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #219250437
+Beefo
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+219250437
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/09, 11:36 PM
+
+Updated At
+
+2026/11/09, 11:46 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 40
+
+Items
+order_note
+
+صوص ميبل سراتتشا دبل في البرجر
+
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+97044467	Maple Sriracha Crunchy Combo - كومبو كرانشي ميبل سيراتشا	Maple Sriracha Crunchy Combo - كومبو كرانشي ميبل سيراتشا	1	40 SAR	40 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441444	Fries - بطاطس	7776438	Beefo Fries - بيفو فرايز	1	0 SAR	0 SAR	
+
+1453878	Choose a drink with your meal - اختر مشروب وجبتك	7849296	7 Up - سفن اب	1	0 SAR	0 SAR	
+
+1410999	Options - اختيارات	7620652	Garlic Parmesan - جارلك بارميزان	1	0 SAR	0 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

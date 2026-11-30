@@ -1,0 +1,106 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222085519
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222085519
+Order Summary
+Completed
+
+Branch
+
+Beefo - Jeddah - Al Safa
+
+Cancellation Reason
+
+Created At
+
+2026/11/16, 09:59 PM
+
+Updated At
+
+2026/11/16, 10:36 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 36
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98592037	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+
+98592036	Qasdeero - قصديرو	Qasdeero - قصديرو	1	35 SAR	35 SAR	
+Print

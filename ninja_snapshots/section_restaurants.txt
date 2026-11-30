@@ -1,0 +1,79 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Restaurants
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+ID	English Name	Arabic Name	Created At	action
+23660	Beefo	بيفو	2026/04/21, 03:08 PM	
+
+23633	Chicken It	تشكن ات	2026/04/21, 12:11 PM	
+
+23598	Burger Diwany	ديوانية برجر	2026/04/20, 01:29 PM	
+
+
+1-3
+50
+Previous
+Next

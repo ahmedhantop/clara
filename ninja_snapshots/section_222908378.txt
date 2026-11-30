@@ -1,0 +1,116 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222908378
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222908378
+Order Summary
+Completed
+
+Branch
+
+Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 09:32 PM
+
+Updated At
+
+2026/11/18, 10:11 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 55.4
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99010487	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+99010486	Fire It Box - فاير إت بوكس	Fire It Box - فاير إت بوكس	1	54.4 SAR	54.4 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1410746	Sauce - الصوص	7873002	Garlic Parmesan Sauce - صوص قارلك بارميزان	1	0 SAR	0 SAR	
+
+1444925	Fire it - فاير ات	7797911	Maple sriratcha burger - ميبل سيراتشا برجر	1	0 SAR	0 SAR	
+
+1444925	Fire it - فاير ات	7797912	Nashville burger - ناشفيل برجر	1	0 SAR	0 SAR	
+
+1444926	Fries - البطاطس	7797913	Chicken it fries - تشكن ات فرايز	1	0 SAR	0 SAR	
+Print

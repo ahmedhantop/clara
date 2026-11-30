@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Restaurant Hub — Mobile</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-2: #f9fafb;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #f97316;
+      --accent-soft: #fff7ed;
+      --ok-bg: #dcfce7;
+      --ok-text: #166534;
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+      --bad-bg: #fee2e2;
+      --bad-text: #991b1b;
+      --radius: 14px;
+      --nav-h: 64px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: calc(var(--nav-h) + 20px);
+    }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .page-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn, .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .badge-dot {
+      position: absolute;
+      top: -5px;
+      inset-inline-end: -5px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 700;
+      min-width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+    }
+    .badge-dot.show { display: inline-flex; }
+
+    /* Portal & Place Filter Bar */
+    .filter-wrap {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 14px 10px;
+    }
+
+    .portal-chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 6px;
+    }
+    .portal-chips::-webkit-scrollbar { display: none; }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .place-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .place-select {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 0.8rem;
+    }
+
+    .clear-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 0 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    /* Main Content */
+    .container { padding: 14px; }
+    .view { display: none; }
+    .view.show { display: block; }
+
+    .section-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin: 14px 0 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .section-label:first-child { margin-top: 0; }
+
+    /* Stat Cards */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 12px;
+    }
+
+    .stat-label { font-size: 0.76rem; color: var(--muted); }
+    .stat-val { font-size: 1.15rem; font-weight: 700; margin-top: 4px; }
+    .stat-sub { font-size: 0.72rem; color: var(--muted); margin-top: 3px; }
+
+    /* Sub-tabs */
+    .subtabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 12px;
+    }
+    .subtabs::-webkit-scrollbar { display: none; }
+
+    .subtab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 6px 11px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .subtab.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* List / Item Cards */
+    .list-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .card-title { font-weight: 700; font-size: 0.92rem; }
+    .card-meta { font-size: 0.76rem; color: var(--muted); margin-top: 3px; }
+    .card-amt { font-weight: 700; font-size: 0.92rem; white-space: nowrap; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+    .b-completed { background: var(--ok-bg); color: var(--ok-text); }
+    .b-progress { background: var(--warn-bg); color: var(--warn-text); }
+    .b-cancelled { background: var(--bad-bg); color: var(--bad-text); }
+
+    .strike {
+      text-decoration: line-through;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-inline-start: 6px;
+    }
+
+    .metrics-mini {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.76rem;
+    }
+    .mini-k { color: var(--muted); display: block; font-size: 0.68rem; }
+    .mini-v { font-weight: 700; }
+    .promo-hi { color: var(--accent); }
+
+    .cost-action {
+      margin-top: 10px;
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 14px;
+      font-size: 0.86rem;
+    }
+
+    /* Bottom Sheet */
+    .sheet-back {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.45);
+      z-index: 50;
+      display: none;
+      align-items: flex-end;
+    }
+    .sheet-back.show { display: flex; }
+
+    .sheet {
+      width: 100%;
+      max-height: 82vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: 20px 20px 0 0;
+      padding: 16px;
+    }
+
+    .sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .sheet-head h3 { margin: 0; font-size: 1rem; }
+
+    .line-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.84rem;
+      gap: 8px;
+    }
+
+    .modal-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 1rem;
+      margin: 8px 0 12px;
+    }
+
+    .btn-primary {
+      width: 100%;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 10px;
+      padding: 11px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      inset-inline: 0;
+      height: var(--nav-h);
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      z-index: 40;
+    }
+
+    .nav-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+    }
+    .nav-btn.active { color: var(--accent); }
+    .nav-icon { font-size: 1rem; line-height: 1; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="brand-dot"></span>
+      <h1 class="page-title" id="page-title">Home</h1>
+    </div>
+    <div class="topbar-actions">
+      <button class="lang-btn" id="lang-btn" type="button">العربية</button>
+      <button class="icon-btn" id="refresh-btn" type="button" title="Refresh">↻</button>
+    </div>
+  </header>
+
+  <section class="filter-wrap">
+    <div class="portal-chips" id="portal-chips">
+      <button class="chip active" data-store="all">All</button>
+      <button class="chip" data-store="keeta">Keeta</button>
+      <button class="chip" data-store="hungerstation">HungerStation</button>
+      <button class="chip" data-store="jahez">Jahez</button>
+      <button class="chip" data-store="ninja">Ninja</button>
+    </div>
+    <div class="place-row">
+      <select class="place-select" id="rest-select"><option value="all">All stores</option></select>
+      <select class="place-select" id="branch-select"><option value="all">All branches</option></select>
+      <button class="clear-btn" id="clear-place" type="button">Reset</button>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- HOME -->
+    <section class="view show" id="view-home">
+      <div class="section-label" data-i18n="overview">Today's overview</div>
+      <div class="stats-grid" id="home-stats"></div>
+      <div class="section-label" data-i18n="financials">Financials & Promotions</div>
+      <div class="stats-grid" id="home-money"></div>
+      <div class="section-label" data-i18n="portals">Portal figures</div>
+      <div class="stats-grid" id="home-portals"></div>
+    </section>
+
+    <!-- ORDERS -->
+    <section class="view" id="view-orders">
+      <div class="subtabs" id="order-tabs">
+        <button class="subtab active" data-tab="all">All</button>
+        <button class="subtab" data-tab="progress">In progress</button>
+        <button class="subtab" data-tab="completed">Completed</button>
+        <button class="subtab" data-tab="cancelled">Cancelled</button>
+      </div>
+      <div id="orders-list"></div>
+    </section>
+
+    <!-- MENU -->
+    <section class="view" id="view-menu">
+      <div class="subtabs" id="menu-cats"></div>
+      <div id="menu-list"></div>
+    </section>
+
+    <!-- REFUNDS -->
+    <section class="view" id="view-refunds">
+      <div class="stats-grid" id="refund-stats" style="margin-bottom:12px;"></div>
+      <div id="refunds-list"></div>
+    </section>
+
+    <!-- REPORTS -->
+    <section class="view" id="view-reports">
+      <div class="stats-grid" id="report-stats"></div>
+      <div class="section-label" data-i18n="top_dishes">Top dishes</div>
+      <div id="report-dishes"></div>
+    </section>
+  </main>
+
+  <!-- Detail / Food Cost Sheet -->
+  <div class="sheet-back" id="sheet-back">
+    <div class="sheet" id="sheet"></div>
+  </div>
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-view="home">
+      <span class="nav-icon">🏠</span>
+      <span data-i18n="home">Home</span>
+    </button>
+    <button class="nav-btn" data-view="orders">
+      <span class="badge-dot" id="orders-badge"></span>
+      <span class="nav-icon">🧾</span>
+      <span data-i18n="orders">Orders</span>
+    </button>
+    <button class="nav-btn" data-view="menu">
+      <span class="nav-icon">🍽️</span>
+      <span data-i18n="menu">Menu</span>
+    </button>
+    <button class="nav-btn" data-view="refunds">
+      <span class="badge-dot" id="refunds-badge"></span>
+      <span class="nav-icon">↩️</span>
+      <span data-i18n="refunds">Refunds</span>
+    </button>
+    <button class="nav-btn" data-view="reports">
+      <span class="nav-icon">📊</span>
+      <span data-i18n="reports">Reports</span>
+    </button>
+  </nav>
+
+  <script>
+    const STORE_NAMES = { keeta: 'Keeta', hungerstation: 'HungerStation', ninja: 'Ninja', jahez: 'Jahez' };
+    const VAT = 1.15;
+    let lang = localStorage.getItem('mhub_lang') === 'ar' ? 'ar' : 'en';
+    let view = 'home', store = 'all', restFilter = 'all', branchFilter = 'all';
+    let orderTab = 'all', menuCat = 'All';
+    let orders = [], menuItems = [], refunds = [], overview = {}, foodCost = {};
+
+    const sar = n => 'SAR ' + (Number(n) || 0).toFixed(2);
+    const norm = t => String(t || '').toLowerCase().replace(/\s+/g, ' ').trim();
+    const qtyOf = it => { const q = Number(it && it.qty); return Number.isInteger(q) && q >= 1 && q <= 500 ? q : 1; };
+    const menuRef = i => (Number(i.original) > Number(i.price) ? Number(i.original) : Number(i.price));
+    const positiveDiff = (menuPrice, orderPrice) => {
+      const m = Number(menuPrice) || 0, o = Number(orderPrice) || 0;
+      if (!(m > 0) || !(o > 0)) return 0;
+      const d = +(m - o).toFixed(2);
+      return d > 0 ? d : 0;
+    };
+
+    function groupStatus(status) {
+      const s = (status || '').toLowerCase();
+      if (s.includes('cancel') || s.includes('reject') || s.includes('refund')) return 'cancelled';
+      if (s.includes('complete') || s.includes('delivered')) return 'completed';
+      return 'progress';
+    }
+
+    function restOf(r) {
+      let s = String(r.restaurant || '').trim();
+      if (!s && r.branch) s = String(r.branch).split(/\s+[-–]\s+/)[0];
+      return s.replace(/\s*[-–]\s*#\s*\d+\s*$/, '').split(/\s+[-–]\s*/)[0].trim();
+    }
+    function branchOf(r) { return String(r.branch || '').trim(); }
+
+    function filtered(list) {
+      return list.filter(r => {
+        if (store !== 'all' && (r.store || '').toLowerCase() !== store) return false;
+        if (restFilter !== 'all' && restOf(r) !== restFilter) return false;
+        if (branchFilter !== 'all' && branchOf(r) !== branchFilter && !(Array.isArray(r.branches) && r.branches.includes(branchFilter))) return false;
+        return true;
+      });
+    }
+
+    function sameDish(menuName, lineName) {
+      if (menuName === lineName) return true;
+      if (menuName.length < 6) return false;
+      if (lineName.startsWith(menuName)) return !/^\s*\(/.test(lineName.slice(menuName.length));
+      return menuName.startsWith(lineName) && lineName.length >= 6;
+    }
+
+    function buildOrderPriceMap(list) {
+      const out = {};
+      list.filter(o => groupStatus(o.status) !== 'cancelled').forEach(o => {
+        (o.items || []).forEach(it => {
+          const p = Number(it.price);
+          if (!(p > 0) || (it.options || []).length) return;
+          const k = `${o.store}|${norm(it.name)}`, q = qtyOf(it);
+          const d = out[k] = out[k] || { qty: 0, byPrice: {} };
+          d.qty += q;
+          d.byPrice[p.toFixed(2)] = (d.byPrice[p.toFixed(2)] || 0) + q;
+        });
+      });
+      return out;
+    }
+
+    function promoForItem(item, priceMap) {
+      const n = norm(item.name), pre = `${item.store}|`, ref = menuRef(item);
+      if (!n || !(ref > 0)) return null;
+      const byPrice = {};
+      let qty = 0;
+      Object.entries(priceMap).forEach(([k, d]) => {
+        if (!k.startsWith(pre) || !sameDish(n, k.slice(pre.length))) return;
+        qty += d.qty;
+        Object.entries(d.byPrice).forEach(([p, q]) => { byPrice[p] = (byPrice[p] || 0) + q; });
+      });
+      if (!qty) return null;
+      const orderPrice = Number(Object.entries(byPrice).sort((a, b) => b[1] - a[1])[0][0]);
+      const each = positiveDiff(ref, orderPrice);
+      let total = 0;
+      Object.entries(byPrice).forEach(([p, q]) => { total += positiveDiff(ref, Number(p)) * q; });
+      return { orderPrice, each, total: +total.toFixed(2), qty };
+    }
+
+    function soldForItem(item, list) {
+      const n = norm(item.name), pre = `${item.store}|`;
+      let total = 0;
+      list.filter(o => groupStatus(o.status) !== 'cancelled').forEach(o => {
+        if ((o.store || '').toLowerCase() !== (item.store || '').toLowerCase()) return;
+        (o.items || []).forEach(it => {
+          const ln = norm(it.name);
+          if (ln === n || (n.length >= 6 && (ln.startsWith(n) || n.startsWith(ln)))) total += qtyOf(it);
+        });
+      });
+      return total;
+    }
+
+    function statCard(label, val, sub = '') {
+      return `<div class="stat-card"><div class="stat-label">${label}</div><div class="stat-val">${val}</div>${sub ? `<div class="stat-sub">${sub}</div>` : ''}</div>`;
+    }
+
+    function populatePlaceFilters() {
+      const allRecs = [...orders, ...refunds, ...menuItems].filter(r => store === 'all' || (r.store || '').toLowerCase() === store);
+      const rests = [...new Set(allRecs.map(restOf).filter(Boolean))].sort();
+      const branches = [...new Set(allRecs.filter(r => restFilter === 'all' || restOf(r) === restFilter).map(branchOf).filter(Boolean))].sort();
+      const rs = document.getElementById('rest-select');
+      const bs = document.getElementById('branch-select');
+      rs.innerHTML = `<option value="all">All stores</option>` + rests.map(r => `<option value="${r}" ${r === restFilter ? 'selected' : ''}>${r}</option>`).join('');
+      bs.innerHTML = `<option value="all">All branches</option>` + branches.map(b => `<option value="${b}" ${b === branchFilter ? 'selected' : ''}>${b}</option>`).join('');
+    }
+
+    function renderHome() {
+      const list = filtered(orders);
+      const valid = list.filter(o => groupStatus(o.status) !== 'cancelled');
+      const gross = valid.reduce((a, o) => a + (Number(o.amount) || 0), 0);
+
+      document.getElementById('home-stats').innerHTML = [
+        statCard('Orders', list.length),
+        statCard('Sales (SAR)', gross.toFixed(2), 'excluding cancelled'),
+        statCard('In progress', list.filter(o => groupStatus(o.status) === 'progress').length),
+        statCard('Completed', list.filter(o => groupStatus(o.status) === 'completed').length),
+        statCard('Cancelled', list.filter(o => groupStatus(o.status) === 'cancelled').length),
+      ].join('');
+
+      let feesSum = 0;
+      valid.forEach(o => {
+        if (o.fees && typeof o.fees === 'object') {
+          Object.values(o.fees).forEach(v => { feesSum += Math.abs(Number(v) || 0); });
+        }
+      });
+
+      const menuList = filtered(menuItems);
+      const priceMap = buildOrderPriceMap(list);
+      const promoSum = menuList.reduce((a, m) => a + ((promoForItem(m, priceMap) || {}).total || 0), 0);
+
+      document.getElementById('home-money').innerHTML = [
+        statCard('Gross sales', sar(gross)),
+        statCard('Net sales', sar(gross - feesSum * VAT), 'after fees × 1.15'),
+        statCard('Fees & expenses', sar(feesSum), sar(feesSum * VAT) + ' w/ VAT'),
+        statCard('Promotions', sar(promoSum), 'menu − order (> 0)'),
+      ].join('');
+
+      const pCards = [];
+      Object.entries(overview).forEach(([k, v]) => {
+        if (store !== 'all' && k !== store) return;
+        const name = STORE_NAMES[k] || k;
+        if (v.earnings !== undefined || v.valid_orders !== undefined) {
+          pCards.push(statCard(`${name} Earnings`, v.earnings ?? '-', `Orders: ${v.valid_orders ?? '-'}`));
+        }
+      });
+      document.getElementById('home-portals').innerHTML = pCards.join('') || `<div class="empty">No portal overview figures yet.</div>`;
+    }
+
+    function renderOrders() {
+      const list = filtered(orders).filter(o => orderTab === 'all' || groupStatus(o.status) === orderTab);
+      const box = document.getElementById('orders-list');
+      if (!list.length) { box.innerHTML = `<div class="empty">No orders found.</div>`; return; }
+      box.innerHTML = list.map((o, idx) => {
+        const g = groupStatus(o.status);
+        return `
+          <div class="list-card" onclick="openOrderSheet(${idx})">
+            <div class="card-top">
+              <div>
+                <div class="card-title">#${String(o.id).slice(-4)} · ${STORE_NAMES[o.store] || o.store}</div>
+                <div class="card-meta">${branchOf(o) || restOf(o) || '-'} · ${(o.items || []).length} item(s)</div>
+              </div>
+              <div class="card-amt">${sar(o.amount)}</div>
+            </div>
+            <div style="margin-top:8px;"><span class="badge b-${g}">${o.status || g}</span></div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderMenu() {
+      const list = filtered(menuItems);
+      const cats = ['All', ...new Set(list.map(i => i.category || 'Other'))];
+      if (!cats.includes(menuCat)) menuCat = 'All';
+      document.getElementById('menu-cats').innerHTML = cats.map(c =>
+        `<button class="subtab ${c === menuCat ? 'active' : ''}" onclick="pickCat('${c.replace(/'/g, "\\'")}')">${c}</button>`
+      ).join('');
+
+      const rows = menuCat === 'All' ? list : list.filter(i => (i.category || 'Other') === menuCat);
+      const box = document.getElementById('menu-list');
+      if (!rows.length) { box.innerHTML = `<div class="empty">No menu items for this filter.</div>`; return; }
+
+      const priceMap = buildOrderPriceMap(filtered(orders));
+      box.innerHTML = rows.map(m => {
+        const ref = menuRef(m);
+        const pm = promoForItem(m, priceMap);
+        const sold = soldForItem(m, filtered(orders));
+        const fc = foodCost[`${m.store}|${m.name}`];
+        const costSales = fc !== undefined ? sar(fc * sold) : '-';
+        return `
+          <div class="list-card">
+            <div class="card-top">
+              <div>
+                <div class="card-title">${m.name}</div>
+                <div class="card-meta">${STORE_NAMES[m.store] || m.store} · ${m.category || 'Other'}</div>
+              </div>
+              <div class="card-amt">
+                ${sar(m.price)}
+                ${ref > Number(m.price) ? `<span class="strike">${ref.toFixed(2)}</span>` : ''}
+              </div>
+            </div>
+            <div class="metrics-mini">
+              <div><span class="mini-k">Order price</span><span class="mini-v">${pm ? sar(pm.orderPrice) : '-'}</span></div>
+              <div><span class="mini-k">Promotion</span><span class="mini-v ${pm && pm.each > 0 ? 'promo-hi' : ''}">${pm ? sar(pm.each) : '0.00'}</span></div>
+              <div><span class="mini-k">Sold / Cost</span><span class="mini-v">${sold} · ${costSales}</span></div>
+            </div>
+            <button class="cost-action" type="button" onclick="openCostSheet('${encodeURIComponent(m.store)}', '${encodeURIComponent(m.name)}', ${sold})">
+              ${fc !== undefined ? `Food cost: ${sar(fc)} (Edit)` : '+ Set food cost'}
+            </button>
+          </div>`;
+      }).join('');
+    }
+
+    function renderRefunds() {
+      const list = filtered(refunds);
+      const sum = list.reduce((a, r) => a + (Number(r.refund_amount) || 0), 0);
+      document.getElementById('refund-stats').innerHTML = [
+        statCard('Refunds', list.length),
+        statCard('Refunded (SAR)', sum.toFixed(2)),
+      ].join('');
+      const box = document.getElementById('refunds-list');
+      if (!list.length) { box.innerHTML = `<div class="empty">No refunds collected yet.</div>`; return; }
+      box.innerHTML = list.map(r => `
+        <div class="list-card">
+          <div class="card-top">
+            <div>
+              <div class="card-title">#${String(r.id).slice(-4)} · ${STORE_NAMES[r.store] || r.store}</div>
+              <div class="card-meta">${r.reason || r.status || '-'}</div>
+            </div>
+            <div class="card-amt">${sar(r.refund_amount)}</div>
+          </div>
+        </div>`).join('');
+    }
+
+    function renderReports() {
+      const list = filtered(orders);
+      const valid = list.filter(o => groupStatus(o.status) !== 'cancelled');
+      const sales = valid.reduce((a, o) => a + (Number(o.amount) || 0), 0);
+      const dishMap = {};
+      let cogs = 0;
+      valid.forEach(o => (o.items || []).forEach(it => {
+        const q = qtyOf(it), k = `${o.store}|${it.name}`;
+        const d = dishMap[k] || (dishMap[k] = { name: it.name, store: o.store, qty: 0, sales: 0 });
+        d.qty += q;
+        d.sales += q * (Number(it.price) || 0);
+        const fc = foodCost[k];
+        if (fc !== undefined) cogs += fc * q;
+      }));
+      document.getElementById('report-stats').innerHTML = [
+        statCard('Valid orders', valid.length),
+        statCard('Sales (SAR)', sales.toFixed(2)),
+        statCard('Avg order', valid.length ? (sales / valid.length).toFixed(2) : '0.00'),
+        statCard('Cost of sales', cogs.toFixed(2)),
+      ].join('');
+      const top = Object.values(dishMap).sort((a, b) => b.qty - a.qty).slice(0, 10);
+      document.getElementById('report-dishes').innerHTML = top.length
+        ? top.map(d => `<div class="list-card"><div class="card-top"><div><div class="card-title">${d.name}</div><div class="card-meta">Sold: ${d.qty}</div></div><div class="card-amt">${sar(d.sales)}</div></div></div>`).join('')
+        : `<div class="empty">No dish sales yet.</div>`;
+    }
+
+    function openOrderSheet(idx) {
+      const o = filtered(orders).filter(x => orderTab === 'all' || groupStatus(x.status) === orderTab)[idx];
+      if (!o) return;
+      const itemsHtml = (o.items || []).length
+        ? (o.items || []).map(it => `<div class="line-row"><span>${qtyOf(it)}× ${it.name}</span><strong>${sar(it.price)}</strong></div>`).join('')
+        : `<div class="empty">No item lines recorded for this order.</div>`;
+      document.getElementById('sheet').innerHTML = `
+        <div class="sheet-head"><h3>Order #${o.id}</h3><button class="icon-btn" onclick="closeSheet()">✕</button></div>
+        <div class="card-meta" style="margin-bottom:10px;">${STORE_NAMES[o.store] || o.store} · ${o.status || ''}</div>
+        ${itemsHtml}
+        <div class="line-row"><strong>Total</strong><strong>${sar(o.amount)}</strong></div>`;
+      document.getElementById('sheet-back').classList.add('show');
+    }
+
+    function openCostSheet(encStore, encName, sold) {
+      const st = decodeURIComponent(encStore), nm = decodeURIComponent(encName);
+      const cur = foodCost[`${st}|${nm}`];
+      document.getElementById('sheet').innerHTML = `
+        <div class="sheet-head"><h3>Food cost</h3><button class="icon-btn" onclick="closeSheet()">✕</button></div>
+        <div class="card-title">${nm}</div>
+        <div class="card-meta">${STORE_NAMES[st] || st} · Sold: ${sold}</div>
+        <input class="modal-input" id="fc-input" type="number" step="0.01" min="0" value="${cur !== undefined ? Number(cur).toFixed(2) : ''}" placeholder="0.00" />
+        <button class="btn-primary" id="fc-save" type="button">Save</button>`;
+      document.getElementById('sheet-back').classList.add('show');
+      document.getElementById('fc-save').onclick = async () => {
+        const val = document.getElementById('fc-input').value.trim();
+        await fetch('/api/food-cost', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ store: st, name: nm, cost: val === '' ? null : Number(val) })
+        });
+        if (val === '') delete foodCost[`${st}|${nm}`]; else foodCost[`${st}|${nm}`] = Number(val);
+        closeSheet();
+        render();
+      };
+    }
+
+    function closeSheet() { document.getElementById('sheet-back').classList.remove('show'); }
+    document.getElementById('sheet-back').onclick = e => { if (e.target.id === 'sheet-back') closeSheet(); };
+
+    function pickCat(c) { menuCat = c; renderMenu(); }
+
+    function applyLanguage() {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('lang-btn').textContent = lang === 'ar' ? 'English' : 'العربية';
+      const titles = lang === 'ar'
+        ? { home: 'الرئيسية', orders: 'الطلبات', menu: 'القائمة', refunds: 'المرتجعات', reports: 'التقارير' }
+        : { home: 'Home', orders: 'Orders', menu: 'Menu', refunds: 'Refunds', reports: 'Reports' };
+      document.getElementById('page-title').textContent = titles[view] || 'Home';
+    }
+
+    function render() {
+      applyLanguage();
+      populatePlaceFilters();
+      const liveOrders = filtered(orders).filter(o => groupStatus(o.status) === 'progress').length;
+      const pendRefunds = filtered(refunds).filter(r => groupStatus(r.status) === 'progress').length;
+      const ob = document.getElementById('orders-badge');
+      const rb = document.getElementById('refunds-badge');
+      ob.textContent = liveOrders; ob.classList.toggle('show', liveOrders > 0);
+      rb.textContent = pendRefunds; rb.classList.toggle('show', pendRefunds > 0);
+
+      document.querySelectorAll('.view').forEach(v => v.classList.toggle('show', v.id === 'view-' + view));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === view));
+      if (view === 'home') renderHome();
+      if (view === 'orders') renderOrders();
+      if (view === 'menu') renderMenu();
+      if (view === 'refunds') renderRefunds();
+      if (view === 'reports') renderReports();
+    }
+
+    async function loadAll() {
+      const get = u => fetch(u).then(r => r.json()).catch(() => null);
+      const [o, m, rf, ov, fc] = await Promise.all([
+        get('/api/orders'), get('/api/menu'), get('/api/refunds'), get('/api/overview'), get('/api/food-cost')
+      ]);
+      orders = Array.isArray(o) ? o : [];
+      menuItems = Array.isArray(m) ? m : [];
+      refunds = (rf && Array.isArray(rf.refunds)) ? rf.refunds : [];
+      overview = ov || {};
+      foodCost = fc || {};
+      render();
+    }
+
+    document.querySelectorAll('.nav-btn').forEach(b => b.onclick = () => { view = b.dataset.view; render(); });
+    document.querySelectorAll('#portal-chips .chip').forEach(c => c.onclick = () => {
+      store = c.dataset.store;
+      restFilter = 'all'; branchFilter = 'all';
+      document.querySelectorAll('#portal-chips .chip').forEach(x => x.classList.toggle('active', x === c));
+      render();
+    });
+    document.querySelectorAll('#order-tabs .subtab').forEach(t => t.onclick = () => {
+      orderTab = t.dataset.tab;
+      document.querySelectorAll('#order-tabs .subtab').forEach(x => x.classList.toggle('active', x === t));
+      renderOrders();
+    });
+    document.getElementById('rest-select').onchange = e => { restFilter = e.target.value; branchFilter = 'all'; render(); };
+    document.getElementById('branch-select').onchange = e => { branchFilter = e.target.value; render(); };
+    document.getElementById('clear-place').onclick = () => { restFilter = 'all'; branchFilter = 'all'; render(); };
+    document.getElementById('lang-btn').onclick = () => { lang = lang === 'en' ? 'ar' : 'en'; localStorage.setItem('mhub_lang', lang); render(); };
+    document.getElementById('refresh-btn').onclick = loadAll;
+
+    loadAll();
+    setInterval(loadAll, 30000);
+  </script>
+</body>
+</html>

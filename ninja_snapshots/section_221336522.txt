@@ -1,0 +1,113 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221336522
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221336522
+Order Summary
+In Delivery
+
+Branch
+
+Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 12:11 AM
+
+Updated At
+
+2026/11/15, 12:43 AM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 35
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98206001	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98206000	Original Burger - أورجنال برجر	Original Burger - أورجنال برجر	1	34 SAR	34 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

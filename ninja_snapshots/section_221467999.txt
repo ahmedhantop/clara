@@ -1,0 +1,114 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221467999
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221467999
+Order Summary
+Completed
+
+Branch
+
+Burger Diwany - Mecca - Al Hamra Umm Al Jud
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 01:10 PM
+
+Updated At
+
+2026/11/15, 01:52 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 42.16
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98277372	Crunchy Mega Box - كرنشي ميجا بوكس	Crunchy Mega Box - كرنشي ميجا بوكس	1	42.16 SAR	42.16 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+2070179	Burger - البرجر	10997723	Chicken Burger - برجر دجاج	1	0 SAR	0 SAR	
+
+2070390	Bites - بايتس	10999098	Chicken Bites - تشيكن بايتس	1	0 SAR	0 SAR	
+
+2070392	Choose Your Sauce - اختر الصوص	10999107	White Sauce - وايت صوص	1	0 SAR	0 SAR	
+
+2070538	Choose - اختر	11000691	Cola - كولا	1	0 SAR	0 SAR	
+Print

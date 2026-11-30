@@ -1,0 +1,106 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222929352
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222929352
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany - Mecca - Al-Nawariyah
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 10:18 PM
+
+Updated At
+
+2026/11/18, 10:32 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 36
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99022528	Matilda Cake - ماتيلدا كيك	Matilda Cake - ماتيلدا كيك	1	35 SAR	35 SAR	
+
+99022527	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+Print

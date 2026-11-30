@@ -1,0 +1,359 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Orders List
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+Search by restaurant name or ID
+Search by branch name or ID
+Status
+
+Pick a Date
+
+Export Report
+ID	Branch	Status	Total	Created At	Actions
+224959823	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 37.00	2026/11/23, 05:07 PM	
+
+224950184	Beefo - Jeddah - Ar Rawdah	
+Completed
+	SAR 40.00	2026/11/23, 04:46 PM	
+
+224942394	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+In Delivery
+	SAR 35.00	2026/11/23, 04:28 PM	
+
+224927567	Burger Diwany - Mecca - Al-Nawariyah	
+Completed
+	SAR 41.00	2026/11/23, 03:55 PM	
+
+224926211	Burger Diwany - Jeddah - Al Murjan (Cloud Inside Beefo)	
+Completed
+	SAR 40.50	2026/11/23, 03:53 PM	
+
+224913719	Burger Diwany - Mecca - Al-Awali	
+Completed
+	SAR 40.00	2026/11/23, 03:21 PM	
+
+224897709	Beefo - Jeddah - An Naseem	
+Completed
+	SAR 64.26	2026/11/23, 02:39 PM	
+
+224881803	Burger Diwany - Mecca - Al-Nawariyah	
+Completed
+	SAR 63.40	2026/11/23, 01:59 PM	
+
+224879725	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 42.00	2026/11/23, 01:54 PM	
+
+224876631	Beefo - Jeddah - Ar Rawdah	
+Completed
+	SAR 140.00	2026/11/23, 01:50 PM	
+
+224872583	Burger Diwany - Mecca - Al-Nawariyah	
+Completed
+	SAR 74.00	2026/11/23, 01:35 PM	
+
+224856276	Burger Diwany - Mecca - Al-Nawariyah	
+Completed
+	SAR 147.00	2026/11/23, 12:51 PM	
+
+224844884	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 35.00	2026/11/23, 12:16 PM	
+
+224825909	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+Completed
+	SAR 77.45	2026/11/23, 11:01 AM	
+
+224820118	Burger Diwany -Taif - Aljal	
+Completed
+	SAR 54.00	2026/11/23, 10:33 AM	
+
+224816348	Chinken It - Makkah - Ibrahim Al Joufaili	
+Completed
+	SAR 50.00	2026/11/23, 10:13 AM	
+
+224815955	Chinken It - Makkah - Ibrahim Al Joufaili	
+Cancelled
+	SAR 50.00	2026/11/23, 10:11 AM	
+
+224808454	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
+Completed
+	SAR 55.40	2026/11/23, 09:26 AM	
+
+224807672	Beefo - Mecca - Al-Nawariyah (Cloud Inside Burger Diwany)	
+Completed
+	SAR 30.00	2026/11/23, 09:20 AM	
+
+224798523	Chinken It - Makkah - Ibrahim Al Joufaili	
+Completed
+	SAR 40.20	2026/11/23, 08:09 AM	
+
+224797047	Chinken It - Taif - Al Wessam	
+Completed
+	SAR 29.00	2026/11/23, 07:56 AM	
+
+224794750	Burger Diwany -Taif - Aljal	
+Completed
+	SAR 31.00	2026/11/23, 07:34 AM	
+
+224785916	Chinken It - Makkah - Ibrahim Al Joufaili	
+Completed
+	SAR 42.00	2026/11/23, 06:03 AM	
+
+224785676	Burger Diwany -Taif - Aljal	
+Completed
+	SAR 54.00	2026/11/23, 06:02 AM	
+
+224782689	Burger Diwany -Taif - Aljal	
+Completed
+	SAR 42.16	2026/11/23, 05:21 AM	
+
+224781971	Beefo - Jeddah - Al Safa	
+Completed
+	SAR 37.26	2026/11/23, 05:10 AM	
+
+224781634	Burger Diwany -Taif - Aljal	
+Completed
+	SAR 46.15	2026/11/23, 05:06 AM	
+
+224776875	Burger Diwany - Jeddah - Al Rawdah (Cloud Inside Beefo)	
+Completed
+	SAR 44.85	2026/11/23, 04:13 AM	
+
+224776693	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+Completed
+	SAR 55.00	2026/11/23, 04:11 AM	
+
+224775175	Beefo - Mecca - Al-Nawariyah (Cloud Inside Burger Diwany)	
+Completed
+	SAR 33.00	2026/11/23, 03:58 AM	
+
+224772719	Chinken It - Makkah - Ibrahim Al Joufaili	
+Completed
+	SAR 62.00	2026/11/23, 03:39 AM	
+
+224768777	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+Completed
+	SAR 53.00	2026/11/23, 03:12 AM	
+
+224766925	Chinken It - Taif - Al Wessam	
+Completed
+	SAR 31.00	2026/11/23, 03:01 AM	
+
+224766247	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
+Completed
+	SAR 54.40	2026/11/23, 02:57 AM	
+
+224760522	Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)	
+Completed
+	SAR 41.20	2026/11/23, 02:26 AM	
+
+224759374	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 54.40	2026/11/23, 02:21 AM	
+
+224754685	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 56.00	2026/11/23, 02:00 AM	
+
+224754001	Beefo - Jeddah - An Naseem	
+Completed
+	SAR 38.95	2026/11/23, 01:59 AM	
+
+224749976	Burger Diwany - Mecca - Al-Awali	
+Completed
+	SAR 42.00	2026/11/23, 01:45 AM	
+
+224750279	Burger Diwany - Jeddah - Al Safa (Cloud Inside Beefo)	
+Completed
+	SAR 48.85	2026/11/23, 01:41 AM	
+
+224747829	Chinken It - Taif - Al Wessam	
+Completed
+	SAR 55.40	2026/11/23, 01:33 AM	
+
+224747830	Beefo - Jeddah - An Naseem	
+Completed
+	SAR 62.00	2026/11/23, 01:33 AM	
+
+224744844	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+Completed
+	SAR 39.50	2026/11/23, 01:24 AM	
+
+224744947	Chinken It - Jeddah - Al Safa (Cloud Inside Beefo)	
+Completed
+	SAR 39.00	2026/11/23, 01:23 AM	
+
+224742874	Burger Diwany - Mecca - Al-Awali	
+Completed
+	SAR 152.00	2026/11/23, 01:19 AM	
+
+224742872	Burger Diwany - Mecca - Al-Nawariyah	
+Completed
+	SAR 81.00	2026/11/23, 01:16 AM	
+
+224738934	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+Completed
+	SAR 36.00	2026/11/23, 01:03 AM	
+
+224736767	Chinken It - Taif - Al Wessam	
+Completed
+	SAR 56.00	2026/11/23, 12:56 AM	
+
+224734603	Burger Diwany - Jeddah - Al Murjan (Cloud Inside Beefo)	
+Completed
+	SAR 34.50	2026/11/23, 12:49 AM	
+
+224730929	Beefo - Mecca - Al Hamra Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 35.00	2026/11/23, 12:37 AM	
+
+
+1-50
+50
+Previous
+Next
+-----parsed-----
+[
+ {
+  "heads": [],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ }
+]

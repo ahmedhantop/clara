@@ -1,0 +1,114 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221504122
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221504122
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 02:52 PM
+
+Updated At
+
+2026/11/15, 03:08 PM
+
+Payment Summary
+
+Items Qty
+
+4
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 138
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98296111	Marjan Fries - بطاطس المرجان	Marjan Fries - بطاطس المرجان	1	24 SAR	24 SAR	
+
+98296110	Double Beefo Burger - دبل بيفو برجر	Double Beefo Burger - دبل بيفو برجر	1	31 SAR	31 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1411025	Add - أضف	7620680	Fried Onion - بصل مقلي	1	5 SAR	5 SAR	
+
+98296109	Qasdeero - قصديرو	Qasdeero - قصديرو	1	35 SAR	35 SAR	
+
+98296108	Red Sea Balls - ريد سي بولز	Red Sea Balls - ريد سي بولز	2	24 SAR	48 SAR	
+Print

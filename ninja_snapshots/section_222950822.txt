@@ -1,0 +1,108 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222950822
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222950822
+Order Summary
+Completed
+
+Branch
+
+Burger Diwany - Mecca - Al-Awali
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 11:10 PM
+
+Updated At
+
+2026/11/18, 11:46 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 54
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99035158	Diwaniya Box - ديوانية بوكس	Diwaniya Box - ديوانية بوكس	1	54 SAR	54 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441573	Choose - اختر	7785815	Mix (1 Chicken+1 Beef) - ميكس (١ دجاج +١ لحم )	1	0 SAR	0 SAR	
+Print

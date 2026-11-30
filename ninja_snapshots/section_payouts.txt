@@ -1,0 +1,130 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Payouts
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Payouts
+Payment Information
+
+Bank
+
+-
+
+IBAN
+
+-
+
+Last Updated
+
+-
+
+Update
+Payout Dashboard
+Search Restaurant
+Note:
+Your payment will be received in your account within 5 business days from the transaction date, excluding weekends and holidays.
+BILLING TOTAL	BILLING DATE	RESTAURANT NAME
+17,724.37	11 Nov 2026 . Wednesday	Beefo
+22,848.20	11 Nov 2026 . Wednesday	Chicken It
+28,857.94	11 Nov 2026 . Wednesday	Burger Diwany
+15,859.87	26 Oct 2026 . Monday	Burger Diwany
+8,096.37	25 Oct 2026 . Sunday	Beefo
+14,277.01	25 Oct 2026 . Sunday	Chicken It
+14,454.92	13 Oct 2026 . Tuesday	Beefo
+25,034.74	13 Oct 2026 . Tuesday	Chicken It
+34,265.02	12 Oct 2026 . Monday	Burger Diwany
+9,998.81	27 Sep 2026 . Sunday	Beefo
+14,511.10	24 Sep 2026 . Thursday	Chicken It
+17,749.16	24 Sep 2026 . Thursday	Burger Diwany
+12,150.79	10 Sep 2026 . Thursday	Beefo
+16,034.26	10 Sep 2026 . Thursday	Chicken It
+30,425.63	10 Sep 2026 . Thursday	Burger Diwany
+6,496.09	23 Aug 2026 . Sunday	Beefo
+10,201.62	23 Aug 2026 . Sunday	Chicken It
+17,640.84	23 Aug 2026 . Sunday	Burger Diwany
+13,434.69	13 Aug 2026 . Thursday	Beefo
+17,164.85	13 Aug 2026 . Thursday	Chicken It
+34,407.97	13 Aug 2026 . Thursday	Burger Diwany
+6,538.69	27 Jul 2026 . Monday	Beefo
+8,433.44	27 Jul 2026 . Monday	Chicken It
+19,384.49	27 Jul 2026 . Monday	Burger Diwany
+13,214.61	14 Jul 2026 . Tuesday	Beefo
+14,800.32	14 Jul 2026 . Tuesday	Chicken It
+26,138.09	14 Jul 2026 . Tuesday	Burger Diwany
+8,530.12	29 Jun 2026 . Monday	Beefo
+10,413.22	29 Jun 2026 . Monday	Chicken It
+14,395.82	29 Jun 2026 . Monday	Burger Diwany
+13,231.06	11 Jun 2026 . Thursday	Beefo
+18,754.27	11 Jun 2026 . Thursday	Chicken It
+27,725.11	11 Jun 2026 . Thursday	Burger Diwany
+5,371.82	20 May 2026 . Wednesday	Beefo
+3,852.77	20 May 2026 . Wednesday	Chicken It
+8,908.67	20 May 2026 . Wednesday	Burger Diwany
+215.53	14 May 2026 . Thursday	Chicken It
+748.74	14 May 2026 . Thursday	Burger Diwany
+1-38
+50
+Previous
+Next

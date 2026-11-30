@@ -1,0 +1,106 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222907979
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222907979
+Order Summary
+Completed
+
+Branch
+
+Burger Diwany - Jeddah - Al Naseem (Cloud Inside Beefo)
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 09:32 PM
+
+Updated At
+
+2026/11/18, 10:08 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 35.5
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99010457	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+99010456	Bacon Jam Burger - بيكون جام	Bacon Jam Burger - بيكون جام	1	34.5 SAR	34.5 SAR	
+Print

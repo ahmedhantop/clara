@@ -1,0 +1,113 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221348256
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221348256
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 12:52 AM
+
+Updated At
+
+2026/11/15, 01:10 AM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 48
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98212326	Marjan Fries - بطاطس المرجان	Marjan Fries - بطاطس المرجان	1	24 SAR	24 SAR	
+
+98212325	Red Sea Balls - ريد سي بولز	Red Sea Balls - ريد سي بولز	1	24 SAR	24 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

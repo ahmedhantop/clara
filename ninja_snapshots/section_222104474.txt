@@ -1,0 +1,118 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222104474
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222104474
+Order Summary
+Completed
+
+Branch
+
+Burger Diwany - Mecca - Al Hamra Umm Al Jud
+
+Cancellation Reason
+
+Created At
+
+2026/11/16, 10:45 PM
+
+Updated At
+
+2026/11/16, 11:39 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 59.4
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98602292	Double Crunchy Maple Sriracha Combo - دبل كومبو كرنشي ميبل سيراتشا	Double Crunchy Maple Sriracha Combo - دبل كومبو كرنشي ميبل سيراتشا	1	59.4 SAR	59.4 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1443909	Choose burger - اختر البرجر	7793441	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443909	Choose burger - اختر البرجر	7793442	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443969	Fries - البطاطس	7793443	Fries - بطاطس	1	0 SAR	0 SAR	
+
+1443969	Fries - البطاطس	7793444	Fries - بطاطس	1	0 SAR	0 SAR	
+
+2397046	Choose - اختر	12486092	Coca-Cola - كولا	1	0 SAR	0 SAR	
+
+2397046	Choose - اختر	12486092	Coca-Cola - كولا	1	0 SAR	0 SAR	
+Print

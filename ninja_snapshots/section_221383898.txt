@@ -1,0 +1,117 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221383898
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221383898
+Order Summary
+In Delivery
+
+Branch
+
+Chinken It - Taif - Al Wessam
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 05:19 AM
+
+Updated At
+
+2026/11/15, 05:40 AM
+
+Payment Summary
+
+Items Qty
+
+4
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 58
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98230566	Original Sauce - صوص أورجنال	Original Sauce - صوص أورجنال	1	4 SAR	4 SAR	
+
+98230565	Regular Mac and Cheese - ماك آند تشيز عادي	Regular Mac and Cheese - ماك آند تشيز عادي	1	21 SAR	21 SAR	
+
+98230564	Truffle Chicken Fries - ترافل تشكن فرايز	Truffle Chicken Fries - ترافل تشكن فرايز	1	32 SAR	32 SAR	
+
+98230563	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

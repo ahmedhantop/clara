@@ -1,0 +1,122 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222970613
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222970613
+Order Summary
+In Delivery
+
+Branch
+
+Chinken It - Taif - Al Wessam
+
+Cancellation Reason
+
+Created At
+
+2026/11/19, 12:05 AM
+
+Updated At
+
+2026/11/19, 12:27 AM
+
+Payment Summary
+
+Items Qty
+
+5
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 191.01
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99046487	Shrimp - شرمب	Shrimp - شرمب	1	32 SAR	32 SAR	
+
+99046486	Garlic Sauce - صوص ثوم	Garlic Sauce - صوص ثوم	2	4 SAR	8 SAR	
+
+99046485	Dragon Bites - بايتس دراجون	Dragon Bites - بايتس دراجون	1	24 SAR	24 SAR	
+
+99046484	Hero Offer - العرض البطل	Hero Offer - العرض البطل	1	100.01 SAR	100.01 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1470242	Choose Your Type Of Dessert - اختر نوع الحلا الخاص بك	7940750	Matilda Cake - ماتيلدا كيك	1	0 SAR	0 SAR	
+
+1470243	Choose Your Type Of Burger - اختر نوع البرجر الخاص بك	7940746	Original Burger - اوريجنيال برجر	1	0 SAR	0 SAR	
+
+1470243	Choose Your Type Of Burger - اختر نوع البرجر الخاص بك	7940747	Maple Sriracha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1470241	Choose Your Type Of Fries - اختر نوع البطاطس الخاصة بك	7940749	Truffle Chicken Fries - ترفل تشكن فرايز	1	0 SAR	0 SAR	
+
+99046483	Date Molasses Bites - بايتس دبس التمر	Date Molasses Bites - بايتس دبس التمر	1	27 SAR	27 SAR	
+Print

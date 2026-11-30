@@ -1,0 +1,116 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222972695
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222972695
+Order Summary
+In Delivery
+
+Branch
+
+Beefo -Taif - Aljal (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/19, 12:10 AM
+
+Updated At
+
+2026/11/19, 12:28 AM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 53.5
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99047309	Qasdeero Black Angus Meal - قصديرو بلاك انجوس ميل	Qasdeero Black Angus Meal - قصديرو بلاك انجوس ميل	1	45.5 SAR	45.5 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+2315619	Burger Selection - اختيارك من البرجر	12060708	Qasdeero - قصديرو	1	0 SAR	0 SAR	
+
+2315620	Potato - البطاط	12060709	Fries - بطاطس مقلية	1	0 SAR	0 SAR	
+
+2315621	Select Your Drink - اختر المشروب	12060710	Pepsi - بيبسي	1	0 SAR	0 SAR	
+
+99047306	Marjan Sauce - المرجان صوص	Marjan Sauce - المرجان صوص	1	4 SAR	4 SAR	
+
+99047304	Fire Sauce - فاير صوص	Fire Sauce - فاير صوص	1	4 SAR	4 SAR	
+Print

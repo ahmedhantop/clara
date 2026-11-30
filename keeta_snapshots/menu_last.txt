@@ -1,0 +1,143 @@
+Brand
+Home
+Monitor my performance
+Performance
+TOP programme
+Orders
+Financials
+Reviews
+Reports
+Manage my store
+Store status
+Settings
+Menu
+Grow my business
+Traffic boost
+Promotion centre
+My promotions
+Explore my resources
+Academy
+Notifications
+Shawarma Um Ghaidaa
+Open
+0
+Was this course helpful to you?
+Yes
+No
+Notifications
+-----frame-----
+Items
+Modifiers
+Item status: All
+Preview
+Create item
+Categories
+Meals
+4
+Shawarma
+6
+Malfof
+1
+Fries
+2
+Sauces
+5
+Beverages
+4
+Make available
+Make unavailable
+Adjust pricing
+Bulk actions
+	
+	
+Items
+	Status	
+Delivery
+	
+Pickup
+	Action
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+
+
+	
+	
+Pepsi
+	
+	
+SAR
+ 
+4.5
+	
+SAR
+ 
+4.5
+	
+Edit
+
+
+	
+	
+Diet Pepsi
+	
+	
+SAR
+ 
+4.5
+	
+SAR
+ 
+4.5
+	
+Edit
+
+
+	
+	
+7 Up
+	
+	
+SAR
+ 
+4.5
+	
+SAR
+ 
+4.5
+	
+Edit
+
+
+	
+	
+Mirinda Orange
+	
+	
+SAR
+ 
+4.5
+	
+SAR
+ 
+4.5
+	
+Edit
+Filter
+Reset
+Close
+Copy menu to other stores
+Bulk edit
+Bulk upload images
+Bulk create via Excel
+Batch create via OCR

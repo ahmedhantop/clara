@@ -1,0 +1,115 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #219406781
+Beefo
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+219406781
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/10, 01:05 PM
+
+Updated At
+
+2026/11/10, 01:18 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 51
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+97133209	Red Sea Balls - ريد سي بولز	Red Sea Balls - ريد سي بولز	1	24 SAR	24 SAR	
+
+97133208	Double Beefo Burger - دبل بيفو برجر	Double Beefo Burger - دبل بيفو برجر	1	26 SAR	26 SAR	
+
+97133207	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

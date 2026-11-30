@@ -1,0 +1,129 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222947108
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222947108
+Order Summary
+In Kitchen
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 11:02 PM
+
+Updated At
+
+2026/11/18, 11:03 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 104.25
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99033636	Double Crunchy Maple Sriracha Combo - دبل كومبو كرنشي ميبل سيراتشا	Double Crunchy Maple Sriracha Combo - دبل كومبو كرنشي ميبل سيراتشا	1	59.4 SAR	59.4 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1443909	Choose burger - اختر البرجر	7793441	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443909	Choose burger - اختر البرجر	7793442	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443969	Fries - البطاطس	7793443	Fries - بطاطس	1	0 SAR	0 SAR	
+
+1443969	Fries - البطاطس	7793444	Fries - بطاطس	1	0 SAR	0 SAR	
+
+2397046	Choose - اختر	12486092	Coca-Cola - كولا	1	0 SAR	0 SAR	
+
+2397046	Choose - اختر	12486092	Coca-Cola - كولا	1	0 SAR	0 SAR	
+
+99033635	Crunchy Maple Sriracha Combo - كومبو كرنشي ميبل سيراتشا	Crunchy Maple Sriracha Combo - كومبو كرنشي ميبل سيراتشا	1	44.85 SAR	44.85 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1443970	Choose burger - اختر البرجر	7793446	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443971	Fries - البطاطس	7793448	Fries - بطاطس	1	0 SAR	0 SAR	
+
+2070538	Choose - اختر	11000691	Cola - كولا	1	0 SAR	0 SAR	
+Ready
+Print

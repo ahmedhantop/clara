@@ -1,0 +1,108 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221477410
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221477410
+Order Summary
+Completed
+
+Branch
+
+Chinken It - Taif - Al Wessam
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 01:37 PM
+
+Updated At
+
+2026/11/15, 02:16 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 80.4
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98282380	Combo Crunchy Maple Serracha XL - كومبو كرنشي ميبل سيراتشا اكس لارج	Combo Crunchy Maple Serracha XL - كومبو كرنشي ميبل سيراتشا اكس لارج	2	40.2 SAR	80.4 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1447683	Choose the drink - اختر المشروب	7810551	7 Up - سفن اب	1	0 SAR	0 SAR	
+Print

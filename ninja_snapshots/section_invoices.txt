@@ -1,0 +1,113 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Invoices
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Invoices
+Invoices Dashboard
+Search Restaurant
+Select Period
+Monthly Summary
+PERIOD	ID	INVOICE NUMBER	CURRENCY	RESTAURANT	ACTIONS
+
+November 2026
+				Burger Diwany	
+
+November 2026
+				Chicken It	
+
+November 2026
+				Beefo	
+
+October 2026
+				Burger Diwany	
+
+October 2026
+				Chicken It	
+
+October 2026
+				Beefo	
+
+September 2026
+				Burger Diwany	
+
+September 2026
+				Chicken It	
+
+September 2026
+				Beefo	
+
+August 2026
+				Burger Diwany	
+
+August 2026
+				Chicken It	
+
+August 2026
+				Beefo	
+1-50
+50
+Previous
+Next

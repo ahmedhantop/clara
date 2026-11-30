@@ -1,0 +1,108 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221435680
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221435680
+Order Summary
+Completed
+
+Branch
+
+Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 11:07 AM
+
+Updated At
+
+2026/11/15, 11:43 AM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 73
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98261274	Nashville Strips - ستربس ناشفل	Nashville Strips - ستربس ناشفل	2	34 SAR	68 SAR	
+
+98261273	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98261272	Fire It Sauce - صوص فاير إت	Fire It Sauce - صوص فاير إت	1	4 SAR	4 SAR	
+Print

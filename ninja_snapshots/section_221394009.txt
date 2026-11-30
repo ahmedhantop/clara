@@ -1,0 +1,113 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221394009
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221394009
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 06:56 AM
+
+Updated At
+
+2026/11/15, 07:16 AM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 50
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98235490	Tikka Fries - تيكا فرايز	Tikka Fries - تيكا فرايز	1	25 SAR	25 SAR	
+
+98235489	Chicken Tikka Sandwich - ساندويتش دجاج تيكا	Chicken Tikka Sandwich - ساندويتش دجاج تيكا	1	25 SAR	25 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

@@ -1,0 +1,119 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221393670
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221393670
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 06:54 AM
+
+Updated At
+
+2026/11/15, 07:15 AM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 81
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98235323	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98235322	Diwaniya Box - ديوانية بوكس	Diwaniya Box - ديوانية بوكس	1	54 SAR	54 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441573	Choose - اختر	7785815	Mix (1 Chicken+1 Beef) - ميكس (١ دجاج +١ لحم )	1	0 SAR	0 SAR	
+
+98235319	Rawasheen - رواشين	Rawasheen - رواشين	1	26 SAR	26 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

@@ -1,0 +1,96 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Reports
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Reports
+Revenue Dashboard
+Generate Summary Report
+Start Date
+2026-11-19
+End Date
+2026-11-26
+Restaurant
+Burger Diwany
+Branch
+Search by branch name or ID
+
+Summary
+
+Detailed
+
+Total Successful Orders
+
+256
+
+Gross Sales
+
+17045.05
+
+Revenue
+
+11327.34
+Revenue Trend
+Sales by Branch

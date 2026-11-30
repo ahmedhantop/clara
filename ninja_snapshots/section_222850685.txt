@@ -1,0 +1,114 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222850685
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222850685
+Order Summary
+Completed
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 07:32 PM
+
+Updated At
+
+2026/11/18, 08:24 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 75.52
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98978848	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+
+98978846	Nashville Crunchy Combo - ناشفيل كومبو كرنشي	Nashville Crunchy Combo - ناشفيل كومبو كرنشي	2	37.26 SAR	74.52 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441444	Fries - بطاطس	7776438	Beefo Fries - بيفو فرايز	1	0 SAR	0 SAR	
+
+1453878	Choose a drink with your meal - اختر مشروب وجبتك	7849295	Mirinda Citrus - ميرندا حمضيات	1	0 SAR	0 SAR	
+
+1442485	Sauce - الصوص	7785657	Honey sauce - صوص العسل	1	0 SAR	0 SAR	
+Print

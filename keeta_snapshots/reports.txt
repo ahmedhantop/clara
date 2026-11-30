@@ -1,0 +1,86 @@
+Brand
+Home
+Monitor my performance
+Performance
+TOP programme
+Orders
+Financials
+Reviews
+Reports
+Manage my store
+Store status
+Settings
+Menu
+Grow my business
+Traffic boost
+Promotion centre
+My promotions
+Explore my resources
+Academy
+Notifications
+3/3 stores
+0
+Was this course helpful to you?
+Yes
+No
+Notifications
+-----frame-----
+Reports
+Settings
+Download records
+Store data
+Order data
+Item data
+Promotion data
+Business data is compiled based on order completion dates
+*Select store
+Select all stores
+Select store by region
+Select store by ID
+You have selected 3 stores
+*Select period
+Select period
+-
+*Select metrics
+Select the metrics you need to download and analyse
+Select all data
+Business data
+Select all
+Earnings
+Sales
+Item sales
+Top-up to minimum
+Compensation
+Promotion expense
+Keeta promotion subsidies
+Commission
+Other expenses
+Delivery fee
+Valid orders
+Promotion data
+Select all
+Discount level
+Number of promotions
+Operational data
+Select all
+Total open duration (h)
+Platform closure duration (h)
+Manual closure duration (h)
+Other
+Total orders
+Cancelled orders
+Order prep time
+Metrics summary
+The metrics you selected will be shown below
+Default metrics
+Date
+Store ID
+Store name
+Submit
+Select store by ID
+Store groups
+Select a store ID group for easy and quick analysis
+You haven't set up a store ID group yet.
+Add new store ID group
+Directly enter store ID
+Enter store ID

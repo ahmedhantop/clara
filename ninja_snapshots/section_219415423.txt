@@ -1,0 +1,115 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #219415423
+Beefo
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+219415423
+Order Summary
+Ready To Pickup
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/10, 01:31 PM
+
+Updated At
+
+2026/11/10, 01:45 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 60
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+97138645	Red Sea Balls - ريد سي بولز	Red Sea Balls - ريد سي بولز	1	24 SAR	24 SAR	
+
+97138644	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+
+97138643	Matilda Cake - ماتيلدا كيك	Matilda Cake - ماتيلدا كيك	1	35 SAR	35 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

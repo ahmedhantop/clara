@@ -1,0 +1,118 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222882002
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222882002
+Order Summary
+Completed
+
+Branch
+
+Beefo - Jeddah - An Naseem
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 08:38 PM
+
+Updated At
+
+2026/11/18, 09:08 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 56
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98995563	Super Beefo Offer - عرض سوبر بيفو	Super Beefo Offer - عرض سوبر بيفو	1	55 SAR	55 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1410914	Options - اختيارات	7783813	Double Beefo Burger - دبل بيفو	1	0 SAR	0 SAR	
+
+1410914	Options - اختيارات	7790187	Crunchy Chicken - دجاج كرنشي	1	0 SAR	0 SAR	
+
+1443507	Fries - بطاطس	7791090	Beefo Fries - بيفو فرايز	1	0 SAR	0 SAR	
+
+1442190	Options - اختيارات	7783790	Garlic Parmesan - جارلك بارميزان	1	0 SAR	0 SAR	
+
+1442190	Options - اختيارات	7783791	Fire Sauce - فاير صوص	1	0 SAR	0 SAR	
+
+98995561	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+Print

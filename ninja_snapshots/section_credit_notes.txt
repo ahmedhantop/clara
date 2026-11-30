@@ -1,0 +1,112 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Credit Notes
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Credit Notes
+Search Restaurant
+Select Period
+ID	Credit Note Number	Currency	Period	Restaurant	Actions
+28012	SCR027718	SAR	2026-10	Burger Diwany	
+
+27871	SCR027859	SAR	2026-10	Beefo	
+
+27869	SCR027861	SAR	2026-10	Chicken It	
+
+25878	SCR024081	SAR	2026-9	Burger Diwany	
+
+25849	SCR024052	SAR	2026-9	Beefo	
+
+25708	SCR023911	SAR	2026-9	Chicken It	
+
+24422	SCR022619	SAR	2026-8	Burger Diwany	
+
+23855	SCR022051	SAR	2026-8	Beefo	
+
+23488	SCR021683	SAR	2026-8	Chicken It	
+
+21265	SCR020756	SAR	2026-7	Chicken It	
+
+21056	SCR020965	SAR	2026-7	Beefo	
+
+20942	SCR021079	SAR	2026-7	Burger Diwany	
+
+20537	SCR016394	SAR	2026-6	Beefo	
+
+20090	SCR016729	SAR	2026-6	Burger Diwany	
+
+18351	SCR018456	SAR	2026-6	Chicken It	
+
+15507	SCR016304	SAR	2026-5	Beefo	
+
+15506	SCR016302	SAR	2026-5	Burger Diwany	
+
+14462	SCR015260	SAR	2026-5	Chicken It	
+
+
+1-18
+50
+Previous
+Next

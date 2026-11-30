@@ -1,0 +1,117 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222945839
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222945839
+Order Summary
+In Kitchen
+
+Branch
+
+Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/18, 10:57 PM
+
+Updated At
+
+2026/11/18, 10:57 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 101
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99032296	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+99032294	0.96 SAR Offer - عرض 0.96 ريال سعودي	0.96 SAR Offer - عرض 0.96 ريال سعودي	1	100 SAR	100 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1977444	1 SR Product - صنف الريال	10494093	Nashville Mozzarella with Nashville Seasoning - موزريلا مع بهارات الناشفيل	1	0 SAR	0 SAR	
+
+1977443	Choose Your Sandwiches - أختر الساندوتشات	10494095	Original Burger - أورجنال برجر	1	33 SAR	33 SAR	
+
+1977443	Choose Your Sandwiches - أختر الساندوتشات	10494096	Maple Sriracha Burger - ميبل سيراتشا برجر	1	33 SAR	33 SAR	
+
+1977443	Choose Your Sandwiches - أختر الساندوتشات	10494096	Maple Sriracha Burger - ميبل سيراتشا برجر	1	33 SAR	33 SAR	
+Ready
+Print

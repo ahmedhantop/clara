@@ -1,0 +1,119 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #220303304
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+220303304
+Order Summary
+In Delivery
+
+Branch
+
+Beefo - Jeddah - Al Safa
+
+Cancellation Reason
+
+Created At
+
+2026/11/12, 04:48 PM
+
+Updated At
+
+2026/11/12, 04:58 PM
+
+Payment Summary
+
+Items Qty
+
+3
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 56
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+97637002	Cheese Fries - بطاطس بالجبن	Cheese Fries - بطاطس بالجبن	1	20 SAR	20 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1411025	Add - أضف	7620682	Jalapeno - هلابينو	1	4 SAR	4 SAR	
+
+97637001	Beefo Fries - بطاطس بيفو	Beefo Fries - بطاطس بيفو	1	1 SAR	1 SAR	
+
+97637000	Qasdeero - قصديرو	Qasdeero - قصديرو	1	35 SAR	35 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

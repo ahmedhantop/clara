@@ -1,0 +1,114 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221518348
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221518348
+Order Summary
+In Delivery
+
+Branch
+
+Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 03:35 PM
+
+Updated At
+
+2026/11/15, 03:54 PM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 70
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98302857	Nashville Crunchy Combo - كومبو ناشفيل كرنشي	Nashville Crunchy Combo - كومبو ناشفيل كرنشي	1	42 SAR	42 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1470244	Choose Your Type Of Drink - اختر نوع المشروب الخاص بك	7940784	Mirinda Citrus - ميرندا حمضيات	1	0 SAR	0 SAR	
+
+1444926	Fries - البطاطس	7797913	Chicken it fries - تشكن ات فرايز	1	0 SAR	0 SAR	
+
+1470245	Choose Your Type Of Sause - اختر نوع الصوص الخاص بك	7940790	Original Sauce - صوص أوريجنال	1	0 SAR	0 SAR	
+
+98302855	Dynamite Chicken Fries - دايناميت تشكن فرايز	Dynamite Chicken Fries - دايناميت تشكن فرايز	1	28 SAR	28 SAR	
+Print

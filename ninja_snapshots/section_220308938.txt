@@ -1,0 +1,116 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #220308938
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+220308938
+Order Summary
+In Kitchen
+
+Branch
+
+Burger Diwany - Mecca - Al Hamra Umm Al Jud
+
+Cancellation Reason
+
+Created At
+
+2026/11/12, 05:00 PM
+
+Updated At
+
+2026/11/12, 05:01 PM
+
+Payment Summary
+
+Items Qty
+
+1
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 54
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+97639715	Diwaniya Box - ديوانية بوكس	Diwaniya Box - ديوانية بوكس	1	54 SAR	54 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1441573	Choose - اختر	7785815	Mix (1 Chicken+1 Beef) - ميكس (١ دجاج +١ لحم )	1	0 SAR	0 SAR	
+Ready
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

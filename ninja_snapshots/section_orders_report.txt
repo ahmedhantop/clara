@@ -1,0 +1,75 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Orders Report
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders Report
+Generate Orders Report
+Restaurant
+Search by restaurant name or ID
+Branch
+Search by branch name or ID
+Select Days
+Last 7 days

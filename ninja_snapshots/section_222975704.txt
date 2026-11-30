@@ -1,0 +1,110 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #222975704
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+222975704
+Order Summary
+Ready To Pickup
+
+Branch
+
+Burger Diwany - Mecca - Al-Nawariyah
+
+Cancellation Reason
+
+Created At
+
+2026/11/19, 12:20 AM
+
+Updated At
+
+2026/11/19, 12:31 AM
+
+Payment Summary
+
+Items Qty
+
+4
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 48
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+99048849	Diwany Shrimp - شرمب الديوانية	Diwany Shrimp - شرمب الديوانية	1	34 SAR	34 SAR	
+
+99048848	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+99048847	Diwany Sauce - صوص الديوانية	Diwany Sauce - صوص الديوانية	2	4 SAR	8 SAR	
+
+99048846	Diet Cola - كولا لايت	Diet Cola - كولا لايت	1	5 SAR	5 SAR	
+Print

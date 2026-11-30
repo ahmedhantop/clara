@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Hub</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/hub.css') }}">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Restaurant Hub</div>
+    <nav id="nav">
+      <a href="#home" data-view="home">Home</a>
+      <a href="#orders" data-view="orders"><span class="nav-label">Orders<span class="nav-badge" id="orders-badge"></span></span></a>
+      <a href="#refunds" data-view="refunds"><span class="nav-label">Refunds<span class="nav-badge" id="refunds-badge"></span></span></a>
+  
+      <a href="#menu" data-view="menu">Menu</a>
+      <a href="#reports" data-view="reports">Reports</a>
+    </nav>
+    <a class="back" href="/old">Old dashboard</a>
+  </aside>
+
+  <main>
+    <div class="appbar">
+      <h1 id="page-title" class="appbar-title">Home</h1>
+      <div class="notif">
+        <button id="notif-btn" class="notif-btn" type="button" title="Notifications" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/><path d="M12 3v2"/></svg>
+          <span id="notif-badge" class="notif-badge"></span>
+        </button>
+        <div id="notif-panel" class="notif-panel"></div>
+      </div>
+      <select id="lang-select" class="lang-select" aria-label="Language">
+        <option value="" selected disabled>Select Language</option>
+        <option value="en" data-no-tr>English</option>
+        <option value="ar" data-no-tr>العربية</option>
+      </select>
+      <div class="user" id="user-box" title="Click to change the name">
+        <span class="avatar"><svg viewBox="0 0 40 40" width="46" height="46"><defs><linearGradient id="av" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1e88e5"/><stop offset="1" stop-color="#1565c0"/></linearGradient></defs>
+          <circle cx="20" cy="20" r="20" fill="url(#av)"/><path d="M40 20A20 20 0 0 1 20 40L12 32 28 12z" fill="#0d47a1" opacity=".35"/>
+          <circle cx="20" cy="15" r="6.5" fill="#fff"/><path d="M8.5 31c1.5-6 6-9 11.5-9s10 3 11.5 9z" fill="#fff"/></svg></span>
+        <span id="user-name" class="user-name" data-no-tr></span>
+        <input id="user-input" class="user-input" maxlength="40">
+      </div>
+    </div>
+    <header class="topbar">
+      <div class="filter" id="store-filter">
+        <button data-store="all">All</button>
+        <button data-store="keeta">Keeta</button>
+        <button data-store="hungerstation">HungerStation</button>
+        <button data-store="jahez">Jahez</button>
+        <button data-store="ninja">Ninja</button>
+      </div>
+    </header>
+
+    <section id="view-home" class="view">
+      <h2>Today's overview</h2>
+      <div class="cards" id="home-cards"></div>
+      <h2>Portal figures</h2>
+      <div class="cards" id="portal-cards"></div>
+    </section>
+
+    <section id="view-orders" class="view">
+      <div class="tabs" id="tabs">
+        <button data-tab="all">All <span></span></button>
+        <button data-tab="progress">In progress <span></span></button>
+        <button data-tab="completed">Completed <span></span></button>
+        <button data-tab="cancelled">Cancelled <span></span></button>
+      </div>
+      <table class="orders">
+        <thead><tr><th>Status</th><th>Order</th><th>Store</th><th>Items</th><th class="r">Total</th></tr></thead>
+        <tbody id="orders-body"></tbody>
+      </table>
+    </section>
+
+    <section id="view-refunds" class="view"><div id="refunds-box"></div></section>
+
+    <section id="view-keeta" class="view"><div id="keeta-sections"></div></section>
+
+    <section id="view-menu" class="view"><div id="menu-box"></div></section>
+
+    <section id="view-reports" class="view"><div id="reports-box"></div></section>
+  </main>
+
+  <div id="overlay" class="overlay"></div>
+  <aside id="panel" class="panel"></aside>
+
+  <script src="{{ url_for('static', filename='js/hub.js') }}"></script>
+ <script type="module">
+    import { db, auth } from "./firebase-config.js";
+    console.log("Firebase connected:", db, auth);
+  </script>
+</body>
+</html>

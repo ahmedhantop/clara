@@ -1,0 +1,53 @@
+Brand
+Home
+Monitor my performance
+Performance
+TOP programme
+Orders
+Financials
+Reviews
+Reports
+Manage my store
+Store status
+Settings
+Menu
+Grow my business
+Traffic boost
+Promotion centre
+My promotions
+Explore my resources
+Academy
+Notifications
+3 stores
+0
+Was this course helpful to you?
+Yes
+No
+Notifications
+-----frame-----
+Store status
+All status
+All accepted order types
+Bulk edit
+Bulk edit accepted order types
+Selected: 0
+	Store ID	Store name	Region	Opening hours	Status	Order types
+
+	1430261808	Shawarma Um Ghaidaa(البديع)	Abha	12:00 AM-01:30 AM; 04:00 AM-11:59 PM	
+Open
+	
+Delivery: On / Pickup: On
+
+
+	1430271782	Om Ghida Shawarma(المنسك)	Abha	12:00 AM-01:56 AM; 04:00 PM-11:59 PM	
+Open
+	
+Delivery: On / Pickup: On
+
+
+	1430282808	Om Ghida Shawarma(المحالة)	Abha	12:00 AM-01:30 AM; 04:00 PM-11:59 PM	
+Close until further notice
+	
+Delivery: Off / Pickup: Off
+Total: 3
+1

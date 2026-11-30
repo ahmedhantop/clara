@@ -1,0 +1,121 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+order #221401837
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders List
+221401837
+Order Summary
+In Delivery
+
+Branch
+
+Burger Diwany -Taif - Aljal
+
+Cancellation Reason
+
+Created At
+
+2026/11/15, 07:56 AM
+
+Updated At
+
+2026/11/15, 08:12 AM
+
+Payment Summary
+
+Items Qty
+
+2
+
+Payment Method
+
+ONLINE
+
+Total
+
+SAR 45.85
+
+Items
+ID	Product	Variant	Quantity	Unit Price	Total	Actions
+98240415	Fries - بطاطس مقلية	Fries - بطاطس مقلية	1	1 SAR	1 SAR	
+
+98240410	Crunchy Maple Sriracha Combo - كومبو كرنشي ميبل سيراتشا	Crunchy Maple Sriracha Combo - كومبو كرنشي ميبل سيراتشا	1	44.85 SAR	44.85 SAR	
+
+
+Topping ID	Topping Name	Option ID	Option Name	Quantity	Unit Price	Total	Actions
+1443970	Choose burger - اختر البرجر	7793446	Maple sriratcha - ميبل سيراتشا	1	0 SAR	0 SAR	
+
+1443971	Fries - البطاطس	7793448	Fries - بطاطس	1	0 SAR	0 SAR	
+
+2070538	Choose - اختر	11000690	Coke Zero - كوكاكولا زيرو	1	0 SAR	0 SAR	
+Print
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

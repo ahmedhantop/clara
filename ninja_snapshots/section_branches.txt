@@ -1,0 +1,185 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Branches
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Branches
+Search Restaurant
+ID	English Name	Arabic Name	Status	Created At	Actions
+72418	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	بيفو - الطائف - الجال (سحابي داخل ديوانية برجر)	
+Available
+	2026/10/20, 11:42 AM	
+Update working times
+
+72417	Beefo - Mecca - Al-Nawariyah (Cloud Inside Burger Diwany)	بيفو - مكة المكرمة - النوارية (سحابي داخل ديوانية برجر)	
+Available
+	2026/10/20, 11:42 AM	
+Update working times
+
+71240	Burger Diwany - Jeddah - Al Naseem (Cloud Inside Beefo)	ديوانية برجر - جدة - النسيم (سحابي داخل بيفو)	
+Available
+	2026/10/04, 12:07 PM	
+Update working times
+
+71239	Burger Diwany - Jeddah - Al Murjan (Cloud Inside Beefo)	ديوانية برجر - جدة - المرجان (سحابي داخل بيفو)	
+Available
+	2026/10/04, 12:07 PM	
+Update working times
+
+71238	Burger Diwany - Jeddah - Al Rawdah (Cloud Inside Beefo)	ديوانية برجر - جدة - الروضة (سحابي داخل بيفو)	
+Available
+	2026/10/04, 12:07 PM	
+Update working times
+
+71237	Burger Diwany - Jeddah - Al Safa (Cloud Inside Beefo)	ديوانية برجر - جدة - الصفا (سحابي داخل بيفو)	
+Available
+	2026/10/04, 12:07 PM	
+Update working times
+
+70576	Chicken It - Jeddah - Al Murjan (Cloud Inside Beefo)	تشكن ات - جدة - المرجان (سحابي داخل بيفو)	
+Available
+	2026/09/20, 11:35 AM	
+Update working times
+
+70575	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	تشكن ات - مكة - الحمراء - ام الجود (سحابي داخل ديوانية برجر)	
+Available
+	2026/09/20, 11:35 AM	
+Update working times
+
+68288	Chicken It - Jeddah - Al Rawdah (Cloud Inside Beefo)	تشكن ات - جدة - الروضة (سحابي داخل بيفو)	
+Available
+	2026/08/24, 05:06 PM	
+Update working times
+
+68132	Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)	تشكن ات - مكة المكرمة - النوارية - (سحابي داخل ديوانية برجر)	
+Available
+	2026/08/23, 11:18 AM	
+Update working times
+
+66709	Chinken It - Jeddah - Al Safa (Cloud Inside Beefo)	تشكن ات - جدة - الصفا (سحابي داخل بيفو)	
+Available
+	2026/08/04, 10:47 AM	
+Update working times
+
+66708	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	تشكن ات - جدة - النسيم (سحابي داخل بيفو)	
+Available
+	2026/08/04, 10:47 AM	
+Update working times
+
+59770	Beefo - Jeddah - An Naseem	بيفو - جدة - النسيم	
+Available
+	2026/04/21, 03:08 PM	
+Update working times
+
+59769	Beefo - Jeddah - Al Safa	بيفو - جدة - الصفا	
+Available
+	2026/04/21, 03:08 PM	
+Update working times
+
+59768	Beefo - Jeddah - Ar Rawdah	بيفو - جدة - الروضة	
+Available
+	2026/04/21, 03:08 PM	
+Update working times
+
+59767	Beefo - Jeddah - Al Murjan	بيفو - جدة - المرجان	
+Available
+	2026/04/21, 03:08 PM	
+Update working times
+
+59738	Chinken It - Taif - Al Wessam	تشكن ات - الطائف - الوسام	
+Available
+	2026/04/21, 12:11 PM	
+Update working times
+
+59737	Chinken It - Makkah - Ibrahim Al Joufaili	تشكن ات - مكة المكرمة - إبراهيم الجفيلي	
+Available
+	2026/04/21, 12:11 PM	
+Update working times
+
+59649	Burger Diwany - Mecca - Al-Awali	ديوانية برجر - مكة المكرمة - العوالي	
+Available
+	2026/04/20, 01:30 PM	
+Update working times
+
+59648	Burger Diwany - Mecca - Al Hamra Umm Al Jud	ديوانية برجر - مكة المكرمة - الحمراء أم الجود	
+Available
+	2026/04/20, 01:30 PM	
+Update working times
+
+59647	Burger Diwany - Mecca - Al-Nawariyah	ديوانية برجر - مكة المكرمة - النوارية	
+Available
+	2026/04/20, 01:30 PM	
+Update working times
+
+59646	Burger Diwany -Taif - Aljal	ديوانية برجر - الطائف - الجال	
+Available
+	2026/04/20, 01:30 PM	
+Update working times
+
+
+1-22
+50
+Previous
+Next
