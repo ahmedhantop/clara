@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,20 +8,24 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3 stores
+23 stores
+Feedback
 0
 Was this course helpful to you?
 Yes
 No
 Notifications
 -----frame-----
+To use the “Promotion centre”, please select a store first

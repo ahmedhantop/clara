@@ -1,12 +1,15 @@
 Menu
+1
+23
+0
 
 Help Center
 
-A
+NM
 
-Al sufrah Al Arabia - Waly Al Ahd
+Chicken It - Al Awali
 
-<<<<, Mecca, Kingdom of Saudi Arabia
+,,,,,,,,,, Mecca, Kingdom of Saudi Arabia
 
 Dashboard
 Monitor your performance
@@ -22,6 +25,7 @@ Grow your business
 Advertising
 Promotions
 Manage your business
+Payments
 Menu
 Compensations
 Opening Times
@@ -38,31 +42,25 @@ more_vert
 add
 Add a category
 
-Savings Offers
-
-6 Products
-
-chevron_right
-
-Meat
+Burgers
 
 5 Products
 
 chevron_right
 
-Chicken
+Fries And Appetizers
 
-15 Products
-
-chevron_right
-
-Edams
-
-6 Products
+4 Products
 
 chevron_right
 
-Salads
+Sauces
+
+4 Products
+
+chevron_right
+
+Beverages
 
 5 Products
 
@@ -74,20 +72,30 @@ Desserts
 
 chevron_right
 
-Drinks And Dairy
+Matilda Cake
 
-6 Products
+1 Products
+
+chevron_right
+
+Meals
+
+3 Products
 
 chevron_right
 
-Side Dishes
+Nashville
 
-10 Products
-
-4
+2 Products
 
 chevron_right
-Drinks And Dairy
+
+Our New
+
+3 Products
+
+chevron_right
+Burgers
 stylus
 
 add
@@ -95,75 +103,58 @@ Add
 
 add_a_photo
 
-Large Family Pepsi
+Crunchy Chicken
 
-The soft drink with a unique and refreshing flavour
+Our crunchy chicken, a slice of cheese, white sauce, lettuce, served in bevo's special bread
 
-No options
+View options
 
-Launch a promotion
-
-SAR 13.00
+SAR 27.00
 
 add_a_photo
 
-Small Pepsi
+Double Beef
 
-Refreshing carbonated soft drink
+2 slices of meat, a slice of cheese, bevo sauce, lettuce, served in bevo's special bread
 
-No options
+View options
 
-Launch a promotion
-
-SAR 4.50
+SAR 27.00
 
 add_a_photo
 
-Water
+Truffle Beef
 
-Bottled mineral water
+Two steak slices with truffle sauce, arugula, fried onions and cheese (if you like truffles, you will love bevo)
 
 No options
 
-Launch a promotion
-
-SAR 1.50
+SAR 30.00
 
 add_a_photo
 
-Alqariyah Laban
+Maple Sriracha Burger
 
-Fresh alqariyah laban
+The crunchy bevo chicken you love, smothered in a maple sriracha sauce (sweet with a hint of heat), served with lettuce and coleslaw, and of course served in bevo bread.
 
 No options
 
-Launch a promotion
-
-SAR 4.50
+SAR 30.00
 
 add_a_photo
 
-Almarai Laban
+Super Beefo Offer
 
-Fresh almarai milk
+Enjoy two burgers of your choice with fries and two sauces of your choice.
 
-No options
+View options
+sell
 
-Launch a promotion
+25% OFF
 
-SAR 3.00
+SAR 74.00
 
-add_a_photo
-
-Yogurt
-
-Fresh plain yogurt made from pure cow's milk
-
-No options
-
-Launch a promotion
-
-SAR 3.00
+Base price
 
 Need help?
 View More
@@ -171,12 +162,6 @@ View More
 Compliance with SFDA Regulation
 
 SFDA Regulation
-
-New! Sort your menu from here
-
-Click here to open the more menu and click on “Sort” to sort categories, products, option groups or options. Once done click on “Done sorting”
-
-Got it
 -----frame-----
 
 -----frame-----

@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,17 +8,20 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3 stores
+23 stores
+Feedback
 0
 Was this course helpful to you?
 Yes
@@ -33,21 +36,65 @@ Bulk edit accepted order types
 Selected: 0
 	Store ID	Store name	Region	Opening hours	Status	Order types
 
-	1430261808	Shawarma Um Ghaidaa(البديع)	Abha	12:00 AM-01:30 AM; 04:00 AM-11:59 PM	
+	1430377579	Beefo(بيفو ساسكو الزايدي)	Makkah	12:00 AM-11:59 PM	
 Open
 	
-Delivery: On / Pickup: On
+Delivery: On
 
 
-	1430271782	Om Ghida Shawarma(المنسك)	Abha	12:00 AM-01:56 AM; 04:00 PM-11:59 PM	
+	1430370421	Beefo(الطايف)	Al Taif	12:00 AM-11:59 PM	
 Open
 	
-Delivery: On / Pickup: On
+Delivery: On
 
 
-	1430282808	Om Ghida Shawarma(المحالة)	Abha	12:00 AM-01:30 AM; 04:00 PM-11:59 PM	
-Close until further notice
+	1430384487	Beefo(النوارية)	Makkah	12:00 AM-11:59 PM	
+Open
 	
-Delivery: Off / Pickup: Off
-Total: 3
+Delivery: On
+
+
+	1430392406	Diwanyat Burger(النسيم)	Jeddah	12:00 AM-11:59 PM	
+Open
+	
+Delivery: On
+
+
+	1430431801	Diwaniya Burger(الروضة)	Jeddah	12:00 AM-11:59 PM	
+Open
+	
+Delivery: On
+
+
+	1430394382	Diwaniyah Burger(المرجااان)	Jeddah	12:00 AM-05:00 AM; 01:00 PM-11:59 PM	
+Open
+	
+Delivery: On
+
+
+	1430435765	Burger Diwaniya(الصفا)	Jeddah	12:00 AM-11:59 PM	
+Open
+	
+Delivery: On
+
+
+	1430386390	Chicken it(المرجاان)	Jeddah	12:00 AM-05:00 AM; 01:00 PM-11:59 PM	
+Open
+	
+Delivery: On
+
+
+	1430382418	chicken it(الحمراء)	Makkah	12:00 AM-11:59 PM	
+Open
+	
+Delivery: On
+
+
+	1430396862	chicken it(الروضة)	Jeddah	12:00 AM-11:59 PM	
+Open
+	
+Delivery: On
+Total: 23
 1
+2
+3

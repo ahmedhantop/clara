@@ -74,205 +74,205 @@ Pick a Date
 
 Export Report
 ID	Branch	Status	Total	Created At	Actions
-226252442	Beefo - Jeddah - Al Safa	
-In Delivery
-	SAR 70.00	2026/11/26, 04:15 PM	
-
-226250727	Burger Diwany - Mecca - Al-Awali	
+239926976	Burger Diwany - Jeddah - Al Safa (Cloud Inside Beefo)	
 In Kitchen
-	SAR 221.40	2026/11/26, 04:12 PM	
+	SAR 65.00	2026/12/26, 09:39 PM	
 
-226238293	Beefo - Jeddah - Ar Rawdah	
+239917680	Beefo - Jeddah - An Naseem	
+In Delivery
+	SAR 56.00	2026/12/26, 09:20 PM	
+
+239911833	Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)	
 Completed
-	SAR 88.00	2026/11/26, 03:47 PM	
+	SAR 114.80	2026/12/26, 09:09 PM	
 
-226237003	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+239903651	Burger Diwany -Taif - Aljal	
 Completed
-	SAR 55.00	2026/11/26, 03:44 PM	
+	SAR 59.00	2026/12/26, 08:55 PM	
 
-226231200	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+239903586	Chicken It - Jeddah - Al Murjan (Cloud Inside Beefo)	
 Completed
-	SAR 40.00	2026/11/26, 03:32 PM	
+	SAR 35.00	2026/12/26, 08:53 PM	
 
-226209826	Chinken It - Makkah - Ibrahim Al Joufaili	
+239892590	Beefo - Jeddah - Al Safa	
 Completed
-	SAR 67.00	2026/11/26, 02:45 PM	
+	SAR 35.00	2026/12/26, 08:32 PM	
 
-226205710	Burger Diwany -Taif - Aljal	
+239886881	Burger Diwany - Mecca - Al Hamra Umm Al Jud	
 Completed
-	SAR 45.00	2026/11/26, 02:37 PM	
+	SAR 47.00	2026/12/26, 08:21 PM	
 
-226204425	Burger Diwany -Taif - Aljal	
+239886420	Beefo - Jeddah - An Naseem	
 Completed
-	SAR 40.00	2026/11/26, 02:34 PM	
+	SAR 135.78	2026/12/26, 08:20 PM	
 
-226196921	Burger Diwany - Mecca - Al-Awali	
+239878716	Chinken It - Makkah - Ibrahim Al Joufaili	
 Completed
-	SAR 95.00	2026/11/26, 02:17 PM	
+	SAR 62.00	2026/12/26, 08:07 PM	
 
-226189411	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+239867687	Chinken It - Taif - Al Wessam	
 Completed
-	SAR 40.20	2026/11/26, 02:00 PM	
+	SAR 42.00	2026/12/26, 07:44 PM	
 
-226187192	Beefo - Jeddah - Al Safa	
+239866137	Chinken It - Makkah - Ibrahim Al Joufaili	
 Completed
-	SAR 39.00	2026/11/26, 01:55 PM	
+	SAR 68.00	2026/12/26, 07:42 PM	
 
-226174343	Beefo - Mecca - Al-Nawariyah (Cloud Inside Burger Diwany)	
+239851429	Beefo - Jeddah - Al Murjan	
 Completed
-	SAR 105.00	2026/11/26, 01:26 PM	
+	SAR 35.00	2026/12/26, 07:13 PM	
 
-226173533	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
+239846765	Burger Diwany - Mecca - Al Hamra Umm Al Jud	
 Completed
-	SAR 45.50	2026/11/26, 01:24 PM	
+	SAR 90.00	2026/12/26, 07:05 PM	
 
-226173079	Burger Diwany - Mecca - Al Hamra Umm Al Jud	
+239841509	Burger Diwany - Mecca - Al Hamra Umm Al Jud	
 Completed
-	SAR 45.00	2026/11/26, 01:23 PM	
+	SAR 55.00	2026/12/26, 06:53 PM	
 
-226168553	Burger Diwany -Taif - Aljal	
+239836903	Beefo - Jeddah - An Naseem	
 Completed
-	SAR 73.00	2026/11/26, 01:13 PM	
+	SAR 37.95	2026/12/26, 06:45 PM	
 
-226164757	Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)	
+239836916	Burger Diwany - Jeddah - Al Rawdah (Cloud Inside Beefo)	
 Completed
-	SAR 66.00	2026/11/26, 01:05 PM	
+	SAR 59.00	2026/12/26, 06:44 PM	
 
-226165059	Burger Diwany - Jeddah - Al Murjan (Cloud Inside Beefo)	
+239822660	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
 Completed
-	SAR 35.00	2026/11/26, 01:05 PM	
+	SAR 69.40	2026/12/26, 06:17 PM	
 
-226163622	Beefo - Jeddah - Al Safa	
+239814768	Chinken It - Jeddah - Al Safa (Cloud Inside Beefo)	
 Completed
-	SAR 54.00	2026/11/26, 01:02 PM	
+	SAR 68.00	2026/12/26, 06:00 PM	
 
-226157058	Beefo - Mecca - Al-Nawariyah (Cloud Inside Burger Diwany)	
+239813395	Chinken It - Makkah - Ibrahim Al Joufaili	
 Completed
-	SAR 103.26	2026/11/26, 12:45 PM	
+	SAR 62.20	2026/12/26, 05:56 PM	
 
-226156331	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+239805882	Burger Diwany - Mecca - Al-Nawariyah	
 Completed
-	SAR 53.00	2026/11/26, 12:43 PM	
+	SAR 65.00	2026/12/26, 05:39 PM	
 
-226147059	Burger Diwany - Jeddah - Al Naseem (Cloud Inside Beefo)	
+239801262	Beefo - Jeddah - Al Safa	
 Completed
-	SAR 55.00	2026/11/26, 12:17 PM	
+	SAR 35.00	2026/12/26, 05:28 PM	
 
-226145760	Beefo - Jeddah - An Naseem	
+239796728	Burger Diwany -Taif - Aljal	
 Completed
-	SAR 145.00	2026/11/26, 12:14 PM	
+	SAR 55.00	2026/12/26, 05:18 PM	
 
-226130630	Beefo - Mecca - Al Hamra Umm Al Jud (Cloud Inside Burger Diwany)	
+239796160	Burger Diwany -Taif - Aljal	
 Completed
-	SAR 38.50	2026/11/26, 11:21 AM	
+	SAR 64.00	2026/12/26, 05:17 PM	
 
-226120163	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
-Cancelled
-	SAR 30.00	2026/11/26, 10:40 AM	
-
-226119924	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
-Cancelled
-	SAR 30.00	2026/11/26, 10:39 AM	
-
-226112496	Beefo - Jeddah - Al Safa	
+239776805	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
 Completed
-	SAR 27.00	2026/11/26, 10:03 AM	
+	SAR 70.00	2026/12/26, 04:35 PM	
 
-226108144	Chinken It - Taif - Al Wessam	
+239766736	Burger Diwany - Mecca - Al-Awali	
 Completed
-	SAR 59.40	2026/11/26, 09:40 AM	
+	SAR 37.00	2026/12/26, 04:13 PM	
 
-226107182	Chinken It - Taif - Al Wessam	
+239763080	Beefo - Jeddah - Ar Rawdah	
 Completed
-	SAR 34.00	2026/11/26, 09:34 AM	
+	SAR 73.95	2026/12/26, 04:06 PM	
 
-226101620	Chinken It - Makkah - Ibrahim Al Joufaili	
+239751770	Beefo - Jeddah - Al Safa	
 Completed
-	SAR 43.00	2026/11/26, 09:02 AM	
+	SAR 35.00	2026/12/26, 03:39 PM	
 
-226101284	Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)	
+239736629	Burger Diwany - Mecca - Al-Awali	
 Completed
-	SAR 40.20	2026/11/26, 08:59 AM	
+	SAR 36.00	2026/12/26, 03:03 PM	
 
-226098277	Beefo - Mecca - Al-Nawariyah (Cloud Inside Burger Diwany)	
+239734310	Chicken It - Jeddah - Al Murjan (Cloud Inside Beefo)	
 Completed
-	SAR 49.00	2026/11/26, 08:39 AM	
+	SAR 35.00	2026/12/26, 02:57 PM	
 
-226097683	Burger Diwany -Taif - Aljal	
+239729831	Beefo - Jeddah - An Naseem	
 Completed
-	SAR 65.00	2026/11/26, 08:35 AM	
+	SAR 56.00	2026/12/26, 02:46 PM	
 
-226094804	Burger Diwany - Mecca - Al-Awali	
+239720554	Beefo - Jeddah - An Naseem	
 Completed
-	SAR 59.40	2026/11/26, 08:15 AM	
+	SAR 107.00	2026/12/26, 02:24 PM	
 
-226094356	Burger Diwany - Mecca - Al-Awali	
+239718103	Burger Diwany - Mecca - Al-Nawariyah	
 Completed
-	SAR 80.00	2026/11/26, 08:13 AM	
+	SAR 59.40	2026/12/26, 02:18 PM	
 
-226094085	Chinken It - Taif - Al Wessam	
+239696711	Burger Diwany -Taif - Aljal	
 Completed
-	SAR 56.00	2026/11/26, 08:10 AM	
+	SAR 60.40	2026/12/26, 01:29 PM	
 
-226091022	Beefo - Mecca - Al Hamra Umm Al Jud (Cloud Inside Burger Diwany)	
+239685380	Chinken It - Taif - Al Wessam	
 Completed
-	SAR 38.50	2026/11/26, 07:49 AM	
+	SAR 54.40	2026/12/26, 01:01 PM	
 
-226089394	Chinken It - Jeddah - Al Safa (Cloud Inside Beefo)	
+239681593	Burger Diwany - Mecca - Al-Nawariyah	
 Completed
-	SAR 35.00	2026/11/26, 07:37 AM	
+	SAR 35.50	2026/12/26, 12:51 PM	
 
-226086306	Burger Diwany -Taif - Aljal	
+239676921	Burger Diwany - Mecca - Al Hamra Umm Al Jud	
 Completed
-	SAR 45.15	2026/11/26, 07:15 AM	
+	SAR 66.00	2026/12/26, 12:38 PM	
 
-226084714	Beefo - Mecca - Al Hamra Umm Al Jud (Cloud Inside Burger Diwany)	
+239674877	Beefo - Jeddah - An Naseem	
 Completed
-	SAR 38.50	2026/11/26, 07:02 AM	
+	SAR 36.00	2026/12/26, 12:34 PM	
 
-226083037	Beefo - Mecca - Al Hamra Umm Al Jud (Cloud Inside Burger Diwany)	
+239664642	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
 Completed
-	SAR 39.50	2026/11/26, 06:49 AM	
+	SAR 39.00	2026/12/26, 11:58 AM	
 
-226080586	Beefo - Jeddah - Al Safa	
+239660543	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
 Completed
-	SAR 37.95	2026/11/26, 06:30 AM	
+	SAR 42.00	2026/12/26, 11:46 AM	
 
-226076083	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+239653441	Beefo - Jeddah - An Naseem	
 Completed
-	SAR 40.20	2026/11/26, 05:56 AM	
+	SAR 41.00	2026/12/26, 11:15 AM	
 
-226074063	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+239645365	Chinken It - Taif - Al Wessam	
 Completed
-	SAR 60.40	2026/11/26, 05:36 AM	
+	SAR 85.40	2026/12/26, 10:41 AM	
 
-226073659	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
+239637504	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
 Completed
-	SAR 35.00	2026/11/26, 05:35 AM	
+	SAR 41.20	2026/12/26, 10:01 AM	
 
-226073384	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
+239628172	Beefo -Taif - Aljal (Cloud Inside Burger Diwany)	
 Completed
-	SAR 45.20	2026/11/26, 05:30 AM	
+	SAR 31.00	2026/12/26, 08:59 AM	
 
-226068430	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
+239622791	Burger Diwany - Mecca - Al-Awali	
 Completed
-	SAR 83.00	2026/11/26, 04:44 AM	
+	SAR 75.00	2026/12/26, 08:16 AM	
 
-226066552	Beefo - Jeddah - Al Murjan	
+239621593	Burger Diwany - Mecca - Al-Nawariyah	
 Completed
-	SAR 126.00	2026/11/26, 04:30 AM	
+	SAR 100.00	2026/12/26, 08:05 AM	
 
-226065725	Burger Diwany - Mecca - Al-Nawariyah	
+239620163	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
 Completed
-	SAR 60.40	2026/11/26, 04:24 AM	
+	SAR 39.00	2026/12/26, 07:57 AM	
 
-226064585	Burger Diwany - Mecca - Al Hamra Umm Al Jud	
+239619578	Chinken It - Taif - Al Wessam	
 Completed
-	SAR 61.00	2026/11/26, 04:16 AM	
+	SAR 35.00	2026/12/26, 07:46 AM	
 
-226063071	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+239618576	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
 Completed
-	SAR 95.60	2026/11/26, 04:07 AM	
+	SAR 91.40	2026/12/26, 07:40 AM	
+
+239615789	Chinken It - Jeddah - Al Naseem (Cloud Inside Beefo)	
+Completed
+	SAR 35.00	2026/12/26, 07:11 AM	
+
+239615775	Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)	
+Completed
+	SAR 65.40	2026/12/26, 07:10 AM	
 
 
 1-50
@@ -282,133 +282,133 @@ Next
 -----parsed-----
 [
  {
-  "id": "226252442",
+  "id": "239926976",
   "store": "ninja",
   "raw": [
-   "226252442",
-   "Beefo - Jeddah - Al Safa",
-   "In Delivery",
-   "SAR 70.00",
-   "2026/11/26, 04:15 PM",
-   ""
-  ],
-  "columns": {
-   "ID": "226252442",
-   "Branch": "Beefo - Jeddah - Al Safa",
-   "Status": "In Delivery",
-   "Total": "SAR 70.00",
-   "Created At": "2026/11/26, 04:15 PM",
-   "Actions": ""
-  },
-  "status": "In Delivery",
-  "amount": 70.0,
-  "when": "2026/11/26, 04:15 PM",
-  "restaurant": "",
-  "branch": "Beefo - Jeddah - Al Safa",
-  "customer_name": ""
- },
- {
-  "id": "226250727",
-  "store": "ninja",
-  "raw": [
-   "226250727",
-   "Burger Diwany - Mecca - Al-Awali",
+   "239926976",
+   "Burger Diwany - Jeddah - Al Safa (Cloud Inside Beefo)",
    "In Kitchen",
-   "SAR 221.40",
-   "2026/11/26, 04:12 PM",
+   "SAR 65.00",
+   "2026/12/26, 09:39 PM",
    ""
   ],
   "columns": {
-   "ID": "226250727",
-   "Branch": "Burger Diwany - Mecca - Al-Awali",
+   "ID": "239926976",
+   "Branch": "Burger Diwany - Jeddah - Al Safa (Cloud Inside Beefo)",
    "Status": "In Kitchen",
-   "Total": "SAR 221.40",
-   "Created At": "2026/11/26, 04:12 PM",
+   "Total": "SAR 65.00",
+   "Created At": "2026/12/26, 09:39 PM",
    "Actions": ""
   },
   "status": "In Kitchen",
-  "amount": 221.4,
-  "when": "2026/11/26, 04:12 PM",
+  "amount": 65.0,
+  "when": "2026/12/26, 09:39 PM",
   "restaurant": "",
-  "branch": "Burger Diwany - Mecca - Al-Awali",
+  "branch": "Burger Diwany - Jeddah - Al Safa (Cloud Inside Beefo)",
   "customer_name": ""
  },
  {
-  "id": "226238293",
+  "id": "239917680",
   "store": "ninja",
   "raw": [
-   "226238293",
-   "Beefo - Jeddah - Ar Rawdah",
-   "Completed",
-   "SAR 88.00",
-   "2026/11/26, 03:47 PM",
+   "239917680",
+   "Beefo - Jeddah - An Naseem",
+   "In Delivery",
+   "SAR 56.00",
+   "2026/12/26, 09:20 PM",
    ""
   ],
   "columns": {
-   "ID": "226238293",
-   "Branch": "Beefo - Jeddah - Ar Rawdah",
-   "Status": "Completed",
-   "Total": "SAR 88.00",
-   "Created At": "2026/11/26, 03:47 PM",
+   "ID": "239917680",
+   "Branch": "Beefo - Jeddah - An Naseem",
+   "Status": "In Delivery",
+   "Total": "SAR 56.00",
+   "Created At": "2026/12/26, 09:20 PM",
    "Actions": ""
   },
-  "status": "Completed",
-  "amount": 88.0,
-  "when": "2026/11/26, 03:47 PM",
+  "status": "In Delivery",
+  "amount": 56.0,
+  "when": "2026/12/26, 09:20 PM",
   "restaurant": "",
-  "branch": "Beefo - Jeddah - Ar Rawdah",
+  "branch": "Beefo - Jeddah - An Naseem",
   "customer_name": ""
  },
  {
-  "id": "226237003",
+  "id": "239911833",
   "store": "ninja",
   "raw": [
-   "226237003",
-   "Beefo -Taif - Aljal (Cloud Inside Burger Diwany)",
+   "239911833",
+   "Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)",
    "Completed",
-   "SAR 55.00",
-   "2026/11/26, 03:44 PM",
+   "SAR 114.80",
+   "2026/12/26, 09:09 PM",
    ""
   ],
   "columns": {
-   "ID": "226237003",
-   "Branch": "Beefo -Taif - Aljal (Cloud Inside Burger Diwany)",
+   "ID": "239911833",
+   "Branch": "Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)",
    "Status": "Completed",
-   "Total": "SAR 55.00",
-   "Created At": "2026/11/26, 03:44 PM",
+   "Total": "SAR 114.80",
+   "Created At": "2026/12/26, 09:09 PM",
    "Actions": ""
   },
   "status": "Completed",
-  "amount": 55.0,
-  "when": "2026/11/26, 03:44 PM",
+  "amount": 114.8,
+  "when": "2026/12/26, 09:09 PM",
   "restaurant": "",
-  "branch": "Beefo -Taif - Aljal (Cloud Inside Burger Diwany)",
+  "branch": "Chinken It - Makkah - Al-Nawariyah - (Cloud Inside Burger Diwany)",
   "customer_name": ""
  },
  {
-  "id": "226231200",
+  "id": "239903651",
   "store": "ninja",
   "raw": [
-   "226231200",
-   "Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)",
+   "239903651",
+   "Burger Diwany -Taif - Aljal",
    "Completed",
-   "SAR 40.00",
-   "2026/11/26, 03:32 PM",
+   "SAR 59.00",
+   "2026/12/26, 08:55 PM",
    ""
   ],
   "columns": {
-   "ID": "226231200",
-   "Branch": "Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)",
+   "ID": "239903651",
+   "Branch": "Burger Diwany -Taif - Aljal",
    "Status": "Completed",
-   "Total": "SAR 40.00",
-   "Created At": "2026/11/26, 03:32 PM",
+   "Total": "SAR 59.00",
+   "Created At": "2026/12/26, 08:55 PM",
    "Actions": ""
   },
   "status": "Completed",
-  "amount": 40.0,
-  "when": "2026/11/26, 03:32 PM",
+  "amount": 59.0,
+  "when": "2026/12/26, 08:55 PM",
   "restaurant": "",
-  "branch": "Chicken It - Makkah - Al Hamra - Umm Al Jud (Cloud Inside Burger Diwany)",
+  "branch": "Burger Diwany -Taif - Aljal",
+  "customer_name": ""
+ },
+ {
+  "id": "239903586",
+  "store": "ninja",
+  "raw": [
+   "239903586",
+   "Chicken It - Jeddah - Al Murjan (Cloud Inside Beefo)",
+   "Completed",
+   "SAR 35.00",
+   "2026/12/26, 08:53 PM",
+   ""
+  ],
+  "columns": {
+   "ID": "239903586",
+   "Branch": "Chicken It - Jeddah - Al Murjan (Cloud Inside Beefo)",
+   "Status": "Completed",
+   "Total": "SAR 35.00",
+   "Created At": "2026/12/26, 08:53 PM",
+   "Actions": ""
+  },
+  "status": "Completed",
+  "amount": 35.0,
+  "when": "2026/12/26, 08:53 PM",
+  "restaurant": "",
+  "branch": "Chicken It - Jeddah - Al Murjan (Cloud Inside Beefo)",
   "customer_name": ""
  }
 ]

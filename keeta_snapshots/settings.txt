@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,50 +8,71 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
-Users and access
 Menu
+Store status
+Opening hours
+Settings
+Profile
+Users and access
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3/3 stores
-3
-3 stores (Shawarma Um Ghaidaa, …)
+23/23 stores
+Feedback
+23 stores (Beefo, …)
 Today's overview
 Est. earnings
-199.01
-41.71%
+5,184.38
+9.74%
 Est. valid orders
-5
-25.00%
-Stores open as usual
-2
-Stores in busy mode
+112
+17.65%
+Avoidable cancellations
 0
-Stores temporarily closed
+Orders not accepted
 0
-Stores permanently closed
-1
+Cancelled after acceptance
+0
 TOP programme
-Total stores: 3
-Next update: 1 Dec 2026
-Current level (Nov)
+Total stores: 23
+Next update: 1 Jan 2027
+Current level (Dec)
+0
+Expected level (Jan)
+0
+Current level (Dec)
+16
+Expected level (Jan)
+17
 1
-Expected level (Dec)
+Current level (Dec)
+7
+Expected level (Jan)
+6
 1
-Current level (Nov)
-1
-Expected level (Dec)
-1
-Current level (Nov)
-1
-Expected level (Dec)
-1
+Performance
+Last 7 days
+Earnings
+54,773.86
+2.14%
+Valid orders
+1353
+1.17%
+Avoidable cancellations
+0
+-
+Daily downtime
+0.2 hr
+15.15%
+Negative reviews
+14
+40.00%
+Academy
 Privacy Policy
 0
 Was this course helpful to you?

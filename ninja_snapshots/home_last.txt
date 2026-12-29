@@ -73,7 +73,11 @@ You don't have any new orders
 
 In Kitchen
 
-#226250727
+You don't have any order In Kitchen
+
+Ready To Pickup
+
+#239939195
 
 Items
 
@@ -81,38 +85,20 @@ x2
 
 Time
 
-19 minutes ago
+12 minutes ago
 
 Total
 
-SAR 221.4
-
-Ready
-
-Ready To Pickup
-
-You don't have any Ready orders
+SAR 36
 
 In Delivery
 
-#226252442
-
-Items
-
-x1
-
-Time
-
-15 minutes ago
-
-Total
-
-SAR 70
+You don't have any orders In Delivery
 -----parsed-----
 [
  {
   "label": "Total",
-  "value": "SAR 221.4",
+  "value": "SAR 36",
   "change": ""
  }
 ]

@@ -14,13 +14,34 @@
 التقارير المالية
  إعدادات الربط
 بيانات اعتماد الشريك
- حملات التوصيل
-عرض التوصيل
-عروض
+ العروض
+عروض التوصيل
+عروض السلةجديد
  النظام القديم
 جميع الحقوق محفوظة لموقع جاهز 2026
 V 3.1.4
 En
+Transactions Report
+Search by
+Order ID
+Branch ID
+Transaction Number
+06/12/26 12:00 AM
+→
+06/12/26 11:59 PM
+Transaction Type
+Credit
+Debit
+Reason
+Adjustment
+Cashback Coupon
+Missing Item(s)
+Other / Uncategorized
+Search
+Export
+Columns
+(10/11)
+Loading
 -----frame-----
 
     

@@ -1,0 +1,651 @@
+Store
+Home
+Monitor my performance
+Performance
+TOP programme
+Orders
+Order history
+Refund orders
+Financials
+Reviews
+Reports
+Manage my store
+Menu
+Store status
+Opening hours
+Settings
+Grow my business
+Traffic boost
+Promotion centre
+My promotions
+Explore my resources
+Academy
+Help centre
+Notifications
+23/23 stores
+Feedback
+Order history
+Download
+-
+Filter
+All
+1899
+Completed
+1868
+In progress
+5
+Cancelled
+26
+Status	Order ID	
+Store name
+	Store ID	Issue	
+Item total
+	
+Earnings
+
+
+Preparing
+	
+6056822981982721
+#2721;
+Today, 16:24 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 100.00
+4 items
+	
+SAR 66.77
+
+
+Out for delivery
+	
+6056822212414020
+#4020;
+Today, 16:21 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
+	
+1430286622
+	
+	
+SAR 49.00
+1 item
+	
+SAR 23.40
+
+
+Out for delivery
+	
+6056822345812837
+#2837;
+Today, 16:18 (GMT+3)
+	
+Chicken It(العوالي)
+	
+486852
+	
+	
+SAR 21.00
+1 item
+	
+SAR 14.99
+
+
+Out for delivery
+	
+6056822974720724
+#0724;
+Today, 16:10 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 49.00
+1 item
+	
+SAR 23.40
+
+
+Out for delivery
+	
+6056823919761909
+#1909;
+Today, 16:08 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 86.00
+2 items
+	
+SAR 31.12
+
+
+Completed
+	
+6056820524226117
+#6117;
+Today, 15:49 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 49.00
+1 item
+	
+SAR 23.40
+
+
+Completed
+	
+6056823205488462
+#8462;
+Today, 15:41 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 59.00
+1 item
+	
+SAR 24.40
+
+
+Completed
+	
+6056820749871284
+#1284;
+Today, 15:26 (GMT+3)
+	
+Chicken It(العوالي)
+	
+486852
+	
+	
+SAR 75.00
+3 items
+	
+SAR 47.86
+
+
+Completed
+	
+6056822061523322
+#3322;
+Today, 15:14 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 88.00
+2 items
+	
+SAR 40.97
+
+
+Completed
+	
+6056823140142457
+#2457;
+Today, 15:07 (GMT+3)
+	
+Chicken it(مكة النورية)
+	
+1430381861
+	
+	
+SAR 88.00
+1 item
+	
+SAR 23.11
+
+
+Completed
+	
+6056820663143908
+#3908;
+Today, 14:59 (GMT+3)
+	
+DIWANYA BURGER(النواريه)
+	
+584746
+	
+	
+SAR 80.00
+1 item
+	
+SAR 30.37
+
+
+Completed
+	
+6056820730433474
+#3474;
+Today, 14:51 (GMT+3)
+	
+Beefo(الطايف)
+	
+1430370421
+	
+	
+SAR 69.00
+1 item
+	
+SAR 23.39
+
+
+Completed
+	
+6056823506496008
+#6008;
+Today, 14:48 (GMT+3)
+	
+Burger Diwany(الطايف الملك خالد)
+	
+1430274314
+	
+	
+SAR 120.00
+1 item
+	
+SAR 37.48
+
+
+Completed
+	
+6056823112426182
+#6182;
+Today, 14:30 (GMT+3)
+	
+Burger Diwany(العوالى)
+	
+561722
+	
+	
+SAR 81.00
+3 items
+	
+SAR 51.79
+
+
+Completed
+	
+6056822953181120
+#1120;
+Today, 14:13 (GMT+3)
+	
+Chicken It(الطايف )
+	
+1430269345
+	
+	
+SAR 39.00
+2 items
+	
+SAR 23.48
+
+
+Completed
+	
+6056822209472764
+#2764;
+Today, 14:10 (GMT+3)
+	
+Chicken It(الطايف )
+	
+1430269345
+	
+	
+SAR 57.00
+1 item
+	
+SAR 24.40
+
+
+Completed
+	
+6056823229347625
+#7625;
+Today, 13:51 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 169.00
+4 items
+	
+SAR 91.78
+
+
+Completed
+	
+6056820866928950
+#8950;
+Today, 13:48 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 59.00
+1 item
+	
+SAR 23.40
+
+
+Completed
+	
+6056823626958645
+#8645;
+Today, 13:34 (GMT+3)
+	
+Beefo(الطايف)
+	
+1430370421
+	
+	
+SAR 69.00
+1 item
+	
+SAR 23.49
+
+
+Completed
+	
+6056823489022048
+#2048;
+Today, 13:09 (GMT+3)
+	
+Chicken it(مكة النورية)
+	
+1430381861
+	
+	
+SAR 175.00
+3 items
+	
+SAR 93.08
+
+
+Completed
+	
+6056821117071873
+#1873;
+Today, 13:08 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 59.00
+1 item
+	
+SAR 23.40
+
+
+Completed
+	
+6056822013927808
+#7808;
+Today, 12:42 (GMT+3)
+	
+Burger Diwany(الطايف الملك خالد)
+	
+1430274314
+	
+	
+SAR 120.00
+1 item
+	
+SAR 37.48
+
+
+Completed
+	
+6056822813418521
+#8521;
+Today, 12:39 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 129.00
+2 items
+	
+SAR 45.39
+
+
+Completed
+	
+6056821323814592
+#4592;
+Today, 12:22 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 59.00
+1 item
+	
+SAR 23.30
+
+
+Completed
+	
+6056822593513651
+#3651;
+Today, 12:20 (GMT+3)
+	
+Chicken It(العوالي)
+	
+486852
+	
+	
+SAR 88.00
+1 item
+	
+SAR 27.04
+
+
+Completed
+	
+6056821584425374
+#5374;
+Today, 12:10 (GMT+3)
+	
+Chicken it(مكة النورية)
+	
+1430381861
+	
+	
+SAR 64.00
+2 items
+	
+SAR 37.66
+
+
+Completed
+	
+6056824189171349
+#1349;
+Today, 12:10 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 92.00
+3 items
+	
+SAR 44.66
+
+
+Cancelled
+	
+6056820145649682
+#9682;
+Today, 11:49 (GMT+3)
+	
+Diwaniya Burger(الروضة)
+	
+1430431801
+	
+Full refund
+Avoidable cancellation
+	
+SAR 34.99
+1 item
+	
+SAR 23.33
+
+
+Completed
+	
+6056820406041971
+#1971;
+Today, 11:48 (GMT+3)
+	
+Beefo(النوارية)
+	
+1430384487
+	
+	
+SAR 59.00
+1 item
+	
+SAR 23.33
+
+
+Completed
+	
+6056821752205650
+#5650;
+Today, 11:41 (GMT+3)
+	
+Burger Diwany(العوالى)
+	
+561722
+	
+	
+SAR 120.00
+1 item
+	
+SAR 37.60
+1234564
+0
+Was this course helpful to you?
+Yes
+No
+Notifications
+Filter
+Order type
+Pickup
+Delivery
+Delivery provider
+Keeta delivery
+Store delivery
+Order cancelled by
+Other
+Merchant
+Customer
+Customer Service
+Campaign type
+Meal for one
+Percentage off
+Delivery fee discounts
+Amount off
+Voucher
+Promo items
+New customer discount
+Free delivery on all orders
+Stacked discounts
+Customer type
+New customer
+Special order
+Large order
+Transaction issues
+Refund
+Operational issues
+Order preparation delayed
+Delivery delayed
+Avoidable cancellation
+Reset
+Apply
+#
+6117
+6056820524226117
+Keeta delivery
+Reem Nadeem
+‭+966 505491331‬
+Customer address: ***
+Courier
+16:13 - Order delivered
+Order completed
+Order placed
+6 Dec at 15:49 (GMT+3)
+Order to be accepted
+6 Dec at 15:49 (GMT+3)
+Order accepted
+6 Dec at 15:50 (GMT+3)
+Finding courier
+6 Dec at 15:51 (GMT+3)
+Order accepted by courier
+6 Dec at 15:52 (GMT+3)
+Courier arrived at store
+6 Dec at 15:52 (GMT+3)
+Detailed process
+Item details1 item
+Upload meal-ready proof
+Customer note
+Need cutlery
+1x
+Matilda Cake
+Matilda Cake
+Promo item, 29% off, now SAR 34.99
+SAR 49.00
+Total (VAT incl.)
+SAR 49.00
+Promotion funded by merchant
+-SAR 18.01
+Promo items
+-SAR 14.01
+Delivery fee discounts
+-SAR 4.00
+Commission
+-SAR 6.58
+Basic commission
+-SAR 5.58
+Distance fee
+-SAR 1.00
+Online payment fee
+-SAR 1.01
+Top-up to minimum
+SAR 0.00
+Earnings
+SAR 23.40
+Customer paid SAR 36.46 with Apple Pay
+Need help? Go to Help centre for assistance
+Block the courier

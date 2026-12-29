@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,17 +8,20 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3/3 stores
+23/23 stores
+Feedback
 0
 Was this course helpful to you?
 Yes
@@ -27,42 +30,77 @@ Notifications
 -----frame-----
 Performance
 Business
-Customers
 Promotions
 Services
-Items
 Last 7 days
 Last 30 days
 Custom
 -
-Period: 24 Oct - 22 Nov
-Previous period: 24 Sep - 23 Oct
-Item analysis
-Sales and conversion data insights
-Giving high-conversion items more visibility can increase overall orders for your brandView example
-All order typesDeliveryPickup
-Total items: 24
-Brand item	Stores	Customer exposure	Add-to-cart conversion rate	Add-to-cart customers	Volume	Average price
+Period: 26 Nov - 25 Dec
+Previous period: 27 Oct - 25 Nov
+Downtime
+Daily downtime (0.87%)
+0.2 hr
+28.05%
+Valid open hours
+22.8 hr
+0.16%
+Closed by store
+0.0 hr
+Closed by Keeta
+0.0 hr
+Other
+0.2 hr
+Avoidable cancellations
+Avoidable cancellations
+9
+350%
+SAR362.64/Sales lost
+Orders not accepted
+9
+SAR362.64/Sales lost
+Cancelled after acceptance
+0
+SAR0.00/Sales lost
+Details
+Orders marked ready
+Marked as ready
+Orders marked ready
+5,424 orders
+Total prepared orders
+6,952 orders
+Meal preparation time
+Order prep time
+14.4 min
+2.54%
+Missing or wrong items
+Missing items
+SAR 205.19
+Sales lost
+Wrong items
+SAR 267.96
+Sales lost
+Ranking	Store name	Valid open hours	Avoidable cancellations	Orders marked ready	Order prep time	Orders with missing or incorrect items
 
 Value
 	
-Change
+Value change
 	
 Value
 	
-Change
+Value change
 	
 Value
 	
-Change
+Value change
 	
 Value
 	
-Change
+Value change
 	
 Value
 	
-Change
+Value change
  
 	
  
@@ -88,63 +126,303 @@ Change
  
 
 
-Tahini
-	3	0	
--
-	0.00%	
--
+1
+	
+Burger Diwany(العوالى)
+	24.0	
+0.01%
 	0	
 -
+	271	
+13.14%
+	15.3	
+0.93%
+	3	
+200.00%
+
+
+2
+	
+chicken it(الحمراء)
+	24.0	
+0.17%
 	0	
 -
-	2.50	
+	87	
+234.62%
+	20.0	
+36.41%
+	0	
+-
+
+
+3
+	
+Beefo(بيفو ساسكو الزايدي)
+	24.0	
+41.90%
+	1	
+-
+	50	
+1,566.67%
+	15.6	
+3.57%
+	0	
+-
+
+
+4
+	
+Chicken It(الطايف )
+	23.9	
+0.21%
+	0	
+-
+	442	
+14.51%
+	15.5	
+2.02%
+	1	
 0.00%
 
 
-Shawarma Plate
-	1	1	
-99.71%
-	0.00%	
-100.00%
-	0	
-100.00%
-	0	
-100.00%
-	0.00	
-100.00%
-
-
-Kudo shawrma
-	1	1	
--
-	0.00%	
--
+5
+	
+Beefo(الطايف)
+	23.9	
+0.35%
 	0	
 -
-	0	
--
-	0.00	
+	112	
+42.27%
+	14.5	
+3.03%
+	2	
 -
 
 
-Shawarma Kudo
-	3	2	
-99.60%
-	0.00%	
-100.00%
+6
+	
+chicken it(الروضة)
+	23.9	
+0.14%
+	0	
+-
+	43	
+8.51%
+	19.4	
+11.82%
+	1	
+-
+
+
+7
+	
+Chicken It(العوالي)
+	23.9	
+0.09%
+	0	
+-
+	375	
+21.05%
+	17.8	
+1.89%
+	1	
+-
+
+
+8
+	
+Chicken it(مكة النورية)
+	23.9	
+0.14%
+	0	
+-
+	181	
+28.37%
+	15.9	
+1.69%
+	1	
+-
+
+
+9
+	
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
+	23.9	
+0.02%
+	1	
+-
+	457	
+3.18%
+	13.0	
+10.38%
+	0	
+-
+
+
+10
+	
+Burger Diwany(الطايف الملك خالد)
+	23.8	
+0.60%
+	1	
+-
+	343	
+3.11%
+	14.5	
+5.08%
+	3	
+200.00%
+
+
+11
+	
+chicken it(النسيم جده)
+	23.8	
+0.10%
+	0	
+-
+	73	
+32.73%
+	21.0	
+8.68%
+	0	
+-
+
+
+12
+	
+Diwanyat Burger(النسيم)
+	23.8	
+0.07%
+	0	
+-
+	27	
+12.50%
+	19.1	
+13.51%
+	1	
+-
+
+
+13
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	23.8	
+0.07%
+	0	
+-
+	1,000	
+76.99%
+	14.7	
+11.87%
 	0	
 100.00%
+
+
+14
+	
+DIWANYA BURGER(النواريه)
+	23.8	
+0.20%
+	0	
+-
+	381	
+8.55%
+	14.4	
+2.22%
 	0	
 100.00%
-	20.00	
+
+
+15
+	
+chicken it(الصفا)
+	23.8	
+0.30%
+	0	
+-
+	59	
+6.35%
+	17.1	
+18.15%
+	3	
+-
+
+
+16
+	
+Beefo(النوارية)
+	23.8	
+0.40%
+	0	
+-
+	135	
+35.10%
+	14.2	
+2.17%
+	0	
+-
+
+
+17
+	
+Burger Diwaniya(الصفا)
+	23.8	
+0.01%
+	0	
+-
+	52	
+10.64%
+	15.0	
+0.28%
+	0	
+-
+
+
+18
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	23.8	
+0.21%
+	1	
 0.00%
+	880	
+15.95%
+	11.5	
+5.38%
+	2	
+50.00%
+
+
+19
+	
+Diwaniya Burger(جده)
+	23.5	
+1.76%
+	2	
+-
+	195	
+6.70%
+	15.6	
+1.37%
+	0	
+-
+
+
+20
+	
+Diwaniya Burger(الروضة)
+	23.2	
+2.60%
+	3	
+-
+	18	
+38.46%
+	17.7	
+24.23%
+	0	
+-
 1
 2
-Store list
-Item info
-Shawarma Plate
-Available
-0 stores
-Unavailable
-0 stores
-Loading

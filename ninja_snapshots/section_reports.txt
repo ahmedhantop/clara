@@ -69,9 +69,9 @@ Reports
 Revenue Dashboard
 Generate Summary Report
 Start Date
-2026-11-19
+2026-12-19
 End Date
-2026-11-26
+2026-12-26
 Restaurant
 Burger Diwany
 Branch
@@ -83,14 +83,14 @@ Detailed
 
 Total Successful Orders
 
-256
+253
 
 Gross Sales
 
-17045.05
+15629.39
 
 Revenue
 
-11327.34
+10163.34
 Revenue Trend
 Sales by Branch

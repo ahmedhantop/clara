@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,17 +8,20 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3 stores
+23 stores
+Feedback
 0
 Was this course helpful to you?
 Yes
@@ -31,4 +34,15 @@ Financial documents
 Billing report
 SOA
 -
-No files available for download
+202611
+Commission invoice
+1 Nov 2026
+Download
+202610
+Commission invoice
+1 Oct 2026
+Download
+202609
+Commission invoice
+1 Sep 2026
+Download

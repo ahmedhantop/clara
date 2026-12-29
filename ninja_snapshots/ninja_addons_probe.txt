@@ -1,0 +1,133 @@
+Branches
+
+Restaurants
+
+Branches
+
+Orders
+
+Orders Receiving
+
+Orders List
+
+Order Compensations
+
+Compensation Appeals
+
+Orders Report
+
+Finance
+
+Reports
+
+Invoices
+
+Payouts
+
+Credit Notes
+
+Statement Of Account Requests
+
+Marketing
+
+Top List
+
+Ad Banner
+
+Menus
+
+Current Menu
+
+Menus
+
+Categories
+
+Products
+
+Toppings
+
+Cuisines
+
+Settings
+
+Stop Alarm
+
+Requests
+
+Profile
+
+Logout
+
+Orders Receiving
+All Restaurants
+Change
+All Branches
+Change
+العربية
+Restaurants
+Orders Receiving
+
+New Orders
+
+You don't have any new orders
+
+In Kitchen
+
+#241202910
+
+Items
+
+x2
+
+Time
+
+a minute ago
+
+Total
+
+SAR 75
+
+Ready
+
+#241196224
+
+Items
+
+x3
+
+Time
+
+17 minutes ago
+
+Total
+
+SAR 44
+
+Ready
+
+Ready To Pickup
+
+#241190450
+
+Items
+
+x2
+
+Time
+
+31 minutes ago
+
+Total
+
+SAR 44.2
+
+In Delivery
+
+You don't have any orders In Delivery
+Welcome to Ninja
+
+Please make sure you allow notifications and sounds to receive new orders from Ninja.
+How to enable notifications?
+
+Get Started
+Close

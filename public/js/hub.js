@@ -1,10 +1,28 @@
+import { collection, collectionGroup, query, where, getDoc, onSnapshot, doc, setDoc, deleteDoc, serverTimestamp }
+  from "https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore.js";
+  
+import { initializeApp, deleteApp } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-app.js";
+import { db, auth } from "./firebase-config.js";
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut,
+         createUserWithEmailAndPassword, deleteUser, sendPasswordResetEmail }
+  from "https://www.gstatic.com/firebasejs/10.14.0/firebase-auth.js";
+
 // ---------- language (English / العربية) ----------
 // Everything is written in English in this file; when Arabic is chosen, every text on the page is shown
 // through this dictionary (and the page turns right-to-left). Portal data (dish names, portal text) is
 // left as it is.
 const AR = {
+    'Main price': 'السعر الأساسي',
+    'products': 'منتجات الفروع',
+    'Regist user':'انشاء مستخدم',
+  'Item Sales': 'مبيعات الأصناف', 'Platform revenue': 'إيرادات المنصة', 'Net revenue': 'صافي الإيراد',
+  'Real sales': 'المبيعات الفعلية', 'Total (GMV)': 'الإجمالي (GMV)', 'Promotions': 'العروض',
+  'Discounts': 'الخصومات', 'Other offers': 'عروض أخرى', 'Vouchers': 'القسائم', 'Food cost': 'تكلفة الطعام',
+  'All time': 'كل الفترات', '7 days': '7 أيام', 'This month': 'هذا الشهر',
+  'Stores & branches review': 'مراجعة المتاجر والفروع', 'Export Excel': 'تصدير Excel',
+  'Export CSV': 'تصدير CSV', 'Export PDF': 'تصدير PDF',
   'Restaurant Hub': 'مركز المطاعم', 'Home': 'الرئيسية', 'Orders': 'الطلبات', 'Refunds': 'المرتجعات',
-  'Keeta data': 'بيانات كيتا', 'Menu': 'القائمة', 'Reports': 'التقارير', 'Old dashboard': 'اللوحة القديمة',
+  'Keeta data': 'بيانات كيتا', 'طط': 'القائمة', 'Reports': 'التقارير', 'Old dashboard': 'اللوحة القديمة',
   'All': 'الكل', 'Keeta': 'كيتا', 'HungerStation': 'هنقرستيشن', 'Jahez': 'جاهز', 'Ninja': 'نينجا',
   "Today's overview": 'نظرة عامة على اليوم', 'Portal figures': 'أرقام المنصات',
   'In progress': 'قيد التنفيذ', 'Completed': 'مكتملة', 'Cancelled': 'ملغاة', 'Status': 'الحالة', 'Order': 'الطلب',
@@ -15,7 +33,7 @@ const AR = {
   'Enter the cost of one portion.': 'أدخل تكلفة الحصة الواحدة.',
   'Only Keeta data is collected so far. Select All or Keeta.': 'يتم جمع بيانات كيتا فقط حتى الآن. اختر الكل أو كيتا.',
   'Portal figures cover the whole portal, not only the chosen store / branch.': 'أرقام المنصة تخص المنصة كاملة، وليس المتجر أو الفرع المختار فقط.',
-  'No orders.': 'لا توجد طلبات.', 'Refunded': 'مسترجع', 'Customer note: ': 'ملاحظة العميل: ',
+  'No orders.': 'لا توجد طلبات.', 'Order time': 'وقت الطلب', 'Refunded': 'مسترجع', 'Customer note: ': 'ملاحظة العميل: ',
   'No item details for this order.': 'لا توجد تفاصيل أصناف لهذا الطلب.', 'Refund orders': 'طلبات الاسترجاع',
   'Refunded (SAR)': 'المسترجع (ر.س)', 'Pending': 'قيد المراجعة', 'Approved': 'مقبول', 'Rejected': 'مرفوض',
   'Order total': 'إجمالي الطلب', 'Refund': 'الاسترجاع', 'Refund #': 'استرجاع #', 'Reason: ': 'السبب: ', 'Reason': 'السبب',
@@ -131,6 +149,7 @@ function trNode(n) {
     n.childNodes.forEach(trNode);
   }
 }
+
 function applyLang() {
   document.documentElement.lang = LANG;
   document.documentElement.dir = LANG === 'ar' ? 'rtl' : 'ltr';
@@ -178,7 +197,10 @@ function refundGroup(status) {
   return 'progress';
 }
 const sar = n => 'SAR ' + (Number(n) || 0).toFixed(2);
-const TITLES = { home: 'Home', orders: 'Orders', refunds: 'Refunds', keeta: 'Keeta data', menu: 'Menu', reports: 'Reports' };
+const EXEC_VIEWS = ['dash', 'analysis', 'repcenter', 'profit', 'clients', 'monitor', 'proof', 'deletedata'];
+let userDocs = [];
+const TITLES = { repcenter: 'Report center', profit: 'Profit & accounts', clients: 'Clients & permissions',
+  monitor: 'Order monitor', proof: 'Order photos', deletedata: 'Delete data', dash: 'Dashboard', analysis: 'Item analysis', home: 'Home', orders: 'Orders', refunds: 'Refunds',  menu: 'Item Sales', products: 'products', reports: 'Reports',register: 'Regist user' };
 
 let store = 'all', tab = 'all', view = 'home';
 let orders = [], overview = {}, sections = {}, perf = {}, menuItems = [];
@@ -186,9 +208,7 @@ let allSections = {};
 let foodCost = {};                      // "portal|item name" -> food cost (SAR), typed in on the Menu page
 const costKey = i => `${i.store}|${i.name}`;
 const norm = t => String(t || '').toLowerCase().replace(/\s+/g, ' ').trim();
-// portions of a dish line: anything that is not 1-500 (an ID read as a quantity) counts as 1
 const qtyOf = it => { const q = Number(it && it.qty); return Number.isInteger(q) && q >= 1 && q <= 500 ? q : 1; };
-// how many of each item were sold: item lines of the (filtered) orders, cancelled orders left out
 function soldCounts() {
   const counts = {};
   byStore(orders).filter(o => group(o.status) !== 'cancelled').forEach(o =>
@@ -198,8 +218,6 @@ function soldCounts() {
     }));
   return counts;
 }
-// what each dish was sold for in the orders: lines without add-ons / sizes only, so the price is comparable
-// to the menu price. key "portal|dish" -> {qty, byPrice: {unit price: qty}}
 function orderPrices() {
   const out = {};
   byStore(orders).filter(o => group(o.status) !== 'cancelled').forEach(o =>
@@ -212,19 +230,13 @@ function orderPrices() {
     }));
   return out;
 }
-// the dish's price before any discount the portal shows (Keeta: 55.00 crossed out, sold at 38.50)
 const menuRef = i => (Number(i.original) > Number(i.price) ? Number(i.original) : Number(i.price));
-// an order line is this dish: same name, or the portal cut one of the names short ("Saroukh Shawarma Mea").
-// A line with a size added ("… (Plate Half)") is a different price, so it doesn't count.
 function sameDish(menuName, lineName) {
   if (menuName === lineName) return true;
   if (menuName.length < 6) return false;
   if (lineName.startsWith(menuName)) return !/^\s*\(/.test(lineName.slice(menuName.length));
   return menuName.startsWith(lineName) && lineName.length >= 6;
 }
-// promotion of a dish: menu price − price in orders when they differ, else 0. null = never seen in orders
-// Compare menu reference price against order item price:
-// If (menuPrice - orderPrice) > 0, keep that value; otherwise 0.
 function positiveDiff(menuPrice, orderPrice) {
   const m = Number(menuPrice) || 0;
   const o = Number(orderPrice) || 0;
@@ -257,29 +269,12 @@ function commissionFor(item, prices) {
 
   return { orderPrice: typical, each, total: +total.toFixed(2), qty };
 }
-// function commissionFor(item, prices) {
-//   const n = norm(item.name), pre = `${item.store}|`, menu = menuRef(item);
-//   if (!n || !(menu > 0)) return null;
-//   const byPrice = {}; let qty = 0;
-//   Object.entries(prices).forEach(([k, d]) => {
-//     if (!k.startsWith(pre) || !sameDish(n, k.slice(pre.length))) return;
-//     qty += d.qty;
-//     Object.entries(d.byPrice).forEach(([p, q]) => { byPrice[p] = (byPrice[p] || 0) + q; });
-//   });
-//   if (!qty) return null;
-//   const typical = Number(Object.entries(byPrice).sort((a, b) => b[1] - a[1])[0][0]);
-//   const each = Math.abs(menu - typical) < 0.01 ? 0 : +(menu - typical).toFixed(2);
-//   let total = 0;                        // over every portion sold, each at its own order price
-//   Object.entries(byPrice).forEach(([p, q]) => { const c = menu - Number(p); if (Math.abs(c) >= 0.01) total += c * q; });
-//   return { orderPrice: typical, each, total: +total.toFixed(2), qty };
-// }
 
 function soldFor(item, counts) {
   const n = norm(item.name);
   if (!n) return 0;
   const exact = counts[`${item.store}|${n}`];
   if (exact !== undefined) return exact;
-  // portals cut long menu names ("Saroukh Shawarma Mea"): match the start of the order's item name
   let total = 0;
   const pre = `${item.store}|`;
   for (const [k, q] of Object.entries(counts)) {
@@ -291,15 +286,15 @@ function soldFor(item, counts) {
 }
 async function saveFoodCost(item, value) {
   const clear = value === '' || value === null;
-  try {
-    const res = await fetch('/api/food-cost', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ store: item.store, name: item.name, cost: clear ? null : Number(value) }) });
-    const d = await res.json().catch(() => ({}));
-    if (!res.ok || d.ok === false) return { ok: false, error: d.error || `The dashboard server answered ${res.status}.` };
-  } catch (e) {
-    return { ok: false, error: "Couldn't reach the dashboard server. Check that app.py is running." };
-  }
   const key = costKey(item);
+  const id = encodeURIComponent(key).replace(/%/g, '_');
+  try {
+    if (clear) await deleteDoc(doc(db, 'food_costs', id));
+    else await setDoc(doc(db, 'food_costs', id),
+      { store: item.store, name: item.name, cost: Number(value) });
+  } catch (e) {
+    return { ok: false, error: "Couldn't save. Check your connection and that you are signed in." };
+  }
   if (clear) delete foodCost[key]; else foodCost[key] = Number(value);
   return { ok: true };
 }
@@ -307,7 +302,6 @@ async function saveFoodCost(item, value) {
 function openCostDialog(item, sold) {
   closeCostDialog();
   const current = foodCost[costKey(item)];
-  // the same dish on other portals (same name), offered as "use this cost there too"
   const twins = menuItems.filter(m => m.store !== item.store && norm(m.name) === norm(item.name))
                          .filter((m, i, a) => a.findIndex(x => x.store === m.store) === i);
   const back = el('div', 'modal-back'); back.id = 'cost-dialog';
@@ -388,8 +382,6 @@ try {
   restFilter = localStorage.getItem('hubRest') || 'all';
   branchFilter = localStorage.getItem('hubBranch') || 'all';
 } catch (e) {}
-// store (restaurant) name: its own column, or the part of the branch name before " - "; "#23598" ids dropped
-// "Beefo -Taif" / "Beefo - Taif": store "Beefo", the city part makes it a branch
 const CITY_SPLIT = /\s+[-–]\s*/;
 function rawRest(r) {
   let s = String(r.restaurant || '').trim();
@@ -397,19 +389,15 @@ function rawRest(r) {
   s = s.replace(/\s*[-–]\s*#\s*\d+\s*$/, '').trim();
   return s.split(CITY_SPLIT)[0].trim();
 }
-// the same store spelled differently by two portals ("Chicken It" / "Chinken It"): one name, the most used
 let restAlias = {};
-function editsApart(a, b) {             // 0, 1 or 2 (= 2 or more)
+function editsApart(a, b) {
   if (a === b) return 0;
   if (Math.abs(a.length - b.length) > 1) return 2;
   let i = 0; while (i < a.length && a[i] === b[i]) i++;
   const rest = (x, y) => a.slice(x) === b.slice(y);
   return rest(i + 1, i + 1) || rest(i + 1, i) || rest(i, i + 1) ? 1 : 2;
 }
-// The portal's own restaurant list: names that come with an id ("Burger Diwany - #23598").
-// When a portal has that list, every record of it belongs to one of those restaurants, found from its
-// branch ("Chinken It - Makkah - ...", "Burger Diwany -Taif - Aljal - ...") or its restaurant name.
-let official = {};                      // portal -> [restaurant names]
+let official = {};
 const squash = t => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 function matchOfficial(list, text) {
   const t = String(text || '').replace(/\s*[-–]\s*#\s*\d+\s*$/, '').trim();
@@ -426,11 +414,11 @@ function buildRestAlias() {
     const p = (r.store || '').toLowerCase(); official[p] = official[p] || [];
     if (!official[p].includes(m[1].trim())) official[p].push(m[1].trim());
   });
-  Object.values(official).forEach(l => l.sort((x, y) => y.length - x.length));   // longest name first
+  Object.values(official).forEach(l => l.sort((x, y) => y.length - x.length));
   const count = {};
   [...orders, ...refunds, ...menuItems].forEach(r => {
     const n = ownRest(r); if (!n) return;
-    count[n] = (count[n] || 0) + (Object.values(official).some(l => l.includes(n)) ? 1e6 : 1);   // portal names win
+    count[n] = (count[n] || 0) + (Object.values(official).some(l => l.includes(n)) ? 1e6 : 1);
   });
   const names = Object.keys(count).sort((x, y) => count[y] - count[x] || x.localeCompare(y));
   restAlias = {};
@@ -439,25 +427,131 @@ function buildRestAlias() {
     if (main) restAlias[n] = main;
   });
 }
-function ownRest(r) {                   // the record's restaurant, before merging spellings across portals
+function ownRest(r) {
   const list = official[(r.store || '').toLowerCase()];
   if (!list || !list.length) return rawRest(r);
   return matchOfficial(list, r.restaurant) || matchOfficial(list, r.branch) || '';
 }
 function restOf(r) { const n = ownRest(r); return restAlias[n] || n; }
 function branchOf(r) {
+  if (r.branchId && r.branchId !== 'unassigned' && BRANCH_NAME[String(r.branchId)]) return BRANCH_NAME[String(r.branchId)];
   const b = String(r.branch || '').trim();
   if (b) return b;
-  const s = String(r.restaurant || '').trim();      // "Beefo -Taif" with no branch column: that is the branch
+  const s = String(r.restaurant || '').trim();
   return CITY_SPLIT.test(s) ? s : '';
 }
-function byPortal(list) {
-  return store === 'all' ? list : list.filter(o => (o.store || '').toLowerCase() === store);
+let period = 'all';
+try { period = localStorage.getItem('hubPeriod') || 'all'; } catch (e) {}
+function periodStart() {
+  const n = new Date(), d = new Date(n.getFullYear(), n.getMonth(), n.getDate()).getTime();
+  if (period === 'day') return d;
+  if (period === 'week') return d - 6 * 864e5;
+  if (period === 'month') return new Date(n.getFullYear(), n.getMonth(), 1).getTime();
+  return 0;
 }
+function inPeriod(list) {
+  if (period === 'all') return list;
+  const s = periodStart();
+  return list.filter(r => {
+    if (!r.when) return true;
+    if (r.__ts === undefined) r.__ts = parseOrderTime(r.when);
+    return r.__ts === null || r.__ts >= s;
+  });
+}
+function byPortal(list) {
+  return inPeriod(store === 'all' ? list : list.filter(o => (o.store || '').toLowerCase() === store));
+}
+function periodBar() {
+  const w = el('div', 'period-bar');
+  w.style.cssText = 'display:flex;gap:6px;margin-inline-start:auto';
+  [['all', 'All time'], ['day', 'Today'], ['week', '7 days'], ['month', 'This month']].forEach(([k, label]) => {
+    const b = el('button', 'dd-clear' + (k === period ? ' active' : ''), label);
+    if (k === period) b.style.cssText = 'background:#111c3a;color:#fff';
+    b.onclick = () => { period = k; try { localStorage.setItem('hubPeriod', k); } catch (e) {} render(); };
+    w.appendChild(b);
+  });
+  return w;
+}
+// ---------- branch multi-select ----------
+const branchSet = new Set();
+function branchMatch(r) {
+  if (!branchSet.size) return true;
+  const b = branchOf(r);
+  if (b) return branchSet.has(b);
+  if (Array.isArray(r.branches) && r.branches.some(x => branchSet.has(x))) return true;
+  return !!restOf(r) && [...branchSet].some(n => restOf({ branch: n }) === restOf(r));
+}
+function branchMulti(options) {
+  const valid = options.filter(Boolean);
+  const draft = new Set(branchSet.size ? valid.filter(b => branchSet.has(b)) : valid);
+  const wrap = el('div', 'dd' + (branchSet.size ? ' dd-on' : ''));
+  const btn = el('button', 'dd-btn'); btn.type = 'button';
+  btn.append(el('span', 'dd-val', `${draft.size}/${valid.length} branches`), el('span', 'dd-caret', '▾'));
+  const confirmBtn = el('button', 'bm-confirm'); confirmBtn.type = 'button';
+
+  const buildPanel = () => {
+    const panel = el('div', 'dd-panel bm-panel');
+    const q = el('input', 'dd-search'); q.placeholder = 'Search branch name'; q.dir = 'auto';
+    const allRow = el('label', 'bm-row');
+    const allCb = document.createElement('input'); allCb.type = 'checkbox';
+    allRow.append(allCb, el('span', '', 'Select all'));
+    const list = el('div', 'bm-list');
+    const foot = el('div', 'bm-foot');
+    const showAll = el('button', 'bm-all', 'Show all branches'); showAll.type = 'button';
+    foot.append(showAll, confirmBtn);
+
+    const shown = () => valid.filter(b => !q.value.trim() || b.toLowerCase().includes(q.value.trim().toLowerCase()));
+    const sync = () => {
+      const sh = shown();
+      allCb.checked = sh.length > 0 && sh.every(b => draft.has(b));
+      confirmBtn.textContent = `Confirm (${draft.size})`;
+    };
+    const draw = () => {
+      list.innerHTML = '';
+      shown().forEach(b => {
+        const row = el('label', 'bm-row');
+        const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = draft.has(b);
+        cb.onchange = () => { if (cb.checked) draft.add(b); else draft.delete(b); sync(); };
+        const t = el('span', '', b); t.dir = 'auto';
+        row.append(cb, t); list.appendChild(row);
+      });
+      if (!valid.length) list.appendChild(el('div', 'dd-empty', 'No branches in the collected data yet.'));
+      sync();
+    };
+    allCb.onchange = () => { shown().forEach(b => allCb.checked ? draft.add(b) : draft.delete(b)); draw(); };
+    q.oninput = draw;
+    confirmBtn.onclick = () => {
+      branchSet.clear();
+      if (draft.size && draft.size < valid.length) draft.forEach(b => branchSet.add(b));
+      openDD = null; render();
+    };
+    showAll.onclick = () => { branchSet.clear(); openDD = null; render(); };
+    panel.append(q, allRow, list, foot);
+    draw();
+    setTimeout(() => q.focus(), 0);
+    return panel;
+  };
+
+  btn.onclick = e => {
+    e.stopPropagation();
+    if (openDD === 'branches') { openDD = null; buildPlaceFilter(); return; }
+    document.querySelectorAll('#place-filter .dd-panel').forEach(x => x.remove());
+    openDD = 'branches';
+    wrap.classList.add('open');
+    wrap.appendChild(buildPanel());
+  };
+  wrap.appendChild(btn);
+  return wrap;
+}
+function branchPickerInto(bar, options) {
+  const dds = bar.querySelectorAll('.dd');
+  if (dds[1]) dds[1].replaceWith(branchMulti(options));
+}
+
 function inBranch(r) {
+  if (!branchMatch(r)) return false;
   if (branchFilter === 'all' || branchOf(r) === branchFilter) return true;
-  if (Array.isArray(r.branches) && r.branches.includes(branchFilter)) return true;   // dish seen in that branch's orders
-  // a dish that belongs to a restaurant (no single branch, e.g. Ninja dishes from orders): any branch of that restaurant
+  if (Array.isArray(r.branches) && r.branches.includes(branchFilter)) return true;
   return !branchOf(r) && !!restOf(r) && restOf({ branch: branchFilter }) === restOf(r);
 }
 function byPlace(list) {
@@ -468,15 +562,17 @@ function placeOptions() {
   const recs = [...byPortal(orders), ...byPortal(refunds), ...byPortal(menuItems)];
   const sort = a => [...new Set(a.filter(Boolean))].sort((x, y) => x.localeCompare(y, 'ar'));
   const rests = sort(recs.map(restOf));
-  const branches = sort(recs.filter(r => restFilter === 'all' || restOf(r) === restFilter).map(branchOf));
+  const fromDocs = branchDocs.filter(b => b.storeId !== 'unassigned' && (store === 'all' || b.platform === store)).map(b => b.name);
+  const branches = fromDocs.length ? sort(fromDocs)
+    : sort(recs.filter(r => restFilter === 'all' || restOf(r) === restFilter).map(branchOf));
   return { rests, branches };
 }
 function setPlace(rest, branch) {
-  restFilter = rest; branchFilter = branch; menuCat = 'All';
+  restFilter = rest; branchFilter = branch; branchSet.clear(); menuCat = 'All';
   try { localStorage.setItem('hubRest', rest); localStorage.setItem('hubBranch', branch); } catch (e) {}
   render();
 }
-let openDD = null;                      // the dropdown that is open (not rebuilt while you type)
+let openDD = null;
 function buildPlaceFilter() {
   let bar = document.getElementById('place-filter');
   if (!bar) {
@@ -486,7 +582,7 @@ function buildPlaceFilter() {
       if (openDD && !e.target.closest('.dd')) { openDD = null; buildPlaceFilter(); }
     });
   }
-  bar.style.display = view === 'keeta' ? 'none' : '';     // Keeta data covers the whole portal
+  bar.style.display = (view === 'keeta' || view === 'register' || EXEC_VIEWS.includes(view)) ? 'none' : '';
   if (openDD) return;
   const { rests, branches } = placeOptions();
   bar.innerHTML = '';
@@ -495,12 +591,14 @@ function buildPlaceFilter() {
              v => setPlace(v, 'all')),
     dropdown('branch', 'All branches', 'Search branches', branchFilter, branches, 'No branches in the collected data yet.',
              v => setPlace(restFilter, v)));
-  if (restFilter !== 'all' || branchFilter !== 'all') {
-    const clr = el('button', 'dd-clear', 'Clear');
-    clr.onclick = () => setPlace('all', 'all');
-    bar.appendChild(clr);
+    if (restFilter !== 'all' || branchFilter !== 'all') {
+      const clr = el('button', 'dd-clear', 'Clear');
+      clr.onclick = () => setPlace('all', 'all');
+      bar.appendChild(clr);
+    }
+      branchPickerInto(bar, branches);
+  if (view !== 'home') bar.appendChild(periodBar());
   }
-}
 function dropdown(key, allLabel, searchLabel, current, options, emptyText, onPick) {
   const wrap = el('div', 'dd' + (current !== 'all' ? ' dd-on' : ''));
   const btn = el('button', 'dd-btn');
@@ -509,7 +607,7 @@ function dropdown(key, allLabel, searchLabel, current, options, emptyText, onPic
   btn.onclick = e => {
     e.stopPropagation();
     if (openDD === key) { openDD = null; buildPlaceFilter(); return; }
-    document.querySelectorAll('#place-filter .dd-panel').forEach(p => p.remove());     // close the other one
+    document.querySelectorAll('#place-filter .dd-panel').forEach(p => p.remove());
     document.querySelectorAll('#place-filter .dd.open').forEach(d => d.classList.remove('open'));
     openDD = key;
     const panel = el('div', 'dd-panel');
@@ -561,18 +659,15 @@ function onlyKeeta(box) {
 }
 
 // ---------- Home ----------
-// ---------- money summary on Home ----------
-// fees come from each order's details (o.fees: {"label as the portal shows it": amount}); each label is
-// put in one group by its name
 const EPAY_RX = /رسوم\s*الدفع\s*ال[اإ]?لكترون[يى]|online\s*payment\s*fee|e-?payment\s*fee|payment\s*processing\s*fee|OLP/i;
 const VAT = 1.15;
 function feeKind(label) {
+  if (/قسيم|قسائم|voucher|coupon/i.test(label)) return 'voucher';
   if (/عمول|commission/i.test(label)) return 'commission';
   if (EPAY_RX.test(label)) return 'payment';
   if (/توصيل|delivery/i.test(label)) return 'delivery';
-  return 'other';                                  // e.g. Ninja's fixed fees (الرسوم الثابتة)
+  return 'other';
 }
-// promotions: menu price − price in the order, for each portion sold below its menu price
 function promotionsOf(list) {
   const menus = {};
   menuItems.forEach(i => { if (menuRef(i) > 0 && norm(i.name)) (menus[i.store] = menus[i.store] || []).push([norm(i.name), menuRef(i)]); });
@@ -595,11 +690,13 @@ function renderFeeCards(after, list) {
   fbox.innerHTML = '';
   const valid = list.filter(o => group(o.status) !== 'cancelled');
   const gross = valid.reduce((t, o) => t + (Number(o.amount) || 0), 0);
-  const sum = { commission: 0, payment: 0, delivery: 0, other: 0 };
+  const sum = { commission: 0, payment: 0, delivery: 0, other: 0, voucher: 0 };
+  
   const withFees = valid.filter(o => o.fees && Object.keys(o.fees).length);
   withFees.forEach(o => Object.entries(o.fees).forEach(([k, v]) => { sum[feeKind(k)] += Math.abs(Number(v) || 0); }));
-  const allFees = sum.commission + sum.payment + sum.delivery + sum.other;
-  const allFeesVat = allFees * VAT;
+
+  const allFees = sum.commission + sum.payment + sum.delivery + sum.voucher + sum.other;
+  const allFeesVat = (allFees - sum.voucher) * VAT + sum.voucher; 
   const promo = promotionsOf(valid);
   const feeNote = withFees.length ? `from ${withFees.length} of ${valid.length} orders with fee details`
                                   : 'no fee details in the orders read yet';
@@ -612,6 +709,7 @@ function renderFeeCards(after, list) {
     c('Payment / OLP fees with VAT', sum.payment * VAT, '× 1.15 (VAT 15%)'),
     c('Delivery fees', sum.delivery, feeNote),
     c('Delivery fees with VAT', sum.delivery * VAT, '× 1.15 (VAT 15%)'),
+    c('Vouchers', sum.voucher, feeNote),
     c('Total commissions, fees & expenses', allFees,
       'commission + payment/OLP + delivery' + (sum.other ? ` + other fees (${sar(sum.other)})` : '')),
     c('Total commissions, fees & expenses with VAT', allFeesVat, '× 1.15 (VAT 15%)'),
@@ -619,7 +717,8 @@ function renderFeeCards(after, list) {
       promo.lines ? `menu price − order price, ${promo.lines} order line(s)` : 'no dish sold below its menu price yet')
   );
 }
-function renderHome() {
+
+function renderHomeOld() {
   const list = visibleOrders();
   const valid = list.filter(o => group(o.status) !== 'cancelled');
   const sales = valid.reduce((t, o) => t + (Number(o.amount) || 0), 0);
@@ -652,7 +751,6 @@ function renderHome() {
       shown += 3;
       return;
     }
-    // other portals: the figures their dashboard shows, or their Performance / Sales page
     let figs = (o.metrics || []).filter(m => !JUNK.test(m.label));
     let from = 'dashboard';
     if (!figs.length) {
@@ -671,14 +769,88 @@ function renderHome() {
     : OTHER_STORES.includes(store)
       ? `No ${STORE_NAMES[store]} figures yet. Its collector reads the portal dashboard every 30 seconds.`
       : `${STORE_NAMES[store] || store} is not collected yet.`));
+  let rv = document.getElementById('review-box');
+  if (!rv) { rv = el('div'); rv.id = 'review-box'; document.getElementById('portal-cards').insertAdjacentElement('afterend', rv); }
+  rv.innerHTML = '';
+  renderReview(rv, list);
+    }
+function renderReview(box, list) {
+  box.appendChild(el('h2', '', 'Stores & branches review'));
+  const g = {};
+  list.filter(o => group(o.status) !== 'cancelled').forEach(o => {
+    const m = orderMoney(o);
+    const k = [STORE_NAMES[o.store] || o.store, restOf(o) || '-', branchOf(o) || '-'].join('||');
+    const x = g[k] || (g[k] = { n: 0, amount: 0, real: 0, earn: 0, cost: 0, net: 0 });
+    x.n++; x.amount += m.amount; x.real += m.real; x.earn += m.earn; x.cost += m.cost;
+    if (m.earn > 0) x.net += m.net;
+  });
+  const rows = Object.entries(g).sort((a, b) => b[1].amount - a[1].amount)
+    .map(([k, x]) => [...k.split('||'), x.n, x.amount.toFixed(2), x.real.toFixed(2), x.earn.toFixed(2), x.cost.toFixed(2), x.net.toFixed(2)]);
+  if (!rows.length) { box.appendChild(el('p', 'muted', 'No orders for this selection yet.')); return; }
+  box.appendChild(reportTable(['Portal', 'Store', 'Branch', 'Orders', 'GMV', 'Real sales', 'Platform revenue', 'Food cost', 'Net revenue'], rows, 3));
 }
 
 // ---------- Orders ----------
+function orderMoney(o) {
+  const amount = Number(o.amount) || 0, earn = Number(o.earnings) || 0;
+  const f = { commission: 0, payment: 0, delivery: 0, voucher: 0, other: 0 };
+  Object.entries(o.fees || {}).forEach(([k, v]) => { f[feeKind(k)] += Math.abs(Number(v) || 0); });
+  const promoTotal = earn > 0 ? Math.max(0, +(amount - f.commission - f.payment - earn).toFixed(2)) : 0;
+  const promoItems = Math.max(0, +(promoTotal - f.delivery - f.voucher).toFixed(2));
+  let cost = 0, missing = 0;
+  (o.items || []).forEach(it => {
+    const q = qtyOf(it), c = costForLine(o.store, it.name);
+    if (c === undefined) missing += q; else cost += c * q;
+  });
+  return { amount, earn, ...f, promoTotal, promoItems, real: +(amount - promoItems).toFixed(2),
+           cost: +cost.toFixed(2), missing, net: +(earn - cost).toFixed(2) };
+}
+const ORDER_HEADS = ['Status', 'Order', 'Portal', 'Branch', 'Items', 'Total (GMV)', 'Promotions', 'Discounts',
+  'Other offers', 'Real sales', 'Platform revenue', 'Food cost', 'Net revenue'];
+const ORDER_TIPS = {
+  'Promotions': 'Discount on promo items (menu price − sold price)',
+  'Discounts': 'Delivery fee discount funded by the merchant',
+  'Other offers': 'Vouchers (القسيمة)',
+  'Real sales': 'Total − promo items',
+  'Platform revenue': 'What the portal pays you (Earnings)',
+  'Food cost': 'Sum of the food cost of each item, from Item Sales',
+  'Net revenue': 'Platform revenue − food cost' };
+function latestTimeValue(vals) {
+  let bestLabel = '', bestTs = -Infinity;
+  for (const raw of vals) {
+    const lbl = String(raw || '').trim();
+    if (!lbl) continue;
+    const ts = parseOrderTime(lbl);
+    if (ts !== null && Number.isFinite(ts)) {
+      if (ts >= bestTs) { bestTs = ts; bestLabel = lbl; }
+    } else if (!bestLabel) {
+      bestLabel = lbl;
+    }
+  }
+  return bestLabel;
+}
+function orderStatusTimes(o) {
+  return {
+    received:  latestTimeValue([o.receivedAt, o.received_at, o.createdAt, o.created_at, o.when]),
+    accepted:  latestTimeValue([o.acceptedAt, o.accepted_at, o.acceptTime, o.accept_time]),
+    progress:  latestTimeValue([o.inProgressAt, o.in_progress_at, o.preparingAt, o.preparing_at, o.readyAt, o.ready_at, o.pickedUpAt, o.picked_up_at]),
+    completed: latestTimeValue([o.completedAt, o.completed_at, o.completeTime, o.complete_time, o.deliveredAt, o.delivered_at, o.deliverTime, o.deliver_time])
+  };
+}
+
 function renderOrders() {
+  const STATUS_COLS = ['Received', 'Accepted', 'In progress', 'Completed'];
+  const heads = [...ORDER_HEADS, ...STATUS_COLS];
   const list = visibleOrders();
   const head = document.querySelector('#view-orders thead tr');
-  if (head && head.children.length !== 6)
-    head.innerHTML = '<th>Status</th><th>Order</th><th>Portal</th><th>Branch</th><th>Items</th><th class="r">Total</th>';
+  if (head && head.children.length !== heads.length) {
+    head.innerHTML = '';
+    heads.forEach((h, i) => {
+      const th = el('th', i >= 6 ? 'r' : '', h);
+      if (ORDER_TIPS[h]) th.title = ORDER_TIPS[h];
+      head.appendChild(th);
+    });
+  }
   document.querySelectorAll('#tabs button').forEach(b => {
     const t = b.dataset.tab;
     b.classList.toggle('active', t === tab);
@@ -686,14 +858,29 @@ function renderOrders() {
   });
   const body = document.getElementById('orders-body');
   body.innerHTML = '';
-  const rows = tab === 'all' ? list : list.filter(o => group(o.status) === tab);
+  const orderTs = o => {
+    if (o.__ts === undefined) o.__ts = parseOrderTime(o.when);
+    return o.__ts === null ? 0 : o.__ts;
+  };
+  const rows = (tab === 'all' ? list : list.filter(o => group(o.status) === tab))
+    .slice()
+    .sort((a, b) => {
+      const pa = group(a.status) === 'progress' ? 0 : 1;
+      const pb = group(b.status) === 'progress' ? 0 : 1;
+      if (pa !== pb) return pa - pb;
+      const d = orderTs(b) - orderTs(a);
+      if (d) return d;
+      return String(b.id).localeCompare(String(a.id));
+    });
+
   if (!rows.length) {
-    const tr = el('tr'); const td = el('td', 'muted', 'No orders.'); td.colSpan = 6;
+    const tr = el('tr'); const td = el('td', 'muted', 'No orders.'); td.colSpan = heads.length;
     tr.appendChild(td); body.appendChild(tr); return;
   }
+  const T = { amount: 0, promo: 0, delivery: 0, voucher: 0, real: 0, earn: 0, cost: 0, net: 0 };
   rows.forEach(o => {
+    const m = orderMoney(o), fin = m.earn > 0, g = group(o.status), st = orderStatusTimes(o);
     const tr = el('tr');
-    const g = group(o.status);
     const t1 = el('td'); t1.appendChild(el('span', 'badge b-' + g, o.status || g));
     if (o.refunded) t1.appendChild(el('span', 'badge b-refund', 'Refunded'));
     tr.appendChild(t1);
@@ -701,11 +888,120 @@ function renderOrders() {
     tr.appendChild(el('td', '', STORE_NAMES[o.store] || o.store || ''));
     const bt = el('td', 'branch', branchOf(o) || restOf(o) || '-'); bt.dir = 'auto'; tr.appendChild(bt);
     tr.appendChild(el('td', '', (o.items || []).length ? (o.items.length + ' item(s)') : '-'));
-    tr.appendChild(el('td', 'r', sar(o.amount)));
+    const cell = (v, cls = 'r', tip) => { const td = el('td', cls, v); if (tip) td.title = tip; tr.appendChild(td); };
+    cell(sar(m.amount));
+    cell(fin ? sar(m.promoItems) : '-');
+    cell(fin ? sar(m.delivery) : '-');
+    cell(fin ? sar(m.voucher) : '-');
+    cell(sar(m.real));
+    cell(fin ? sar(m.earn) : '-');
+    cell((o.items || []).length ? sar(m.cost) + (m.missing ? ' *' : '') : '-', 'r',
+         m.missing ? `${m.missing} item(s) have no food cost yet` : '');
+    cell(fin && (o.items || []).length ? sar(m.net) : '-', 'r net' + (m.net < 0 ? ' neg' : ''));
+    cell(st.received);
+    cell(st.accepted);
+    cell(st.progress);
+    cell(st.completed);
     tr.onclick = () => openPanel(o);
     body.appendChild(tr);
+    if (g !== 'cancelled') {
+      T.amount += m.amount; T.promo += m.promoItems; T.delivery += m.delivery; T.voucher += m.voucher;
+      T.real += m.real; T.earn += m.earn; T.cost += m.cost; if (fin) T.net += m.net;
+    }
   });
+  const ft = el('tr', 'totals');
+  [['Total (not cancelled)', 5], [sar(T.amount)], [sar(T.promo)], [sar(T.delivery)], [sar(T.voucher)],
+   [sar(T.real)], [sar(T.earn)], [sar(T.cost)], [sar(T.net)], ['', '', '', '']].forEach(([v, span], i) => {
+    const td = el('td', i ? 'r' : '', v); if (span) td.colSpan = span; td.style.fontWeight = '700'; ft.appendChild(td);
+  });
+  body.appendChild(ft);
 }
+function addBreakdown(p, o) {
+  const m = orderMoney(o);
+  if (!m.amount || !m.earn) return;
+  const box = el('div', 'breakdown');
+  box.style.cssText = 'margin-top:14px;border-top:1px solid #e3e6ea;padding-top:10px';
+  const row = (label, value, opts = {}) => {
+    const r = el('div', 'line');
+    r.style.cssText = `display:flex;justify-content:space-between;padding:4px 0;${opts.sub ? 'font-size:12px;color:#777;padding-inline-start:14px;' : ''}${opts.strong ? 'font-weight:700;font-size:16px;' : ''}${opts.color ? 'color:' + opts.color + ';' : ''}`;
+    const v = el('span', '', value); v.dir = 'ltr'; v.style.unicodeBidi = 'isolate';
+    r.append(el('span', '', label), v);
+    box.appendChild(r);
+  };
+  row('Subtotal (VAT incl.)', sar(m.amount));
+  if (m.promoTotal > 0) {
+    row('Promotion funded by merchant', '-' + sar(m.promoTotal));
+    if (m.promoItems > 0) row('Promo items', '-' + sar(m.promoItems), { sub: true });
+    if (m.delivery > 0) row('Delivery fee discount', '-' + sar(m.delivery), { sub: true });
+    if (m.voucher > 0) row('Voucher (القسيمة)', '-' + sar(m.voucher), { sub: true });
+  }
+  row('Real sales (total − promo items)', sar(m.real), { strong: true });
+  if (m.commission > 0) row('Commission', '-' + sar(m.commission));
+  if (m.payment > 0) row('Online payment fee', '-' + sar(m.payment));
+  row('Platform revenue', sar(m.earn), { strong: true, color: '#1e9e4a' });
+  if ((o.items || []).length) {
+    row('Food cost' + (m.missing ? ` (${m.missing} item(s) without cost)` : ''), '-' + sar(m.cost));
+    row('Net revenue', sar(m.net), { strong: true, color: m.net < 0 ? '#d62f2f' : '#1e9e4a' });
+  }
+  p.appendChild(box);
+}
+// ---------- order timer buttons (In progress orders) ----------
+const LATE_MIN = 20;
+const MONTHS = { jan:0, feb:1, mar:2, apr:3, may:4, jun:5, jul:6, aug:7, sep:8, oct:9, nov:10, dec:11 };
+function parseOrderTime(s) {
+  s = String(s || '').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+  const g = s.match(/GMT\s*([+-])\s*(\d{1,2})(?::?(\d{2}))?/i);
+  const off = g ? (g[1] === '-' ? -1 : 1) * (Number(g[2]) * 60 + Number(g[3] || 0)) : null;
+  const t = s.match(/(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([AP]M)?/i);
+  if (!t) return null;
+  let hh = +t[1];
+  const mi = +t[2], ss = +(t[3] || 0);
+  if (t[4]) { const pm = /p/i.test(t[4]); if (pm && hh < 12) hh += 12; if (!pm && hh === 12) hh = 0; }
+  let y, mo, d, m;
+  if ((m = s.match(/(\d{4})[-\/.](\d{1,2})[-\/.](\d{1,2})/))) { y = +m[1]; mo = +m[2] - 1; d = +m[3]; }
+  else if ((m = s.match(/(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})/))) { d = +m[1]; mo = +m[2] - 1; y = +m[3]; }
+  else if ((m = s.match(/(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?,?\s+(\d{4})/))) { d = +m[1]; mo = MONTHS[m[2].toLowerCase()]; y = +m[3]; }
+  else if ((m = s.match(/([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})/))) { mo = MONTHS[m[1].toLowerCase()]; d = +m[2]; y = +m[3]; }
+  else { const n = new Date(); y = n.getFullYear(); mo = n.getMonth(); d = n.getDate(); }
+  if (mo === undefined) return null;
+  let ts = off === null ? new Date(y, mo, d, hh, mi, ss).getTime() : Date.UTC(y, mo, d, hh, mi, ss) - off * 60000;
+  if (ts > Date.now() + 60000) ts -= 24 * 3600 * 1000;
+  return ts;
+}
+let timerInt = null;
+function addTimerButtons(p, o) {
+  clearInterval(timerInt);
+  if (group(o.status) !== 'progress') return;
+  const box = el('div', 'timer-box');
+  box.style.cssText = 'display:flex;gap:8px;margin:10px 0';
+  const mk = (bg) => {
+    const b = el('button', '');
+    b.type = 'button';
+    b.style.cssText = `flex:1;padding:10px;border:0;border-radius:8px;color:#fff;font-weight:600;cursor:default;background:${bg}`;
+    return b;
+  };
+  const ok = mk('#1e9e4a'), late = mk('#d62f2f');
+  box.append(ok, late);
+  p.appendChild(box);
+  const draw = () => {
+    const ts = parseOrderTime(o.when);
+    if (ts === null) {
+      ok.textContent = 'On time'; late.textContent = 'Late';
+      ok.style.opacity = late.style.opacity = '0.25';
+      box.title = 'Order time could not be read: ' + (o.when || '-');
+      return;
+    }
+    const min = Math.max(0, Math.floor((Date.now() - ts) / 60000));
+    const isLate = min > LATE_MIN;
+    ok.textContent = 'On time' + (isLate ? '' : ` · ${min} min`);
+    late.textContent = 'Late' + (isLate ? ` · ${min} min` : '');
+    ok.style.opacity = isLate ? '0.25' : '1';
+    late.style.opacity = isLate ? '1' : '0.25';
+  };
+  draw();
+  timerInt = setInterval(() => { if (!box.isConnected) clearInterval(timerInt); else draw(); }, 30000);
+}
+
 function openPanel(o) {
   const p = document.getElementById('panel');
   p.innerHTML = '';
@@ -713,6 +1009,7 @@ function openPanel(o) {
   p.appendChild(x);
   p.appendChild(el('h3', '', '#' + String(o.id).slice(-4)));
   p.appendChild(el('div', 'meta', `${o.store} · ${o.id} · ${o.status || ''}`));
+  addTimerButtons(p, o);
   if (o.refunded) p.appendChild(el('div', 'note refund-note',
     `Refunded ${sar(o.refund_amount)}${o.refund_status ? ' · ' + o.refund_status : ''}`));
   if (o.note) p.appendChild(el('div', 'note', 'Customer note: ' + o.note));
@@ -727,6 +1024,7 @@ function openPanel(o) {
   const t = el('div', 'total');
   t.append(el('span', '', 'Total'), el('span', '', sar(o.amount)));
   p.appendChild(t);
+  addBreakdown(p, o);
   showPanel();
 }
 function showPanel() {
@@ -805,6 +1103,7 @@ function openRefund(r) {
   p.appendChild(x);
   p.appendChild(el('h3', '', 'Refund #' + String(r.id).slice(-4)));
   p.appendChild(el('div', 'meta', `${r.store || ''} · ${r.id} · ${r.status || ''}`));
+  
   if (r.reason) p.appendChild(el('div', 'note', 'Reason: ' + r.reason));
   if (r.when) p.appendChild(el('div', 'meta', r.when));
   const order = orders.find(o => String(o.id) === String(r.id) && (o.store || '') === (r.store || ''));
@@ -841,9 +1140,8 @@ function drawSection(box, s, showText = false, noTitle = false) {
     box.appendChild(d);
   }
 }
-// pages whose figures can stand on Home (not user lists, settings, offers...)
 const REPORT_NAME = /report|statistic|performance|sales|finance|operation|تقرير|التقارير|إحصائي|المبيعات|الأداء|المالية|العمليات/i;
-const ORDER_PAGE_NAME = /^#?\s*\d{4,}$/;      // pages saved by older collectors for single orders
+const ORDER_PAGE_NAME = /^#?\s*\d{4,}$/;
 function drawOther(box, st, pick, alone, collapsed = false) {
   const sec = allSections[st] || {};
   const names = Object.keys(sec).filter(n => !ORDER_PAGE_NAME.test(n.trim())).filter(pick);
@@ -855,7 +1153,6 @@ function drawOther(box, st, pick, alone, collapsed = false) {
   names.forEach(n => {
     const s = { ...sec[n], name: (alone ? '' : STORE_NAMES[st] + ' · ') + n };
     if (!collapsed) return drawSection(box, s, true);
-    // Reports: one closed row per portal page - open it to see its figures
     const figs = (s.metrics || []).filter(m => !JUNK.test(m.label)).length;
     const d = el('details', 'portal-page');
     const sum = el('summary');
@@ -877,6 +1174,12 @@ function renderKeeta() {
   names.forEach(n => drawSection(box, sections[n]));
 }
 
+function dedupeDishes(list) {
+  const m = new Map();
+  list.forEach(i => { const k = `${i.store}|${norm(i.name)}`; if (!m.has(k)) m.set(k, i); });
+  return [...m.values()];
+}
+
 // ---------- Menu ----------
 function renderMenu() {
   const box = document.getElementById('view-menu');
@@ -886,21 +1189,55 @@ function renderMenu() {
     box.appendChild(el('p', 'muted', `${STORE_NAMES[store] || store} is not collected yet.`));
     return;
   }
-  // the menu is usually the same in every branch: filter items by portal + store, and by branch only
-  // when the portal lists items per branch. "Sold" always follows the chosen branch.
   const inRest = byPortal(menuItems).filter(r => restFilter === 'all' || restOf(r) === restFilter);
-  const list = branchFilter !== 'all' && inRest.some(r => branchOf(r) === branchFilter)
-    ? inRest.filter(inBranch) : inRest;          // that branch's items + the restaurant's own dishes (Ninja)
-  if (list.length) renderMenuTable(box, list, store === 'all');
+  const list = inRest.filter(inBranch);
+  if (list.length) renderMenuTable(box, dedupeDishes(list), store === 'all');
   else if (menuItems.length && (restFilter !== 'all' || branchFilter !== 'all'))
     box.appendChild(el('p', 'muted', 'No menu items for this store / branch.'));
-  // stores with no items yet: say so (and show the page text the collector read, if any)
   (store === 'all' ? collected : [store]).forEach(st => {
     if (menuItems.some(i => i.store === st)) return;
     box.appendChild(el('p', 'muted', `${STORE_NAMES[st]}: no menu items yet. The collector reads the menu every 15 minutes.`));
     if (st !== 'keeta') drawOther(box, st, isMenu, false);
   });
 }
+function download(name, blob) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+function exportCSV(name, heads, rows) {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  download(name + '.csv', new Blob(['\ufeff' + [heads, ...rows].map(r => r.map(q).join(',')).join('\r\n')],
+    { type: 'text/csv;charset=utf-8' }));
+}
+async function exportXLSX(name, heads, rows) {
+  if (!window.XLSX) {
+    try {
+      await new Promise((res, rej) => { const s = document.createElement('script');
+        s.src = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
+        s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+    } catch (e) { alert('Could not load the Excel library. Check your connection.'); return; }
+  }
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([heads, ...rows]), 'Item Sales');
+  XLSX.writeFile(wb, name + '.xlsx');
+}
+function exportPDF(title, heads, rows) {
+  const w = window.open('', '_blank');
+  if (!w) { alert('Allow pop-ups for this site, then try again.'); return; }
+  const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  w.document.write(`<html dir="${LANG === 'ar' ? 'rtl' : 'ltr'}"><head><meta charset="utf-8"><title>${esc(title)}</title>
+<style>body{font-family:Arial,sans-serif;padding:16px}table{border-collapse:collapse;width:100%;font-size:12px}
+th,td{border:1px solid #ccc;padding:5px 7px;text-align:start}th{background:#eee}</style></head><body>
+<h2>${esc(title)}</h2><table><thead><tr>${heads.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+<tbody>${rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></body></html>`);
+  w.document.close(); w.focus(); setTimeout(() => w.print(), 400);
+}
+
+function mainPrice(i) { 
+  const c = Number(i.price) || 0, o = Number(i.original) || 0; 
+  return o > 0 && o - c > 0.004 ? o : 0; 
+}
+
 function renderMenuTable(box, list, showStore) {
   const cats = ['All', ...new Set(list.map(i => i.category || 'Other'))];
   if (!cats.includes(menuCat)) menuCat = 'All';
@@ -912,37 +1249,34 @@ function renderMenuTable(box, list, showStore) {
     chips.appendChild(b);
   });
   box.appendChild(chips);
-  const rows = menuCat === 'All' ? list : list.filter(i => (i.category || 'Other') === menuCat);
+  const counts = soldCounts();
+  let rows = menuCat === 'All' ? list : list.filter(i => (i.category || 'Other') === menuCat);
+  rows = [...rows].sort((a, b) => {
+    const ha = foodCost[costKey(a)] !== undefined ? 1 : 0, hb = foodCost[costKey(b)] !== undefined ? 1 : 0;
+    return ha - hb || soldFor(b, counts) - soldFor(a, counts);
+  });
+  const heads = ['Item', ...(showStore ? ['Portal'] : []), 'Category', 'Branch', 'Price', 'Food cost', 'Sold', 'Cost of sales'];
+  const data = rows.map(i => {
+    const q = soldFor(i, counts), c = foodCost[costKey(i)];
+    return [i.name, ...(showStore ? [STORE_NAMES[i.store] || i.store || ''] : []), i.category || '', i.branch || '',
+      Number(i.price) || 0, c === undefined ? '' : c, q, c === undefined ? '' : +(c * q).toFixed(2)];
+  });
+  const bar = el('div', 'export-bar'); bar.style.cssText = 'display:flex;gap:8px;margin:10px 0';
+  [['Excel', () => exportXLSX('item-sales', heads, data)], ['CSV', () => exportCSV('item-sales', heads, data)],
+   ['PDF', () => exportPDF('Item Sales', heads, data)]].forEach(([l, fn]) => {
+    const b = el('button', 'btn', 'Export ' + l); b.onclick = fn; bar.appendChild(b);
+  });
+  box.appendChild(bar);
+
   const table = el('table', 'orders');
   const head = el('tr');
-  ['Item', ...(showStore ? ['Portal'] : []), 'Category', 'Branch', 'Status'].forEach(h => head.appendChild(el('th', '', h)));
-  head.appendChild(el('th', 'r', 'Price'));
-  const thO = el('th', 'r', 'Order price'); thO.title = 'What the dish was sold for in the orders (lines without add-ons or sizes)';
-  const thM = el('th', 'r', 'Promotion'); thM.title = 'Menu price − order price when they differ, else 0 (per portion)';
-  head.append(thO, thM);
-  const prices = orderPrices();
-  const thC = el('th', 'r', 'Food cost'); thC.title = 'What one portion costs you to make (type it in)';
-  const thQ = el('th', 'r', 'Sold'); thQ.title = 'Portions sold in the collected orders (cancelled orders not counted)';
-  const thS = el('th', 'r', 'Cost of sales'); thS.title = 'Food cost × Sold';
-  head.append(thC, thQ, thS);
-  const counts = soldCounts();
-  const totals = { sold: 0, cost: 0, missing: 0 };
-  const commTotal = rows.reduce((a, i) => a + ((commissionFor(i, prices) || {}).total || 0), 0);
-  const totalCells = {};
-  const refreshTotals = () => {
-    let sold = 0, cost = 0, missing = 0;
-    rows.forEach(i => {
-      const q = soldFor(i, counts), c = foodCost[costKey(i)];
-      sold += q;
-      if (c === undefined) { if (q) missing++; } else cost += c * q;
-    });
-    totalCells.sold.textContent = String(sold);
-    totalCells.cost.textContent = sar(cost);
-    totalCells.note.textContent = missing ? `${missing} sold item(s) have no food cost yet` : '';
-  };
+  heads.forEach((h, i) => head.appendChild(el('th', i >= heads.length - 4 ? 'r' : '', h)));
   const thead = el('thead'); thead.appendChild(head); table.appendChild(thead);
   const tbody = el('tbody');
+  let totSold = 0, totCost = 0, missing = 0;
   rows.forEach(i => {
+    const q = soldFor(i, counts), c = foodCost[costKey(i)];
+    totSold += q; if (c === undefined) { if (q) missing++; } else totCost += c * q;
     const tr = el('tr');
     const n = el('td'); n.appendChild(el('strong', '', i.name));
     if (i.tag) n.appendChild(el('span', 'tag', i.tag));
@@ -950,47 +1284,23 @@ function renderMenuTable(box, list, showStore) {
     if (showStore) tr.appendChild(el('td', '', STORE_NAMES[i.store] || i.store || ''));
     tr.appendChild(el('td', '', i.category || ''));
     tr.appendChild(el('td', '', i.branch || ''));
-    const st = el('td');
-    if (i.available === true) st.appendChild(el('span', 'badge b-completed', 'Available'));
-    else if (i.available === false) st.appendChild(el('span', 'badge b-cancelled', 'Off'));
-    else st.textContent = '-';
-    tr.appendChild(st);
-    const p = el('td', 'r', sar(i.price));
-    if (i.original) p.appendChild(el('span', 'was', Number(i.original).toFixed(2)));
-    if (i.discount) p.appendChild(el('span', 'badge b-progress', i.discount + '% off'));
-    tr.appendChild(p);
-    const cm = commissionFor(i, prices);
-    tr.appendChild(el('td', 'r', cm ? sar(cm.orderPrice) : '-'));
-    const cmTd = el('td', 'r commission' + (cm && cm.each ? ' has' : ''), cm ? sar(cm.each) : '-');
-    if (cm && cm.total) cmTd.title = `${sar(cm.total)} over ${cm.qty} portion(s) sold`;
-    tr.appendChild(cmTd);
-    const q = soldFor(i, counts);
+    const mp = mainPrice(i);
+    tr.appendChild(el('td', 'r was', mp ? sar(mp) : ''));
+    tr.appendChild(el('td', 'r', sar(i.price)));
     const cTd = el('td', 'r');
-    const c = foodCost[costKey(i)];
     const cBtn = el('button', 'cost-btn' + (c === undefined ? ' empty' : ''), c === undefined ? '+ Add' : sar(c));
-    cBtn.title = c === undefined ? 'Add the food cost of one portion' : 'Change the food cost';
     cBtn.onclick = e => { e.stopPropagation(); openCostDialog(i, q); };
-    const sTd = el('td', 'r cost-of-sales', c === undefined ? '-' : sar(c * q));
     cTd.appendChild(cBtn);
-    tr.append(cTd, el('td', 'r sold', String(q)), sTd);
+    tr.append(cTd, el('td', 'r sold', String(q)), el('td', 'r cost-of-sales', c === undefined ? '-' : sar(c * q)));
     tbody.appendChild(tr);
   });
   table.appendChild(tbody);
-  const tfoot = el('tfoot');
   const ft = el('tr', 'totals');
-  const label = el('td', '', 'Total');
-  label.colSpan = (showStore ? 7 : 6);
-  totalCells.note = el('span', 'muted cost-note');
-  label.appendChild(totalCells.note);
-  totalCells.sold = el('td', 'r');
-  totalCells.cost = el('td', 'r');
-  const commCell = el('td', 'r commission-total', sar(commTotal));
-  commCell.title = 'Promotions over all portions sold (menu price − order price)';
-  ft.append(label, commCell, el('td'), totalCells.sold, totalCells.cost);
-  tfoot.appendChild(ft);
-  table.appendChild(tfoot);
+  const label = el('td', '', 'Total'); label.colSpan = heads.length - 3;
+  if (missing) label.appendChild(el('span', 'muted cost-note', `${missing} sold item(s) have no food cost yet`));
+  ft.append(label, el('td', 'r', String(totSold)), el('td', 'r', sar(totCost)));
+  const tfoot = el('tfoot'); tfoot.appendChild(ft); table.appendChild(tfoot);
   box.appendChild(table);
-  refreshTotals();
 }
 
 const TAB_ORDER = ['Business', 'Customers', 'Promotions', 'Services', 'Items'];
@@ -1004,11 +1314,10 @@ function ordered(keys, order) {
 }
 
 // ---------- Reports ----------
-// ---------- Reports: your own numbers, following portal / store / branch ----------
 function costForLine(st, name) {
   const direct = foodCost[`${st}|${name}`];
   if (direct !== undefined) return direct;
-  const n = norm(name);                    // menu names can be cut short: match the start of the name
+  const n = norm(name);
   const m = menuItems.find(i => i.store === st && foodCost[costKey(i)] !== undefined && norm(i.name).length >= 6 &&
                                 (n.startsWith(norm(i.name)) || norm(i.name).startsWith(n)));
   return m ? foodCost[costKey(m)] : undefined;
@@ -1036,7 +1345,7 @@ function reportTable(heads, rows, rightFrom) {
 function renderOwnReport(box) {
   const title = el('h2', '', 'Your numbers  ·  ');
   const scope = el('span', 'report-scope');
-  placeLabel().split(' · ').forEach((part, i) => {          // each name in its own box: Arabic and English stay in order
+  placeLabel().split(' · ').forEach((part, i) => {
     if (i) scope.appendChild(document.createTextNode('  ·  '));
     scope.appendChild(el('bdi', '', part));
   });
@@ -1044,7 +1353,6 @@ function renderOwnReport(box) {
   box.appendChild(title);
   const list = byStore(orders);
   if (restFilter !== 'all' || branchFilter !== 'all') {
-    // orders that do not say which store / branch they belong to cannot be counted in a store or branch view
     const unplaced = byPortal(orders).filter(o => restFilter !== 'all' ? !restOf(o) : (!branchOf(o) && !restOf(o)));
     if (unplaced.length) {
       const per = {};
@@ -1059,7 +1367,6 @@ function renderOwnReport(box) {
   const cancelled = list.length - valid.length;
   const refs = byStore(refunds);
   const refundSum = refs.reduce((t, r) => t + (Number(r.refund_amount) || 0), 0);
-  // dishes in the (not cancelled) orders, with their food cost
   const dishes = {};
   let costOfSales = 0, noCost = 0;
   valid.forEach(o => (o.items || []).forEach(it => {
@@ -1080,7 +1387,6 @@ function renderOwnReport(box) {
   if (costOfSales > 0)
     cards.appendChild(card('Sales minus food cost (SAR)', (sales - costOfSales).toFixed(2), `food cost is ${Math.round(costOfSales / sales * 100)}% of sales`));
   box.appendChild(cards);
-  // breakdown: by store, or by branch once a store is chosen
   const byBranch = restFilter !== 'all';
   const keyOf = r => byBranch ? (branchOf(r) || 'No branch') :
     ((store === 'all' ? (STORE_NAMES[r.store] || r.store) + ' · ' : '') + (restOf(r) || 'No store'));
@@ -1192,7 +1498,6 @@ function updateBadges() {
   notifItems = { live, pend };
   if (document.getElementById('notif-panel').classList.contains('show')) drawNotifs();
 }
-// bell: orders in progress + refunds waiting, newest first; click one to open it
 let notifItems = { live: [], pend: [] };
 function drawNotifs() {
   const box = document.getElementById('notif-panel');
@@ -1217,7 +1522,6 @@ function drawNotifs() {
   group_('Orders in progress', live, 'order');
   group_('Refunds pending', pend, 'refund');
 }
-// the name beside the picture: click it to change it (kept in this browser)
 const DEFAULT_USER = 'Ahmed Hantop';
 function userName() { try { return localStorage.getItem('hub_user') || DEFAULT_USER; } catch (e) { return DEFAULT_USER; } }
 document.addEventListener('DOMContentLoaded', () => {
@@ -1243,7 +1547,315 @@ document.addEventListener('DOMContentLoaded', () => {
   panel.onclick = e => e.stopPropagation();
   document.addEventListener('click', closeNotifs);
 });
+
+// ---------- Home dashboard (new design) ----------
+const HOME_DAY = 864e5;
+let homeFrom = 'today', homeCmp = 'prev', homeView = 'cards', homeBy = 'branches', homeUnit = 'money';
+const homePlats = new Set();
+try { homeFrom = localStorage.getItem('hubHomeFrom') || 'today'; homeCmp = localStorage.getItem('hubHomeCmp') || 'prev'; } catch (e) {}
+const HOME_PLATS = [['keeta', 'Keeta', '#ff6a00'], ['hungerstation', 'HungerStation', '#f5c400'], ['jahez', 'Jahez', '#00b8a3'], ['ninja', 'Ninja', '#7c5cff']];
+const HOME_FROM = [['today', 'Today'], ['yesterday', 'Yesterday'], ['week', 'Last 7 days'], ['month', 'This month'], ['all', 'All time']];
+const HOME_CMP = [['prev', 'Previous period'], ['week', 'Same period last week'], ['none', 'No comparison']];
+const HOME_TITLE = { today: "Today's", yesterday: "Yesterday's", week: "Last 7 days'", month: "This month's", all: 'All time' };
+const HOME_THAN = { today: 'Than yesterday', yesterday: 'Than the day before', week: 'Than previous 7 days', month: 'Than last month', all: '' };
+const HOME_PREV_LABEL = { today: 'Yesterday', yesterday: 'Day before', week: 'Previous 7 days', month: 'Last month', all: '' };
+
+const homeFmt = (n, d = 0) => Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+const homeDayStart = t => { const d = new Date(t); return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime(); };
+function homeRange() {
+  const today = homeDayStart(Date.now());
+  if (homeFrom === 'today') return { s: today, e: today + HOME_DAY };
+  if (homeFrom === 'yesterday') return { s: today - HOME_DAY, e: today };
+  if (homeFrom === 'week') return { s: today - 6 * HOME_DAY, e: today + HOME_DAY };
+  if (homeFrom === 'month') { const n = new Date(); return { s: new Date(n.getFullYear(), n.getMonth(), 1).getTime(), e: today + HOME_DAY }; }
+  return { s: 0, e: Infinity };
+}
+function homeCmpRange(r) {
+  if (homeCmp === 'none' || r.s === 0) return null;
+  if (homeCmp === 'week') return { s: r.s - 7 * HOME_DAY, e: r.e - 7 * HOME_DAY };
+  if (homeFrom === 'month') {
+    const d = new Date(r.s), ps = new Date(d.getFullYear(), d.getMonth() - 1, 1).getTime();
+    return { s: ps, e: Math.min(ps + (r.e - r.s), r.s) };
+  }
+  const len = r.e - r.s;
+  return { s: r.s - len, e: r.s };
+}
+const homeTs = o => { if (o.__ts === undefined) o.__ts = parseOrderTime(o.when); return o.__ts; };
+function homeInRange(o, r) {
+  if (!r) return false;
+  if (r.s === 0 && r.e === Infinity) return true;
+  const t = homeTs(o);
+  return t !== null && t >= r.s && t < r.e;
+}
+function homeAgg(list) {
+  const a = { n: 0, gmv: 0, real: 0, promo: 0, earn: 0, cost: 0, net: 0, cancelled: 0 };
+  list.forEach(o => {
+    if (group(o.status) === 'cancelled') { a.cancelled++; return; }
+    const m = orderMoney(o);
+    a.n++; a.gmv += m.amount; a.real += m.real; a.promo += m.promoTotal; a.earn += m.earn; a.cost += m.cost;
+    if (m.earn > 0 && (o.items || []).length) a.net += m.net;
+  });
+  return a;
+}
+const homeRefundSum = list => list.reduce((t, r) => t + (Number(r.refund_amount) || 0), 0);
+
+function homeEvo(cur, prev, invert) {
+  if (prev === null || prev === undefined) return el('span', 'muted', '-');
+  const diff = cur - prev, pct = prev ? diff / Math.abs(prev) * 100 : (cur ? 100 : 0);
+  const cls = Math.abs(diff) < 1e-9 ? 'flat' : ((diff > 0) !== !!invert ? 'good' : 'bad');
+  return el('span', 'pill ' + cls, (diff > 0 ? '▲ ' : diff < 0 ? '▼ ' : '') + Math.abs(pct).toFixed(1) + '%');
+}
+function homeDeltaRow(cur, prev, unit, invert, than, dec) {
+  const row = el('div', 'kpi-delta');
+  if (prev === null || prev === undefined) { row.appendChild(el('span', 'muted', 'No comparison')); return row; }
+  const diff = cur - prev;
+  const cls = Math.abs(diff) < 1e-9 ? 'flat' : ((diff > 0) !== !!invert ? 'good' : 'bad');
+  const sign = diff > 0 ? '+' : diff < 0 ? '-' : '';
+  const amount = el('span', 'pill ' + cls, sign + homeFmt(Math.abs(diff), dec || 0) + (unit === 'money' ? ' SAR' : ''));
+  amount.dir = 'ltr';
+  row.append(homeEvo(cur, prev, invert), amount, el('span', 'kpi-than', than));
+  return row;
+}
+function homeKpi(title, big, cur, prev, unit, than, opt = {}) {
+  const c = el('div', 'kpi' + (opt.hi ? ' kpi-hi' : ''));
+  c.appendChild(el('div', 'kpi-title', title));
+  const v = el('div', 'kpi-value'); v.dir = 'ltr';
+  if (unit === 'money' && !opt.noCur) v.appendChild(el('small', '', 'SAR'));
+  v.appendChild(document.createTextNode(big));
+  if (opt.sub) v.appendChild(el('span', 'kpi-chip', opt.sub));
+  c.appendChild(v);
+  c.appendChild(homeDeltaRow(cur, prev, unit, opt.invert, than, opt.dec));
+  return c;
+}
+function homeSelect(label, opts, value, onPick) {
+  const w = el('label', 'home-sel');
+  w.appendChild(el('span', '', label));
+  const s = document.createElement('select');
+  opts.forEach(([k, t]) => s.appendChild(new Option(t, k)));
+  s.value = value;
+  s.onchange = () => onPick(s.value);
+  w.appendChild(s);
+  return w;
+}
+function homeSeg(opts, value, onPick) {
+  const w = el('div', 'home-seg');
+  opts.forEach(([k, t]) => {
+    const b = el('button', k === value ? 'on' : '', t); b.type = 'button';
+    b.onclick = () => onPick(k);
+    w.appendChild(b);
+  });
+  return w;
+}
+function homePlatIcon(k, name) {
+  const img = document.createElement('img');
+  img.src = 'images/' + k + '.png'; img.alt = name;
+  img.onerror = () => { img.style.display = 'none'; };
+  return img;
+}
+function homeChips() {
+  const w = el('div', 'home-chips');
+  w.appendChild(el('span', 'muted', 'Show from'));
+  HOME_PLATS.forEach(([k, name, color]) => {
+    const on = homePlats.size === 0 || homePlats.has(k);
+    const b = el('button', 'plat-chip' + (on ? ' on' : ''));
+    b.type = 'button'; b.title = name; b.style.setProperty('--c', color);
+    b.appendChild(homePlatIcon(k, name));
+    b.onclick = () => {
+      if (homePlats.has(k)) homePlats.delete(k); else homePlats.add(k);
+      if (homePlats.size === HOME_PLATS.length) homePlats.clear();
+      render();
+    };
+    w.appendChild(b);
+  });
+  return w;
+}
+function homeTable(heads, rows, rightFrom) {
+  const t = el('table', 'orders home-table');
+  const hr = el('tr');
+  heads.forEach((h, i) => hr.appendChild(el('th', i >= rightFrom ? 'r' : '', h)));
+  const th = el('thead'); th.appendChild(hr); t.appendChild(th);
+  const tb = el('tbody');
+  if (!rows.length) {
+    const tr = el('tr'), td = el('td', 'muted', 'No orders for this selection yet.');
+    td.colSpan = heads.length; tr.appendChild(td); tb.appendChild(tr);
+  }
+  rows.forEach(r => {
+    const tr = el('tr');
+    r.forEach((c, i) => {
+      const td = el('td', i >= rightFrom ? 'r' : '');
+      if (c instanceof Node) td.appendChild(c); else td.textContent = String(c);
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+  t.appendChild(tb);
+  const wrap = el('div', 'table-scroll'); wrap.appendChild(t);
+  return wrap;
+}
+function homeChart(root, base) {
+  const today = homeDayStart(Date.now()), days = [];
+  for (let i = 13; i >= 0; i--) {
+    const s = today - i * HOME_DAY;
+    const v = base.filter(o => group(o.status) !== 'cancelled' && homeInRange(o, { s, e: s + HOME_DAY }))
+                  .reduce((t, o) => t + (Number(o.amount) || 0), 0);
+    days.push([s, v]);
+  }
+  const max = Math.max(1, ...days.map(d => d[1]));
+  const box = el('div', 'home-chart');
+  box.appendChild(el('h3', '', 'Revenue per day (last 14 days)'));
+  const bars = el('div', 'bars');
+  days.forEach(([s, v]) => {
+    const col = el('div', 'bar-col');
+    col.title = new Date(s).toLocaleDateString('en-GB') + ': ' + homeFmt(v) + ' SAR';
+    const wrap = el('div', 'bar-wrap'), b = el('div', 'bar');
+    b.style.height = Math.max(2, v / max * 100) + '%';
+    wrap.appendChild(b);
+    col.append(el('span', 'bar-val', v ? homeFmt(v) : ''), wrap, el('span', 'bar-day', String(new Date(s).getDate())));
+    bars.appendChild(col);
+  });
+  box.appendChild(bars);
+  root.appendChild(box);
+}
+
+function renderHome() {
+  const host = document.getElementById('view-home');
+  let root = document.getElementById('home-root');
+  if (!root) { host.innerHTML = ''; root = el('div', 'home2'); root.id = 'home-root'; host.appendChild(root); }
+  root.innerHTML = '';
+  const platOk = o => homePlats.size === 0 || homePlats.has((o.store || '').toLowerCase());
+  const base = byPlace(orders.filter(platOk));
+  const refs = byPlace(refunds.filter(platOk));
+  const R = homeRange(), C = homeCmpRange(R);
+  const curO = base.filter(o => homeInRange(o, R));
+  const prevO = C ? base.filter(o => homeInRange(o, C)) : null;
+  const A = homeAgg(curO), B = prevO ? homeAgg(prevO) : null;
+  const refA = homeRefundSum(refs.filter(o => homeInRange(o, R)));
+  const refB = C ? homeRefundSum(refs.filter(o => homeInRange(o, C))) : null;
+  const than = homeCmp === 'week' ? 'Than last week' : HOME_THAN[homeFrom];
+  const prevLabel = homeCmp === 'none' ? '-' : (homeCmp === 'week' ? 'Last week' : HOME_PREV_LABEL[homeFrom]);
+  const curLabel = (HOME_FROM.find(x => x[0] === homeFrom) || [0, ''])[1];
+  const nBranches = new Set(base.map(o => branchOf(o) || restOf(o)).filter(Boolean)).size;
+  const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+
+  const bar = el('div', 'home-toolbar');
+  bar.append(
+    homeSelect('Show from', HOME_FROM, homeFrom, v => { homeFrom = v; save('hubHomeFrom', v); render(); }),
+    homeSelect('Compare to', HOME_CMP, homeCmp, v => { homeCmp = v; save('hubHomeCmp', v); render(); }));
+  root.appendChild(bar);
+  root.appendChild(el('h1', 'home-title', `${HOME_TITLE[homeFrom]} results for ${nBranches} selected branch${nBranches === 1 ? '' : 'es'}`));
+  root.appendChild(el('div', 'home-sub', '360° view of your restaurant revenue and profits'));
+
+  const row = el('div', 'home-row');
+  row.append(homeChips(), homeSeg([['cards', 'Cards view'], ['chart', 'Chart view']], homeView, v => { homeView = v; render(); }));
+  root.appendChild(row);
+
+  if (homeView === 'chart') {
+    homeChart(root, base);
+  } else {
+    const avgA = A.n ? A.gmv / A.n : 0, avgB = B ? (B.n ? B.gmv / B.n : 0) : null;
+    const pctA = A.gmv ? Math.round(A.promo / A.gmv * 100) : 0;
+    const g = el('div', 'kpi-grid');
+    g.append(
+      homeKpi('Revenue (GMV)', homeFmt(A.gmv), A.gmv, B && B.gmv, 'money', than, { hi: true }),
+      homeKpi('Real sales', homeFmt(A.real), A.real, B && B.real, 'money', than),
+      homeKpi('Orders', homeFmt(A.n), A.n, B && B.n, 'count', than),
+      homeKpi('Avg. basket', homeFmt(avgA, 2), avgA, avgB, 'money', than, { dec: 2 }),
+      homeKpi('Accrued discount', pctA + '%', A.promo, B && B.promo, 'money', than, { noCur: true, sub: homeFmt(A.promo) + ' SAR of revenue', invert: true }),
+      homeKpi('Platform revenue', homeFmt(A.earn), A.earn, B && B.earn, 'money', than),
+      homeKpi('Food cost', homeFmt(A.cost), A.cost, B && B.cost, 'money', than, { invert: true }),
+      homeKpi('Contribution margin', homeFmt(A.net), A.net, B && B.net, 'money', than),
+      homeKpi('Cancelled orders', homeFmt(A.cancelled), A.cancelled, B && B.cancelled, 'count', than, { invert: true }),
+      homeKpi('Refunds', homeFmt(refA), refA, refB, 'money', than, { invert: true }));
+    root.appendChild(g);
+  }
+
+  const sec = el('div', 'home-sec');
+  const head = el('div', 'home-sec-head');
+  head.append(el('span', 'home-sec-title', 'Overview per'),
+              homeSeg([['brands', 'Brands'], ['branches', 'Branches']], homeBy, v => { homeBy = v; render(); }));
+  sec.appendChild(head);
+  const tables = el('div', 'home-tables');
+
+  const totalGmv = A.gmv;
+  const prow = HOME_PLATS.filter(p => homePlats.size === 0 || homePlats.has(p[0])).map(([k, name, color]) => {
+    const isK = o => (o.store || '').toLowerCase() === k;
+    const a = homeAgg(curO.filter(isK)).gmv, b = prevO ? homeAgg(prevO.filter(isK)).gmv : null;
+    const nb = new Set(base.filter(isK).map(o => branchOf(o) || restOf(o)).filter(Boolean)).size;
+    const nm = el('span', 'plat-name'); nm.append(homePlatIcon(k, name), document.createTextNode(name));
+    return { a, color, row: [el('span', 'pill share', (totalGmv ? Math.round(a / totalGmv * 100) : 0) + '%'), nm,
+      el('span', 'badge-n', String(nb)), homeFmt(a) + ' SAR', b === null ? '-' : homeFmt(b) + ' SAR', homeEvo(a, b)] };
+  });
+  const pPanel = el('div', 'home-panel');
+  pPanel.appendChild(el('h3', '', 'Total Revenue per platform'));
+  pPanel.appendChild(homeTable(['Share', 'Platform', 'Branches', curLabel, prevLabel, 'Change'], prow.map(p => p.row), 3));
+  const stack = el('div', 'stack');
+  prow.filter(p => p.a > 0).forEach(p => {
+    const s = el('div', 'seg', Math.round(p.a / totalGmv * 100) + '%');
+    s.style.flex = String(p.a); s.style.background = p.color; stack.appendChild(s);
+  });
+  pPanel.appendChild(stack);
+
+  const keyOf = o => homeBy === 'brands' ? (restOf(o) || '-') : (branchOf(o) || restOf(o) || '-');
+  const grp = list => {
+    const m = new Map();
+    list.forEach(o => {
+      if (group(o.status) === 'cancelled') return;
+      const k = keyOf(o), x = m.get(k) || { gmv: 0, store: o.store };
+      x.gmv += Number(o.amount) || 0; m.set(k, x);
+    });
+    return m;
+  };
+  const gc = grp(curO), gp = prevO ? grp(prevO) : null;
+  const gv = (m, k) => (m && m.has(k)) ? m.get(k).gmv : 0;
+  const keys = [...new Set([...gc.keys(), ...(gp ? gp.keys() : [])])].sort((x, y) => gv(gc, y) - gv(gc, x) || gv(gp, y) - gv(gp, x));
+  const asMoney = homeUnit === 'money';
+  const cell = (v, tot) => asMoney ? homeFmt(v) + ' SAR' : (tot ? (v / tot * 100).toFixed(1) + '%' : '0%');
+  const brow = keys.slice(0, 25).map(k => {
+    const a = gv(gc, k), b = gp ? gv(gp, k) : null;
+    const st = ((gc.get(k) || (gp && gp.get(k)) || {}).store) || '';
+    const nm = el('span', 'plat-name'), nmText = el('span', '', k); nmText.dir = 'auto';
+    nm.append(el('span', 'avatar', k.slice(0, 2)), nmText, el('small', 'muted', STORE_NAMES[st] || st));
+    return [nm, cell(a, A.gmv), b === null ? '-' : cell(b, B.gmv), homeEvo(a, b)];
+  });
+  const bPanel = el('div', 'home-panel');
+  const bHead = el('div', 'home-panel-head');
+  bHead.append(el('h3', '', 'Total Revenue per ' + (homeBy === 'brands' ? 'brand' : 'branch')),
+               homeSeg([['money', 'SAR'], ['pct', '%']], homeUnit, v => { homeUnit = v; render(); }));
+  bPanel.appendChild(bHead);
+  bPanel.appendChild(homeTable([homeBy === 'brands' ? 'Brand' : 'Branch', curLabel, prevLabel, 'Change'], brow, 1));
+
+  tables.append(pPanel, bPanel);
+  sec.appendChild(tables);
+  root.appendChild(sec);
+}
+
+
+const PAGE_SUB = {
+  orders: 'Every order from your portals, with real sales, platform revenue and net revenue',
+  refunds: 'Refund requests and their status',
+  menu: 'Sales, food cost and cost of sales per dish',
+  reports: 'Your own numbers and the portals\' figures',
+  keeta: 'Pages read from the Keeta portal',
+  register: 'Create hub users and link them to a portal account'
+};
+function setPageSub() {
+  let sub = document.getElementById('page-sub');
+  if (!sub) {
+    sub = el('div', 'page-sub'); sub.id = 'page-sub';
+    const top = document.querySelector('.topbar');
+    if (top) top.insertAdjacentElement('afterend', sub);
+  }
+  sub.textContent = PAGE_SUB[view] || '';
+  sub.style.display = PAGE_SUB[view] ? '' : 'none';
+}
+
 function render() {
+  addLogoutButton();
+  const adminLink = document.querySelector('#nav a[data-view="register"]');
+  if (adminLink) adminLink.style.display = isAdminUser() ? '' : 'none';
+  if (view === 'register' && auth.currentUser && !isAdminUser()) { view = 'home'; location.hash = '#home'; }
+  const sf = document.getElementById('store-filter');
+  if (sf) sf.style.display = (view === 'register' || view === 'home' || EXEC_VIEWS.includes(view)) ? 'none' : '';
   buildRestAlias();
   buildPlaceFilter();
   updateBadges();
@@ -1251,43 +1863,898 @@ function render() {
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.view === view));
   document.querySelectorAll('#store-filter button').forEach(b => b.classList.toggle('active', b.dataset.store === store));
   document.getElementById('page-title').textContent = TITLES[view] || 'Home';
+  setPageSub();
   if (view === 'home') renderHome();
   if (view === 'orders') renderOrders();
   if (view === 'refunds') renderRefunds();
-  if (view === 'keeta') renderKeeta();
   if (view === 'menu') renderMenu();
+  if (view === 'products') renderProducts();
   if (view === 'reports') renderReports();
+  window.hubData = { orders, refunds, userDocs, branchDocs: (typeof branchDocs !== 'undefined' ? branchDocs : []),
+    isAdmin: isAdminUser(), orderMoney, group, branchOf, restOf, parseOrderTime, costForLine, qtyOf };
+  if (typeof window.renderExecView === 'function') window.renderExecView(view);
+  if (view === 'register') renderRegister();
+}
+
+function renderProducts() {
+  const box = document.getElementById('view-products');
+  if (!box) return;
+  box.innerHTML = '';
+
+  const allProds = typeof branchProducts !== 'undefined' ? branchProducts : [];
+  const curStore = typeof store !== 'undefined' ? store : 'all';
+  const curBranch = typeof branchFilter !== 'undefined' ? branchFilter : 'all';
+  const setCount = typeof branchSet !== 'undefined' && branchSet ? branchSet.size : 0;
+  const lastErr = typeof lastFirestoreError !== 'undefined' && lastFirestoreError ? lastFirestoreError : '';
+
+  const info = el(
+    'div',
+    'muted',
+    `Products loaded: ${allProds.length} | Store: ${curStore} | Branch: ${curBranch} | Picked branches: ${setCount}` +
+      (lastErr ? ` | Error: ${lastErr}` : '')
+  );
+  info.style.marginBottom = '10px';
+  box.appendChild(info);
+
+  const isNinja = String(curStore || '').toLowerCase() === 'ninja';
+  if (isNinja && typeof renderNinjaProductsTabsHtml === 'function') {
+    const tabWrap = document.createElement('div');
+    tabWrap.innerHTML = renderNinjaProductsTabsHtml(
+      typeof ninjaProductsSubTab !== 'undefined' ? ninjaProductsSubTab : 'products'
+    );
+    box.appendChild(tabWrap);
+    if (typeof mountNinjaProductsSubTabs === 'function') {
+      mountNinjaProductsSubTabs(tabWrap, () => renderProducts());
+    }
+    if (typeof ninjaProductsSubTab !== 'undefined' && ninjaProductsSubTab === 'addons') {
+      const addonBox = document.createElement('div');
+      addonBox.innerHTML = typeof renderNinjaAddonsTableHtml === 'function'
+        ? renderNinjaAddonsTableHtml(typeof ninjaAddonsCache !== 'undefined' ? ninjaAddonsCache : [])
+        : '';
+      box.appendChild(addonBox);
+      if (typeof loadNinjaAddonsDoc === 'function' && typeof ninjaAddonsLoaded !== 'undefined' && !ninjaAddonsLoaded) {
+        loadNinjaAddonsDoc().then(() => {
+          if (String(store || '').toLowerCase() === 'ninja' && ninjaProductsSubTab === 'addons') {
+            renderProducts();
+          }
+        });
+      }
+      return;
+    }
+  }
+
+  if (!allProds.length) {
+    box.appendChild(
+      el('p', 'muted', 'No branch products loaded yet. Check Firestore rules/index or ensure products/current exists.')
+    );
+    return;
+  }
+
+  const baseList = typeof byPortal === 'function' ? byPortal(allProds) : allProds;
+
+  const rows = baseList.filter(item => {
+    if (curStore && curStore !== 'all') {
+      const s = String(item.store || item.portalId || '').toLowerCase();
+      if (s && s !== String(curStore).toLowerCase()) return false;
+    }
+    if (typeof restFilter !== 'undefined' && restFilter && restFilter !== 'all') {
+      const rName = typeof restOf === 'function' ? restOf(item) : (item.restaurant || '');
+      if (rName !== restFilter) return false;
+    }
+    if (typeof branchSet !== 'undefined' && branchSet && branchSet.size > 0) {
+      const bId = String(item.branchId || item.storeId || '').trim();
+      const matched = (typeof branchMatch === 'function' ? branchMatch(item) : true) || (bId && branchSet.has(bId));
+      if (!matched) return false;
+    }
+    if (curBranch && curBranch !== 'all') {
+      if (typeof inBranch === 'function') {
+        if (!inBranch(item)) return false;
+      } else {
+        const bName = String((typeof branchOf === 'function' && branchOf(item)) || item.branch || '').trim();
+        const bId = String(item.branchId || item.storeId || '').trim();
+        if (bName !== String(curBranch) && bId !== String(curBranch)) return false;
+      }
+    }
+    return true;
+  });
+
+  if (!rows.length) {
+    const storeCounts = allProds.reduce((m, x) => {
+      const k = String(x.store || x.portalId || '(none)').toLowerCase();
+      m[k] = (m[k] || 0) + 1;
+      return m;
+    }, {});
+    const breakdown = Object.entries(storeCounts).map(([k, v]) => `${k}: ${v}`).join(', ');
+    box.appendChild(el(
+      'p',
+      'muted',
+      `Items exist in branchProducts (${breakdown}), but current filters hid all of them.`
+    ));
+    return;
+  }
+  const table = el('table', 'orders');
+  const thead = el('thead');
+  const hr = el('tr');
+  ['Item', 'Store', 'Branch', 'Category', 'Main price', 'Price'].forEach((h, idx) => {
+    hr.appendChild(el('th', idx >= 4 ? 'r' : '', h));
+  });
+  thead.appendChild(hr);
+  table.appendChild(thead);
+
+  const tbody = el('tbody');
+  rows.forEach(item => {
+    const tr = el('tr');
+    const cur = Number(item.price) || 0;
+    const orig = Number(item.original) || 0;
+    const mp = typeof mainPrice === 'function'
+      ? mainPrice(item)
+      : (orig > 0 && orig - cur > 0.004 ? orig : 0);
+
+    tr.append(
+      el('td', '', item.name || item.title || '-'),
+      el('td', '', (typeof STORE_NAMES !== 'undefined' && STORE_NAMES[item.store]) || item.store || 'keeta'),
+      el('td', 'branch', (typeof branchOf === 'function' && branchOf(item)) || item.branch || item.branchId || '-'),
+      el('td', '', item.category || '-'),
+      el('td', 'r was', mp ? sar(mp) : ''),
+      el('td', 'r', sar(cur))
+    );
+    tbody.appendChild(tr);
+  });
+
+  table.appendChild(tbody);
+  box.appendChild(table);
 }
 document.querySelectorAll('#store-filter button').forEach(b => b.onclick = () => {
   store = b.dataset.store;
-  menuCat = 'All';                       // a category from another store may not exist here
-  restFilter = 'all'; branchFilter = 'all';          // stores and branches belong to a portal
+  menuCat = 'All';
+  restFilter = 'all'; branchFilter = 'all'; branchSet.clear();
   try { localStorage.setItem('hubRest', 'all'); localStorage.setItem('hubBranch', 'all'); } catch (e) {}
   try { localStorage.setItem('hubStore', store); } catch (e) {}
   render();
+  
 });
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { tab = b.dataset.tab; render(); });
 function route() { const h = location.hash.slice(1); view = TITLES[h] ? h : 'home'; closePanel(); render(); }
 window.addEventListener('hashchange', route);
+// ---------- register a hub user (Auth + users collection) ----------
+const ADMIN_EMAIL = 'ahmed@gmail.com';
+const REG_PORTALS = [['keeta', 'Keeta'], ['jahez', 'Jahez'], ['ninja', 'Ninja'], ['hungerstation', 'HungerStation']];
+let regPortal = null;
 
-async function load() {
-  const get = u => fetch(u).then(r => r.json()).catch(() => null);
-  const [o, ov, se, pf, mn, rf, hs, nj, jz, fc] = await Promise.all(
-    ['/api/orders', '/api/overview', '/api/keeta/sections', '/api/keeta/performance', '/api/menu', '/api/refunds',
-     '/api/hungerstation/sections', '/api/ninja/sections', '/api/jahez/sections', '/api/food-cost'].map(get));
-  foodCost = fc || foodCost;
-  allSections = { keeta: se || {}, hungerstation: hs || {}, ninja: nj || {}, jahez: jz || {} };
-  orders = Array.isArray(o) ? o : [];
-  overview = ov || {};
-  sections = se || {};
-  perf = pf || {};
-  menuItems = Array.isArray(mn) ? mn : [];
-  refunds = (rf && Array.isArray(rf.refunds)) ? rf.refunds : [];
-  refundsUpdated = rf ? rf.updated : null;
-  if (document.getElementById('cost-dialog')) {
-    updateBadges();                       // food cost dialog open: keep the page as it is
+async function createHubUser(email, password, portal) {
+  const second = initializeApp(auth.app.options, 'registrar-' + Date.now());
+  const a2 = getAuth(second);
+  try {
+    const cred = await createUserWithEmailAndPassword(a2, email, password);
+    try {
+      await setDoc(doc(db, 'users', cred.user.uid), {
+        uid: cred.user.uid, email, portal, role: 'portal_user',
+        createdAt: serverTimestamp(), createdBy: auth.currentUser ? auth.currentUser.email : ''
+      });
+    } catch (e) {
+      await deleteUser(cred.user).catch(() => {});
+      throw e;
+    }
+    return cred.user.uid;
+  } finally {
+    await signOut(a2).catch(() => {});
+    await deleteApp(second).catch(() => {});
+  }
+}
+
+function isAdminUser() {
+  const u = auth.currentUser;
+  return !!(u && u.email && u.email.toLowerCase() === String(ADMIN_EMAIL).toLowerCase());
+}
+
+let portalAccounts = [];
+const pidOf = o => o.portalId || (o.store || '').toLowerCase();
+
+function accountChoices(platform) {
+  const m = {};
+  portalAccounts.filter(a => a.platform === platform).forEach(a => { m[a.portalId] = a.name || a.portalId; });
+  branchDocs.filter(b => b.platform === platform).forEach(b => { if (!m[b.portalId]) m[b.portalId] = b.portalId; });
+  orders.filter(o => (o.store || '').toLowerCase() === platform).forEach(o => { const p = pidOf(o); if (!m[p]) m[p] = p; });
+  return Object.entries(m).sort((x, y) => x[1].localeCompare(y[1]));
+}
+function branchChoices(portalId) {
+  const real = branchDocs.filter(b => b.portalId === portalId && b.storeId !== 'unassigned')
+    .map(b => [String(b.storeId), b.name || String(b.storeId)]);
+  if (real.length) return real.sort((x, y) => x[1].localeCompare(y[1], 'ar'));
+  const m = {};
+  orders.filter(o => pidOf(o) === portalId && o.branchId).forEach(o => { m[o.branchId] = o.branch || o.restaurant || o.branchId; });
+  return Object.entries(m).sort((x, y) => x[1].localeCompare(y[1], 'ar'));
+}
+async function addPortalAccount(platform, name) {
+  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+  if (!slug) throw new Error('Use English letters or numbers in the account name.');
+  const portalId = platform + '_' + slug;
+  await setDoc(doc(db, 'portal_accounts', portalId), { portalId, platform, name, createdAt: serverTimestamp() });
+  portalAccounts.push({ portalId, platform, name });
+  return portalId;
+}
+
+function renderRegister() {
+  const box = document.getElementById('view-register');
+  if (!box) return;
+  const isAdmin = auth.currentUser && auth.currentUser.email === ADMIN_EMAIL;
+  if (box.dataset.built === (isAdmin ? 'admin' : 'no')) return;
+  box.dataset.built = isAdmin ? 'admin' : 'no';
+  box.innerHTML = '';
+  box.appendChild(el('h2', '', 'Regist user'));
+  if (!isAdmin) { box.appendChild(el('p', 'muted', 'Only the admin can register users.')); return; }
+
+  box.appendChild(el('p', 'muted', '1. Select the portal'));
+  const pick = el('div', 'period-bar'); pick.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 16px';
+  const form = el('div', 'card'); form.style.cssText = 'max-width:420px;padding:16px;display:none';
+  REG_PORTALS.forEach(([k, name]) => {
+    const b = el('button', 'dd-clear', name);
+    b.onclick = () => {
+      regPortal = k;
+      [...pick.children].forEach(x => x.style.cssText = '');
+      b.style.cssText = 'background:#111c3a;color:#fff';
+      form.style.display = '';
+      title.textContent = '2. Email and password for ' + name;
+    };
+    pick.appendChild(b);
+  });
+  box.appendChild(pick);
+
+  const title = el('h3', '', '2. Email and password');
+  const email = el('input', 'modal-input'); email.type = 'email'; email.placeholder = 'Email'; email.autocomplete = 'off'; email.dir = 'ltr';
+  const pass = el('input', 'modal-input'); pass.type = 'password'; pass.placeholder = 'Password (6 characters or more)'; pass.autocomplete = 'new-password'; pass.dir = 'ltr';
+  const msg = el('div', 'modal-error');
+  const btn = el('button', 'btn-primary', 'Register');
+  const ERR = { 'auth/email-already-in-use': 'This email is already registered.',
+    'auth/invalid-email': 'The email is not valid.', 'auth/weak-password': 'The password is too weak (6 characters or more).',
+    'permission-denied': 'Not allowed: check the Firestore rules and that you are signed in as the admin.' };
+  btn.onclick = async () => {
+    msg.style.color = ''; msg.textContent = '';
+    if (!regPortal) { msg.textContent = 'Select a portal first.'; return; }
+    if (!email.value.trim() || !pass.value) { msg.textContent = 'Enter the email and the password.'; return; }
+    btn.disabled = true; btn.textContent = 'Registering…';
+    try {
+      await createHubUser(email.value.trim(), pass.value, regPortal);
+      msg.style.color = '#1e9e4a'; msg.textContent = 'User created for ' + regPortal + '.';
+      email.value = ''; pass.value = '';
+    } catch (e) {
+      msg.textContent = ERR[e.code] || ('Failed: ' + (e.message || e.code));
+    }
+    btn.disabled = false; btn.textContent = 'Register';
+  };
+  form.append(title, email, pass, msg, btn);
+  box.appendChild(form);
+}
+
+// ---------- live data from Firestore ----------
+let unsubs = [], refreshTimer = null;
+function refreshSoon() {
+  clearTimeout(refreshTimer);
+  refreshTimer = setTimeout(() => {
+    if (document.getElementById('cost-dialog')) { updateBadges(); return; }
+    render();
+  }, 300);
+}
+const GROUPED = ['orders', 'refunds', 'products', 'menu'];
+const NESTED_PLATFORMS = ['keeta', 'jahez'];
+let myUser = null, branchDocs = [], BRANCH_NAME = {};
+let flatMenu = [], branchProducts = [];
+
+const inferPortalFromPath = p => {
+  const m = String(p || '').match(/^portals\/([^/]+)\//);
+  if (!m) return '';
+  return m[1].split('_')[0].toLowerCase();
+};
+
+async function loadMe() {
+  myUser = null;
+  if (!auth.currentUser || isAdminUser()) return;
+  try {
+    const snap = await getDoc(doc(db, 'users', auth.currentUser.uid));
+    myUser = snap.exists() ? snap.data() : null;
+    if (myUser) setBranchDocs((myUser.branchIds || []).map((id, i) => ({ storeId: String(id),
+      name: (myUser.branchNames || [])[i] || String(id), portalId: myUser.portalId, platform: myUser.platform || myUser.portal })));
+  } catch (e) { console.error('users document', e.message); }
+}
+function setBranchDocs(list) {
+  branchDocs = list; BRANCH_NAME = {};
+  list.forEach(b => { if (b.storeId) BRANCH_NAME[String(b.storeId)] = b.name; });
+}
+function keepDoc(d) {
+  const x = d.data();
+  const plat = String(x.store || x.platform || inferPortalFromPath(d.ref.path) || '').toLowerCase();
+  return d.ref.path.startsWith('portals/') || !NESTED_PLATFORMS.includes(plat);
+}
+function groupQueries(name) {
+  const g = collectionGroup(db, name);
+  if (isAdminUser()) return [g];
+  const u = myUser;
+  if (!u || !u.portalId) return [];
+  if (u.allBranches !== false || !(u.branchIds || []).length) return [query(g, where('portalId', '==', u.portalId))];
+  return u.branchIds.map(b => query(g, where('portalId', '==', u.portalId), where('branchId', '==', b)));
+}
+function sub(name, fn) {
+  const toRow = d => ({ ...d.data(), __id: d.id, __path: d.ref.path });
+  if (!GROUPED.includes(name)) {
+    unsubs.push(onSnapshot(collection(db, name),
+      snap => { fn(snap.docs.map(toRow)); refreshSoon(); },
+      err => console.error('Firestore', name, err.message)));
     return;
   }
-  render();
+  const qs = groupQueries(name), parts = new Map();
+  qs.forEach((q, i) => unsubs.push(onSnapshot(q,
+    snap => { parts.set(i, snap.docs.filter(keepDoc).map(toRow)); fn([...parts.values()].flat()); refreshSoon(); },
+    err => console.error('Firestore', name, err.message))));
+  if (!qs.length) fn([]);
 }
-route(); load(); setInterval(load, 30000);
+function rebuildMenu() {
+  const moved = new Set(branchProducts.map(i => String(i.store || '').toLowerCase()).filter(Boolean));
+  menuItems = [...flatMenu.filter(i => !moved.has(String(i.store || '').toLowerCase())), ...branchProducts];
+}
+function startLive() {
+  stopLive();
+  if (isAdminUser()) sub('users', docs => { userDocs = docs; });
+  if (isAdminUser()) unsubs.push(onSnapshot(collectionGroup(db, 'branches'),
+    snap => { setBranchDocs(snap.docs.map(d => d.data())); refreshSoon(); },
+    err => console.error('Firestore branches', err.message)));
+  sub('orders', docs => { orders = docs; });
+  sub('refunds', docs => {
+    refunds = docs.sort((a, b) => String(b.when || '').localeCompare(String(a.when || '')));
+    const t = docs.map(d => d.saved_at && d.saved_at.toDate ? d.saved_at.toDate() : null).filter(Boolean);
+    refundsUpdated = t.length ? new Date(Math.max(...t)).toLocaleTimeString('en-GB') : null;
+  });
+  sub('overview', docs => { overview = {}; docs.forEach(d => { overview[d.store || d.__id] = d; }); });
+  let nestedMenuItems = [], nestedProdItems = [];
+  const syncBranchProducts = () => {
+    branchProducts = [...nestedProdItems, ...nestedMenuItems];
+    window.branchProducts = branchProducts;
+    rebuildMenu();
+  };
+  const mapCatalogItem = (d, i, defaultStore) => {
+    const pathPortal = inferPortalFromPath(d.__path);
+    const st = String(
+      i.store || d.store || d.platform || d.portalId || pathPortal || defaultStore || 'keeta'
+    ).toLowerCase();
+    const itemBranchId = String(i.branchId || d.branchId || d.storeId || '').trim();
+    const firstArrBranch = Array.isArray(i.branches) && i.branches.length ? String(i.branches[0]).trim() : '';
+    const resolvedBranch = String(i.branch || d.branch || (itemBranchId && BRANCH_NAME[itemBranchId]) || firstArrBranch || '').trim();
+    return {
+      ...i,
+      name: i.name || i.title || i.itemName || i.dish || '',
+      store: st,
+      branch: resolvedBranch,
+      branchId: itemBranchId,
+      restaurant: String(i.restaurant || resolvedBranch || '').replace(/\s*[(（][^()（）]*[)）]\s*$/, '').trim()
+    };
+  };
+  const mapCatalogDoc = (d, defaultStore) => {
+    if (Array.isArray(d.items) && d.items.length) {
+      return d.items.map(i => mapCatalogItem(d, i, defaultStore));
+    }
+    if (d.name || d.title || d.itemName || d.dish) {
+      return [mapCatalogItem(d, d, defaultStore)];
+    }
+    return [];
+  };
+  sub('menu', docs => {
+    const flatDocs = docs.filter(d => !String(d.__path || '').startsWith('portals/') && d.portalId !== 'ninja' && d.platform !== 'ninja');
+    const nestedDocs = docs.filter(d => !flatDocs.includes(d));
+    flatMenu = flatDocs.flatMap(d => Array.isArray(d.items) ? d.items.map(i => ({ ...i, store: String(i.store || d.store || d.__id || '').toLowerCase() })) : (d.name || d.title ? [{ ...d, store: String(d.store || d.platform || d.portalId || d.__id || '').toLowerCase() }] : []));
+    nestedMenuItems = nestedDocs.flatMap(d =>
+      mapCatalogDoc(d, inferPortalFromPath(d.__path) || d.store || d.platform || d.portalId || 'ninja')
+    );
+    syncBranchProducts();
+  });
+  sub('products', docs => {
+    nestedProdItems = docs.flatMap(d =>
+      mapCatalogDoc(d, inferPortalFromPath(d.__path) || d.store || d.platform || d.portalId || 'keeta')
+    );
+    syncBranchProducts();
+  });
+  sub('keeta_performance', docs => { perf = docs[0] || {}; });
+  sub('food_costs', docs => { foodCost = {}; docs.forEach(d => { foodCost[`${d.store}|${d.name}`] = d.cost; }); });
+  for (const s of ['keeta', 'hungerstation', 'ninja', 'jahez'])
+    sub(`${s}_sections`, docs => {
+      const m = {}; docs.forEach(d => { m[d.name || d.__id] = d; });
+      allSections[s] = m;
+      if (s === 'keeta') sections = m;
+    });
+}
+function stopLive() { unsubs.forEach(u => u()); unsubs = []; }
+
+// ---------- login screen ----------
+// ---------- logout button ----------
+function addLogoutButton() {
+  if (!auth.currentUser) return;
+  if (document.getElementById('logout-btn')) return;
+  const b = el('button', 'logout-btn', 'Log out');
+  b.id = 'logout-btn'; b.type = 'button'; b.title = 'Sign out of ' + (auth.currentUser.email || 'this account');
+  b.onclick = async () => {
+    b.disabled = true;
+    try {
+      await signOut(auth);
+      location.hash = '#home';
+    } catch (e) {
+      b.disabled = false;
+      alert('Could not sign out. Check your connection and try again.');
+    }
+  };
+  const anchor = document.getElementById('user-box');
+  if (anchor && anchor.parentNode) anchor.insertAdjacentElement('afterend', b);
+  else (document.querySelector('.topbar') || document.body).appendChild(b);
+}
+
+function showLogin() {
+  if (document.getElementById('login-back')) return;
+  const back = el('div', 'login-screen'); back.id = 'login-back';
+
+  const brand = el('div', 'login-brand');
+  brand.append(el('div', 'login-logo', 'RH'), el('h1', '', 'Restaurant Hub'),
+    el('p', '', 'All your delivery portals in one dashboard.'));
+  const pts = el('ul', 'login-points');
+  ['Orders and refunds from every portal', 'Real sales and net revenue per branch', 'Live data, updated automatically']
+    .forEach(t => pts.appendChild(el('li', '', t)));
+  brand.appendChild(pts);
+
+  const panel = el('div', 'login-panel');
+  const card = el('div', 'login-card');
+  card.append(el('h2', '', 'Welcome back'), el('p', 'login-sub', 'Sign in to your account'));
+
+  const field = (label, input) => { const w = el('label', 'login-field'); w.append(el('span', '', label), input); return w; };
+  const email = document.createElement('input');
+  email.type = 'email'; email.autocomplete = 'username'; email.placeholder = 'you@example.com'; email.dir = 'ltr';
+  const pass = document.createElement('input');
+  pass.type = 'password'; pass.autocomplete = 'current-password'; pass.placeholder = 'Password'; pass.dir = 'ltr';
+  const eye = el('button', 'login-eye', 'Show'); eye.type = 'button';
+  eye.onclick = () => { const show = pass.type === 'password'; pass.type = show ? 'text' : 'password'; eye.textContent = show ? 'Hide' : 'Show'; };
+  const passWrap = el('div', 'login-pass'); passWrap.append(pass, eye);
+  const passField = el('label', 'login-field'); passField.append(el('span', '', 'Password'), passWrap);
+
+  const msg = el('div', 'login-msg');
+  const go = el('button', 'login-btn', 'Sign in'); go.type = 'button';
+  const forgot = el('button', 'login-link', 'Forgot password?'); forgot.type = 'button';
+
+  const ERR = { 'auth/invalid-credential': 'Wrong email or password.', 'auth/wrong-password': 'Wrong email or password.',
+    'auth/user-not-found': 'Wrong email or password.', 'auth/invalid-email': 'The email is not valid.',
+    'auth/too-many-requests': 'Too many attempts. Try again in a few minutes.', 'auth/network-request-failed': 'No connection. Check your internet.' };
+  const say = (t, ok) => { msg.textContent = t; msg.className = 'login-msg' + (ok ? ' ok' : ''); };
+
+  const submit = async () => {
+    say('');
+    if (!email.value.trim() || !pass.value) { say('Enter your email and password.'); return; }
+    go.disabled = true; go.textContent = 'Signing in…';
+    try { await signInWithEmailAndPassword(auth, email.value.trim(), pass.value); }
+    catch (e) { say(ERR[e.code] || 'Could not sign in.'); }
+    go.disabled = false; go.textContent = 'Sign in';
+  };
+  go.onclick = submit;
+  card.onkeydown = e => { if (e.key === 'Enter') submit(); };
+  forgot.onclick = async () => {
+    if (typeof sendPasswordResetEmail !== 'function') { say('Ask the admin to reset your password.'); return; }
+    if (!email.value.trim()) { say('Type your email first, then press Forgot password.'); return; }
+    try { await sendPasswordResetEmail(auth, email.value.trim()); say('If this email is registered, a reset link was sent.', true); }
+    catch (e) { say(ERR[e.code] || 'Could not send the reset email.'); }
+  };
+
+  card.append(field('Email', email), passField, msg, go, forgot);
+  panel.appendChild(card);
+  back.append(brand, panel);
+  document.body.appendChild(back);
+  email.focus();
+}
+function hideLogin() { const b = document.getElementById('login-back'); if (b) b.remove(); }
+
+route();
+onAuthStateChanged(auth, user => {
+  if (user) { hideLogin(); loadMe().then(() => { startLive(); render(); }); }
+  else { stopLive(); const lb = document.getElementById('logout-btn'); if (lb) lb.remove(); showLogin(); }
+});
+
+function renderBranchesSection(rows = []) {
+  const countEl = document.getElementById('branches-count');
+  const brandEl = document.getElementById('branches-brand-id');
+  const updatedEl = document.getElementById('branches-updated');
+  const gridEl = document.getElementById('branches-cards');
+  if (!countEl || !brandEl || !gridEl) return;
+
+  const byBranch = new Map();
+  let brandId = '';
+  let latestUpdated = '';
+
+  for (const r of rows) {
+    if (!brandId && (r.brandId || r.brand_id)) {
+      brandId = String(r.brandId || r.brand_id);
+    }
+    if (r.updated && String(r.updated) > latestUpdated) {
+      latestUpdated = String(r.updated);
+    }
+
+    const name = String(r.branch || r.name || '').trim();
+    if (!name) continue;
+
+    const itemCount = Array.isArray(r.items)
+      ? r.items.length
+      : Number(r.itemCount ?? r.itemsCount ?? 0);
+
+    const existing = byBranch.get(name) || { name, items: 0, updated: '' };
+    existing.items += Number.isFinite(itemCount) ? itemCount : 0;
+    if (r.updated && String(r.updated) > existing.updated) {
+      existing.updated = String(r.updated);
+    }
+    byBranch.set(name, existing);
+  }
+
+  const branches = [...byBranch.values()];
+  countEl.textContent = String(branches.length);
+  brandEl.textContent = brandId || '—';
+  if (updatedEl) {
+    updatedEl.textContent = latestUpdated ? `Updated ${latestUpdated}` : '';
+  }
+
+  gridEl.innerHTML = '';
+  for (const b of branches) {
+    const card = document.createElement('div');
+    card.className = 'branch-card';
+
+    const title = document.createElement('div');
+    title.className = 'branch-name';
+    title.dir = 'auto';
+    title.textContent = b.name;
+
+    const meta = document.createElement('div');
+    meta.className = 'branch-meta';
+    meta.textContent = `${b.items} items${b.updated ? ` · ${b.updated}` : ''}`;
+
+    card.append(title, meta);
+    gridEl.appendChild(card);
+  }
+}
+const NS = 'http://www.w3.org/2000/svg';
+const $ = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
+const S = (t, a = {}, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+const fmt = (n, d = 0) => Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+const execSar = n => fmt(n) + ' ر.س';
+const APPS = { keeta: ['كيتا', '#f5c451'], hunger: ['هنقرستيشن', '#ff7a14'], jahez: ['جاهز', '#ef4358'], ninja: ['نينجا', '#8564e8'] };
+const nrm = t => String(t || '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+const APP_ROWS = [
+  ['keeta', 341160, 5074, 68232, 39840], ['hunger', 256390, 3861, 53842, 32110],
+  ['jahez', 198740, 2942, 39748, 21480], ['ninja', 132430, 1963, 26486, 13960]];
+const DAYS = ['1 أكتوبر', '2 أكتوبر', '3 أكتوبر', '4 أكتوبر', '5 أكتوبر', '6 أكتوبر', '7 أكتوبر'];
+const SALES = [28500, 31500, 29500, 35000, 33000, 38500, 41000];
+const PROFIT = [10500, 12000, 10800, 13800, 12500, 14800, 15800];
+const FOOD_COST_TOTAL = 263756;
+const ITEMS0 = [
+  { name: 'دبل بيفو ميل', app: 'keeta', branch: 'الصفا', qty: 840, sales: 52920, cost: 16346 },
+  { name: 'كرنشي ميل كومبو', app: 'hunger', branch: 'النسيم', qty: 721, sales: 47586, cost: 14031 },
+  { name: 'ناشفيل كرنشي', app: 'jahez', branch: 'الروضة', qty: 615, sales: 38130, cost: 12177 },
+  { name: 'فاير بوكس', app: 'ninja', branch: 'المرجان', qty: 492, sales: 34440, cost: 11070 },
+  { name: 'ماتيلدا كيك', app: 'keeta', branch: 'العوالي', qty: 376, sales: 18424, cost: 6768 },
+  { name: 'بيفو كلاسيك', app: 'hunger', branch: 'الطايف', qty: 331, sales: 17543, cost: 5969 }];
+
+const smooth = pts => {
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], mx = (x0 + x1) / 2; d += ` C${mx},${y0} ${mx},${y1} ${x1},${y1}`; }
+  return d;
+};
+function axes(svg, W, H, L, R, T, B, max, ticks) {
+  for (let i = 0; i <= ticks; i++) {
+    const v = max / ticks * i, y = H - B - (H - T - B) * (v / max);
+    S('line', { x1: L, x2: W - R, y1: y, y2: y, stroke: '#1d2b47', 'stroke-dasharray': '4 4' }, svg);
+    const tx = S('text', { x: L - 8, y: y + 4, 'text-anchor': 'end' }, svg); tx.textContent = fmt(v);
+  }
+}
+function lineChart(host, labels, series, max) {
+  const W = 640, H = 340, L = 56, R = 16, T = 16, B = 40;
+  const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, class: 'ex-svg' }, host);
+  axes(svg, W, H, L, R, T, B, max, 4);
+  const X = i => L + (W - L - R) * i / (labels.length - 1), Y = v => H - B - (H - T - B) * v / max;
+  labels.forEach((t, i) => { const tx = S('text', { x: X(i), y: H - 14, 'text-anchor': 'middle' }, svg); tx.textContent = t; });
+  series.forEach(s => {
+    const pts = s.data.map((v, i) => [X(i), Y(v)]);
+    if (s.area) S('path', { d: smooth(pts) + ` L${X(labels.length - 1)},${H - B} L${X(0)},${H - B} Z`, fill: '#12294a', opacity: .75 }, svg);
+    S('path', { d: smooth(pts), fill: 'none', stroke: s.color, 'stroke-width': 2 }, svg);
+  });
+}
+function donut(host, parts) {
+  const svg = S('svg', { viewBox: '0 0 200 200', width: 230, height: 230 }, host);
+  const r = 78, C = 2 * Math.PI * r, tot = parts.reduce((t, p) => t + p.v, 0) || 1;
+  let off = 0;
+  parts.forEach(p => {
+    const len = p.v / tot * C;
+    S('circle', { cx: 100, cy: 100, r, fill: 'none', stroke: p.c, 'stroke-width': 26, 'stroke-dasharray': `${Math.max(0, len - 3)} ${C}`,
+                  'stroke-dashoffset': -off, transform: 'rotate(-90 100 100)' }, svg);
+    off += len;
+  });
+}
+function barChart(host, rows) {
+  const W = 700, H = 330, L = 56, R = 12, T = 14, B = 44;
+  const top = Math.max(1, ...rows.map(r => r.sales));
+  const max = Math.ceil(top / 15000) * 15000 || 15000, svg = S('svg', { viewBox: `0 0 ${W} ${H}`, class: 'ex-svg' }, host);
+  axes(svg, W, H, L, R, T, B, max, Math.max(1, max / 15000));
+  const slot = (W - L - R) / Math.max(1, rows.length), bw = Math.min(34, slot / 3);
+  const Y = v => H - B - (H - T - B) * v / max;
+  rows.forEach((r, i) => {
+    const cx = L + slot * (i + .5);
+    S('rect', { x: cx - bw - 1, y: Y(r.sales), width: bw, height: H - B - Y(r.sales), fill: '#38a8ff' }, svg);
+    S('rect', { x: cx + 1, y: Y(r.cost), width: bw, height: H - B - Y(r.cost), fill: '#f4a342' }, svg);
+    const tx = S('text', { x: cx, y: H - 18, 'text-anchor': 'middle' }, svg); tx.textContent = r.name;
+  });
+}
+
+function head(box, title, sub) {
+  const h = $('div', 'ex-head'), l = $('div');
+  l.append($('h2', '', title), $('p', '', sub));
+  const t = $('div', 'ex-tools');
+  t.append($('span', 'ex-badge', 'وضع تجريبي'));
+  h.append(l, t);
+  box.appendChild(h);
+  return t;
+}
+function kpi(t, v, s, c, sc) {
+  const k = $('div', 'ex-kpi'); k.style.setProperty('--c', c); if (sc) k.style.setProperty('--s', sc);
+  k.append($('div', 't', t), $('div', 'v', v), $('div', 's', s));
+  return k;
+}
+function execCard(title, sub) {
+  const c = $('div', 'ex-card'), h = $('div', 'ex-card-h'), b = $('div', 'ex-card-b');
+  h.append($('h3', '', title)); if (sub) h.append($('p', '', sub));
+  c.append(h, b);
+  return [c, b];
+}
+const ICON = {
+  bell: '<svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 5 2 6 2 7H4c0-1 2-2 2-7z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>',
+  phone: '<svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><circle cx="12" cy="18" r=".8"/></svg>',
+  up: '<svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>'
+};
+
+function renderDash(box) {
+  box.innerHTML = '';
+  const tools = head(box, 'لوحة التحكم', 'نظرة عامة على المبيعات والربح من كل التطبيقات');
+  const rf = $('button', 'ex-btn', 'تحديث'); rf.onclick = () => renderDash(box); tools.appendChild(rf);
+
+  const sales = APP_ROWS.reduce((t, r) => t + r[1], 0), orders = APP_ROWS.reduce((t, r) => t + r[2], 0);
+  const conv = APP_ROWS.reduce((t, r) => t + (r[1] - r[3] - r[4]), 0), net = conv - FOOD_COST_TOTAL;
+  const k = $('div', 'ex-kpis');
+  k.append(
+    kpi('إجمالي المبيعات', execSar(sales), '↑ 12.4% عن الفترة السابقة', '#38a8ff'),
+    kpi('عدد الطلبات', fmt(orders), `متوسط الطلب ${fmt(sales / orders)} ر.س`, '#8564e8'),
+    kpi('المحوّل من التطبيقات', execSar(conv), 'بعد الاستقطاعات', '#3ddc97'),
+    kpi('تكلفة الأصناف المباعة', execSar(FOOD_COST_TOTAL), `Food Cost ${fmt(FOOD_COST_TOTAL / sales * 100, 1)}%`, '#f4a342', '#ff7a93'),
+    kpi('صافي الربح', execSar(net), `هامش ${fmt(net / sales * 100, 1)}%`, '#3ddc97'));
+  box.appendChild(k);
+
+  const g1 = $('div', 'ex-grid');
+  const [c1, b1] = execCard('اتجاه المبيعات والربح', 'حركة آخر 7 أيام');
+  lineChart(b1, DAYS, [{ data: SALES, color: '#38a8ff', area: true }, { data: PROFIT, color: '#3ddc97' }], 60000);
+  const [c2, b2] = execCard('نسبة مبيعات كل تطبيق', 'من المبيعات الإجمالية');
+  const dn = $('div', 'ex-donut'), lg = $('div', 'ex-legend');
+  const parts = APP_ROWS.map(r => ({ v: r[1], c: APPS[r[0]][1], n: APPS[r[0]][0] }));
+  donut(dn, parts);
+  parts.forEach(p => { const d = $('div'), s = $('span', 'dot'); s.style.setProperty('--c', p.c); d.append($('b', '', fmt(p.v / sales * 100, 1) + '%'), s, $('span', '', p.n)); lg.appendChild(d); });
+  dn.appendChild(lg); b2.appendChild(dn);
+  g1.append(c1, c2); box.appendChild(g1);
+
+  const g2 = $('div', 'ex-grid');
+  const [c3, b3] = execCard('التنبيهات الموجهة لتطبيق الجوال', 'حسب المستخدم والعميل والفرع ونوع الحدث');
+  const al = $('div', 'ex-alerts');
+  [['طلب جاهز لم يُقبل خلال 3 دقائق', 'حرج', 'جاهز · بيفو الصفا · إلى: مدير المطعم + مدير التشغيل'],
+   ['طلب ملغي بعد بدء التحضير', 'عاجل', 'كيتا · تشكن إت النسيم · إلى: المالك + مدير الحسابات'],
+   ['تم قبول تعويض الطلب', '', 'هنقرستيشن 1241895415 · السفرة العربية · إلى: المحاسب + المالكي']].forEach(([t, tag, d]) => {
+    const a = $('div', 'ex-alert'); a.innerHTML = ICON.bell;
+    const b = $('b', '', t); if (tag) b.append($('span', 'ex-tag', tag));
+    a.append(b, $('small', '', d)); al.appendChild(a);
+  });
+  b3.appendChild(al);
+  const [c4, b4] = execCard('تطبيق الجوال', 'مراقبة وتنبيهات وتصوير');
+  const ph = $('div', 'ex-phone'); ph.innerHTML = ICON.phone;
+  const tx = $('div'); tx.append($('b', '', 'مركز العمليات في جيبك'),
+    $('p', '', 'طلبات حية، تنبيه قوي للمتأخر والملغي، تصوير الطلب، واعتماد الاعتراض.'), $('p', '', 'Push · صوت · اهتزاز · شريط الإشعارات'));
+  ph.appendChild(tx); b4.appendChild(ph);
+  g2.append(c3, c4); box.appendChild(g2);
+
+  const [c5, b5] = execCard('أداء التطبيقات', 'المبيعات والطلبات ومتوسط الطلب والرسوم');
+  b5.style.padding = 0;
+  const sc = $('div', 'ex-scroll'), t = $('table', 'ex-table'), tr = $('tr');
+  ['التطبيق', 'المبيعات', 'الطلبات', 'متوسط الطلب', 'العمولة', 'التوصيل', 'المحوّل'].forEach(h => tr.appendChild($('th', '', h)));
+  const th = $('thead'); th.appendChild(tr); t.appendChild(th);
+  const tb = $('tbody');
+  APP_ROWS.forEach(([a, s, o, cm, dl]) => {
+    const r = $('tr'), nm = $('span', 'app'), d = $('span', 'dot'); d.style.setProperty('--c', APPS[a][1]); nm.append(d, $('span', '', APPS[a][0]));
+    const c0 = $('td'); c0.appendChild(nm); r.appendChild(c0);
+    [execSar(s), fmt(o), fmt(s / o) + ' ر.س', execSar(cm), execSar(dl)].forEach(x => r.appendChild($('td', '', x)));
+    r.appendChild($('td', 'good', execSar(s - cm - dl))); tb.appendChild(r);
+  });
+  t.appendChild(tb); sc.appendChild(t); b5.appendChild(sc); box.appendChild(c5);
+}
+
+const IS = { app: 'all', rows: ITEMS0.map(x => ({ ...x })), noCost: 12, msg: '', err: false };
+
+function applyCosts(text) {
+  const lines = text.replace(/\r/g, '').split('\n').map(l => l.trim()).filter(Boolean);
+  let n = 0;
+  lines.forEach(l => {
+    const p = l.split(/[,;\t]/).map(x => x.trim().replace(/^"|"$/g, ''));
+    const unit = parseFloat((p[1] || '').replace(/[^\d.]/g, ''));
+    if (!p[0] || !(unit >= 0) || isNaN(unit)) return;
+    IS.rows.forEach(r => { if (nrm(r.name) === nrm(p[0])) { r.unit = unit; r.cost = +(unit * r.qty).toFixed(2); n++; } });
+  });
+  IS.noCost = Math.max(0, IS.noCost - n);
+  IS.err = n === 0;
+  IS.msg = n ? `تم تحديث تكلفة ${n} صنف` : 'لم تتطابق أي أسماء. الملف: عمود الصنف ثم عمود تكلفة الحصة.';
+}
+
+function renderItems(box) {
+  box.innerHTML = '';
+  const tools = head(box, 'تحليل الأصناف', 'ديمو تفاعلي · البيانات تجريبية وليست مرتبطة بالمنصات');
+  const rf = $('button', 'ex-btn', 'تحديث'); rf.onclick = () => { IS.rows = ITEMS0.map(x => ({ ...x })); IS.noCost = 12; IS.msg = ''; renderItems(box); };
+  tools.appendChild(rf);
+
+  const f = $('div', 'ex-filters');
+  const sel = (label, opts, val, on) => {
+    const w = $('label'); w.append($('span', '', label));
+    const s = document.createElement('select');
+    opts.forEach(([k, t]) => s.appendChild(new Option(t, k))); s.value = val; if (on) s.onchange = () => on(s.value); else s.disabled = true;
+    w.appendChild(s); return w;
+  };
+  f.append(sel('العميل', [['all', 'جميع العملاء']], 'all'),
+           sel('الفترة', [['7', '7 أيام']], '7'),
+           sel('التطبيق', [['all', 'الكل'], ...Object.entries(APPS).map(([k, v]) => [k, v[0]])], IS.app, v => { IS.app = v; renderItems(box); }));
+  f.appendChild($('div', 'note', 'الفلاتر تطبق على جميع المؤشرات'));
+  box.appendChild(f);
+
+  const rows = IS.rows.filter(r => IS.app === 'all' || r.app === IS.app);
+  const sales = rows.reduce((t, r) => t + r.sales, 0), cost = rows.reduce((t, r) => t + r.cost, 0), qty = rows.reduce((t, r) => t + r.qty, 0);
+  const k = $('div', 'ex-kpis');
+  k.append(kpi('الأصناف المباعة', fmt(qty), 'كل الفروع', '#38a8ff'),
+           kpi('مبيعات الأصناف', execSar(sales), 'بعد العروض', '#3ddc97'),
+           kpi('تكلفة الأصناف', execSar(cost), 'من ملفات Food Cost', '#f4a342', '#ff7a93'),
+           kpi('الأصناف دون تكلفة', fmt(IS.noCost), 'تحتاج استكمال', '#ef4358', '#ff7a93'));
+  box.appendChild(k);
+
+  const g = $('div', 'ex-grid');
+  const [cu, bu] = execCard('رفع قائمة Food Cost', 'CSV: عمود الصنف ثم تكلفة الحصة الواحدة');
+  const dz = $('div', 'ex-drop'); dz.innerHTML = ICON.up;
+  dz.append($('b', '', 'اسحب ملف تكلفة الأصناف هنا'), $('p', '', 'يطابق النظام اسم الصنف ويعرض العناصر غير المتطابقة للمراجعة.'));
+  const inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.csv,.txt'; inp.style.display = 'none';
+  const pick = $('button', 'ex-btn primary', 'اختيار ملف'); pick.onclick = () => inp.click();
+  const read = file => { if (!file) return; const r = new FileReader(); r.onload = () => { applyCosts(String(r.result)); renderItems(box); }; r.readAsText(file, 'utf-8'); };
+  inp.onchange = () => read(inp.files[0]);
+  dz.ondragover = e => { e.preventDefault(); dz.classList.add('over'); };
+  dz.ondragleave = () => dz.classList.remove('over');
+  dz.ondrop = e => { e.preventDefault(); dz.classList.remove('over'); read(e.dataTransfer.files[0]); };
+  dz.append(pick, inp);
+  const msg = $('div', 'ex-msg' + (IS.err ? ' err' : ''), IS.msg);
+  bu.append(dz, msg);
+  const [cc, bc] = execCard('مبيعات الأصناف وتكلفتها');
+  barChart(bc, rows);
+  const lg = $('div', 'ex-leg');
+  [['المبيعات', '#38a8ff'], ['التكلفة', '#f4a342']].forEach(([n, c]) => { const s = $('span'), d = $('span', 'dot'); d.style.setProperty('--c', c); s.append(d, document.createTextNode(n)); lg.appendChild(s); });
+  bc.appendChild(lg);
+  g.append(cc, cu); box.appendChild(g);
+
+  const [ct, bt] = execCard('ربحية الأصناف', 'مقارنة المبيعات والتكلفة ومساهمة الصنف');
+  bt.style.padding = 0;
+  const sc = $('div', 'ex-scroll'), t = $('table', 'ex-table'), tr = $('tr');
+  ['الصنف', 'التطبيق', 'الفرع', 'الكمية', 'المبيعات', 'التكلفة', 'الربح قبل رسوم التطبيق', 'Food Cost'].forEach(h => tr.appendChild($('th', '', h)));
+  const th = $('thead'); th.appendChild(tr); t.appendChild(th);
+  const tb = $('tbody');
+  rows.slice().sort((a, b) => (b.sales - b.cost) - (a.sales - a.cost)).forEach(r => {
+    const x = $('tr'), nm = $('span', 'app'), d = $('span', 'dot'); d.style.setProperty('--c', APPS[r.app][1]); nm.append(d, $('span', '', APPS[r.app][0]));
+    const ca = $('td'); ca.appendChild(nm);
+    x.append($('td', '', r.name), ca, $('td', '', r.branch), $('td', '', fmt(r.qty)), $('td', '', execSar(r.sales)), $('td', '', execSar(r.cost)),
+             $('td', 'good', execSar(r.sales - r.cost)), $('td', '', fmt(r.cost / r.sales * 100, 1) + '%'));
+    tb.appendChild(x);
+  });
+  t.appendChild(tb); sc.appendChild(t); bt.appendChild(sc); box.appendChild(ct);
+}
+
+window.renderExecView = view => {
+  if (view === 'dash') { const b = document.getElementById('view-dash'); if (b) renderDash(b); }
+  if (view === 'analysis') { const b = document.getElementById('view-analysis'); if (b && !b.querySelector('input[type=file]:focus')) renderItems(b); }
+};
+
+let ninjaProductsSubTab = "products"; // "products" | "addons"
+let ninjaAddonsCache = [];
+let ninjaAddonsLoaded = false;
+
+function escapeHubHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+async function loadNinjaAddonsDoc() {
+  if (ninjaAddonsLoaded) return ninjaAddonsCache;
+  try {
+    const snap = await getDoc(doc(db, "portals", "ninja", "addons", "current"));
+    const data = snap.exists() ? snap.data() : null;
+    const rawItems = Array.isArray(data?.items)
+      ? data.items
+      : Array.isArray(data?.addons)
+        ? data.addons
+        : [];
+    ninjaAddonsCache = rawItems;
+    ninjaAddonsLoaded = true;
+  } catch (err) {
+    console.warn("ninja addons read failed:", err);
+    ninjaAddonsCache = [];
+  }
+  return ninjaAddonsCache;
+}
+
+function renderNinjaProductsTabsHtml(activeTab = ninjaProductsSubTab) {
+  const isProducts = activeTab !== "addons";
+  return `
+    <div class="hub-subtabs" role="tablist" aria-label="Ninja catalog sections" style="display:flex;gap:8px;margin:8px 0 14px;">
+      <button
+        type="button"
+        role="tab"
+        aria-selected="${isProducts}"
+        data-ninja-tab="products"
+        class="hub-subtab-btn ${isProducts ? "is-active active" : ""}"
+      >Products</button>
+      <button
+        type="button"
+        role="tab"
+        aria-selected="${!isProducts}"
+        data-ninja-tab="addons"
+        class="hub-subtab-btn ${!isProducts ? "is-active active" : ""}"
+      >Add-ons</button>
+    </div>
+  `;
+}
+
+function renderNinjaAddonsTableHtml(addons) {
+  if (!Array.isArray(addons) || addons.length === 0) {
+    return `
+      <div class="hub-empty-state" style="padding:16px;opacity:0.8;">
+        No Ninja add-ons synced yet (<code>portals/ninja/addons/current</code> is empty).
+      </div>
+    `;
+  }
+  const rows = addons.map((item) => {
+    const name = escapeHubHtml(item?.name ?? item?.title ?? "—");
+    const group = escapeHubHtml(item?.group ?? item?.groupName ?? "Add-ons");
+    const priceNum = Number(item?.price);
+    const price = Number.isFinite(priceNum) ? `${priceNum.toFixed(2)} SAR` : "—";
+    return `
+      <tr>
+        <td>${name}</td>
+        <td>${group}</td>
+        <td>${price}</td>
+      </tr>
+    `;
+  }).join("");
+
+  return `
+    <table class="hub-table ninja-addons-table">
+      <thead>
+        <tr>
+          <th>Add-on</th>
+          <th>Group</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>
+  `;
+}
+
+function mountNinjaProductsSubTabs(containerEl, rerenderProductsView) {
+  if (!containerEl) return;
+  containerEl.querySelectorAll("[data-ninja-tab]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const nextTab = btn.getAttribute("data-ninja-tab");
+      if (!nextTab || nextTab === ninjaProductsSubTab) return;
+      ninjaProductsSubTab = nextTab;
+      if (nextTab === "addons" && !ninjaAddonsLoaded) {
+        await loadNinjaAddonsDoc();
+      }
+      rerenderProductsView();
+    });
+  });
+}

@@ -1,12 +1,15 @@
 Dashboard
+1
+23
+0
 
 Help Center
 
-A
+NM
 
-Al sufrah Al Arabia - Waly Al Ahd
+Chicken It - Al Awali
 
-<<<<, Mecca, Kingdom of Saudi Arabia
+,,,,,,,,,, Mecca, Kingdom of Saudi Arabia
 
 Dashboard
 Monitor your performance
@@ -19,25 +22,37 @@ Grow your business
 Advertising
 Promotions
 Manage your business
+Payments
 Menu
 Compensations
 Opening Times
 Finance
 ‏Financing Solutions
 Settings
+
 Your smart actions
 
-2 actions left to complete, picked just for you.
+6 actions left to complete, picked just for you.
 
-Riders waited 3m 46s extra at your store last week
+More
 
-100% of your competitors have a lower avoidable wait time.
+chevron_right
+
+Get up to SAR 3.7K more in sales by increasing your ad campaign budget
+
+Your monthly budget only has 4% remaining
 
 Get started
 
-Win back up to 50 old customers with targeted discounts
+Get up to 10% more orders from search with Keyword Ads
 
-100% of your competitors gain more loyal customers
+Top the search results for your target keywords.
+
+Get started
+
+14 customers reported an issue with their order
+
+62% of your competitors maintain lower inaccurate orders
 
 Get started
 Summary
@@ -64,32 +79,26 @@ Your Level until the end of this month
 
 Starter
 
-5 out of 7 goals are completed to reach Advanced next month
+6 out of 7 goals are completed to reach Advanced next month
 
 Next goals
 
 Customer complaints
 
-1.83%
+1.28%
 
  
 
 / 1%
 
-Avoidable courier wait time
-
-3.5 min
-
- 
-
-/ 3 min
-
 Operations health
 More
 keyboard_arrow_right
-Something’s broken!
+Before we continue
 
-We were unable to get this data for your restaurant. Please check your network connection or try again later.
+Press and hold to confirm you are a human
+
+Close
 -----frame-----
 
 -----frame-----
@@ -103,3 +112,19 @@ We were unable to get this data for your restaurant. Please check your network c
 -----frame-----
 
 -----frame-----
+
+-----frame-----
+
+-----frame-----
+
+-----frame-----
+Press & hold •••
+-----frame-----
+Press & hold •••
+-----frame-----
+Press & hold •••
+-----frame-----
+Press & hold	
+Human Challenge requires verification. Please press and hold the button until verified
+-----frame-----
+Press & hold •••

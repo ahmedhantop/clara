@@ -1,0 +1,1 @@
+"""Jahez platform collector package."""

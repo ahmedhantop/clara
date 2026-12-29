@@ -6,6 +6,25 @@ orders = {}      # key: "store-id" (saved to orders.json, loaded below)
 menu = {}        # key: store -> list of menu items (saved to menu.json, loaded below)
 overview = {}    # key: store -> numbers from the portal's home page
 
+# Optional Firestore Admin client (mirrors menu directly onto portals/{portalId}/branches/{branchId})
+_FS_DB = None
+_FS_SERVER_TS = None
+try:
+    import firebase_admin
+    from firebase_admin import firestore as fs_admin
+
+    if not firebase_admin._apps:
+        cred_path = os.environ.get("GOOGLE_APPLICATION_CREDENTIALS") or os.environ.get("FIREBASE_SERVICE_ACCOUNT")
+        if cred_path and os.path.exists(cred_path):
+            firebase_admin.initialize_app(firebase_admin.credentials.Certificate(cred_path))
+        else:
+            firebase_admin.initialize_app()
+    _FS_DB = fs_admin.client()
+    _FS_SERVER_TS = fs_admin.SERVER_TIMESTAMP
+except Exception:
+    _FS_DB = None
+    _FS_SERVER_TS = None
+
 
 def load_json(path):
     try:
@@ -152,17 +171,81 @@ def set_overview():
 MENU_FILE = "menu.json"
 menu.update(load_json(MENU_FILE))   # keep menus across Flask restarts
 
+def _compact_menu_items(items, store, branch_name, branch_id):
+    out = []
+    for it in items or []:
+        if not isinstance(it, dict):
+            continue
+        out.append({
+            "name": it.get("name", ""),
+            "category": it.get("category", ""),
+            "price": it.get("price"),
+            "original": it.get("original"),
+            "discount": it.get("discount"),
+            "available": it.get("available"),
+            "tag": it.get("tag", ""),
+            "store": store,
+            "branch": it.get("branch") or branch_name,
+            "branchId": it.get("branchId") or branch_id,
+        })
+    return out
+
+def _write_menu_to_branch_doc(portal_id, store, branch_name, branch_id, items):
+    if _FS_DB is None:
+        return False, "firestore_unavailable"
+    bid = str(branch_id or "").strip()
+    if not bid or bid.lower() == "unassigned":
+        return False, "missing_branch_id"
+
+    payload = {
+        "branch": branch_name,
+        "branchId": bid,
+        "storeId": bid,
+        "store": store,
+        "portalId": portal_id,
+        "menu_items": _compact_menu_items(items, store, branch_name, bid),
+        "menu_count": len(items or []),
+        "menu_updated": time.strftime("%Y-%m-%d %H:%M:%S"),
+    }
+    if _FS_SERVER_TS is not None:
+        payload["menu_updated_at"] = _FS_SERVER_TS
+
+    branch_ref = (
+        _FS_DB.collection("portals")
+        .document(portal_id)
+        .collection("branches")
+        .document(bid)
+    )
+    branch_ref.set(payload, merge=True)
+    return True, "branch_doc"
+
 @app.route("/api/menu", methods=["GET"])
 def get_menu():
     return jsonify([i for items in menu.values() for i in items])
 
 @app.route("/api/menu", methods=["POST"])
 def set_menu():
-    data = request.get_json()
-    store = data["store"]
-    menu[store] = [{**i, "store": store} for i in data.get("items", [])]
+    data = request.get_json() or {}
+    store = (data.get("store") or "").strip()
+    if not store:
+        return jsonify({"ok": False, "error": "missing store"}), 400
+
+    items = [{**i, "store": store} for i in data.get("items", [])]
+    menu[store] = items
     save_json(MENU_FILE, menu)
-    return jsonify({"ok": True, "count": len(menu[store])})
+
+    branch_id = str(data.get("branchId") or data.get("storeId") or "").strip()
+    branch_name = (data.get("branch") or "").strip()
+    portal_id = (data.get("portalId") or store).strip()
+
+    fs_ok, fs_mode = False, "disabled"
+    try:
+        fs_ok, fs_mode = _write_menu_to_branch_doc(portal_id, store, branch_name, branch_id, items)
+    except Exception as e:
+        print(f"firestore menu write error ({portal_id}/{branch_id}): {e}")
+        fs_mode = "error"
+
+    return jsonify({"ok": True, "count": len(items), "firestore": fs_ok, "mode": fs_mode})
 
 # ---------- portal sections (any store) ----------
 # keeta keeps its old file name so existing data is not lost

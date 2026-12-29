@@ -1,146 +1,130 @@
 [
  {
-  "text": "الصفحة الرئيسية",
+  "text": "Home",
   "href": ""
  },
  {
-  "text": "الصفحة الرئيسية",
+  "text": "Home",
   "href": "https://restaurant-portal.jahez.net/dashboard"
  },
  {
-  "text": "إحصائية",
+  "text": "Order History",
   "href": ""
  },
  {
-  "text": "إحصائية",
-  "href": "https://restaurant-portal.jahez.net/insights"
- },
- {
-  "text": "سجل الطلبات",
-  "href": ""
- },
- {
-  "text": "سجل الطلبات",
+  "text": "Order History",
   "href": "https://restaurant-portal.jahez.net/orders-remote/history"
  },
  {
-  "text": "الطلبات الحالية",
+  "text": "Live Orders",
   "href": ""
  },
  {
-  "text": "الطلبات الحالية",
+  "text": "Live Orders",
   "href": "https://restaurant-portal.jahez.net/orders-remote/live"
  },
  {
-  "text": "القائمة",
+  "text": "Menu",
   "href": ""
  },
  {
-  "text": "القائمة",
+  "text": "Menu",
   "href": "https://restaurant-portal.jahez.net/menu-remote"
  },
  {
-  "text": "مواد غذائية بالجملة ⚡️",
+  "text": "Wholesale Store ⚡️",
   "href": ""
  },
  {
-  "text": "مواد غذائية بالجملة ⚡️",
-  "href": "https://solstores.com/ar/home"
+  "text": "Wholesale Store ⚡️",
+  "href": "https://solstores.com/en/home"
  },
  {
-  "text": "الفروع",
+  "text": "Branches",
   "href": ""
  },
  {
-  "text": "إضافة/تعديل فرع",
+  "text": "Add/Edit Branch",
   "href": ""
  },
  {
-  "text": "إضافة/تعديل فرع",
+  "text": "Add/Edit Branch",
   "href": "https://restaurant-portal.jahez.net/vendor-remote/restaurant-branches"
  },
  {
-  "text": "إدارة المستخدمين",
+  "text": "Manage Users",
   "href": ""
  },
  {
-  "text": "إدارة المستخدمين",
+  "text": "Manage Users",
   "href": "https://restaurant-portal.jahez.net/vendor-remote/partners/user-management"
  },
  {
-  "text": "المالية",
+  "text": "Finance",
   "href": ""
  },
  {
-  "text": "إعدادات الدفع",
+  "text": "Payment Settings",
   "href": ""
  },
  {
-  "text": "إعدادات الدفع",
+  "text": "Payment Settings",
   "href": "https://restaurant-portal.jahez.net/payment-settings"
  },
  {
-  "text": "الفواتير",
+  "text": "Invoices",
   "href": ""
  },
  {
-  "text": "الفواتير",
+  "text": "Invoices",
   "href": "https://restaurant-portal.jahez.net/payment-settings/invoices"
  },
  {
-  "text": "تقارير المعاملات",
+  "text": "Transactions Report",
   "href": ""
  },
  {
-  "text": "تقارير المعاملات",
+  "text": "Transactions Report",
   "href": "https://restaurant-portal.jahez.net/payment-settings/account-transactions"
  },
  {
-  "text": "التقارير المالية",
+  "text": "Financial Report",
   "href": ""
  },
  {
-  "text": "التقارير المالية",
+  "text": "Financial Report",
   "href": "https://restaurant-portal.jahez.net/payment-settings/invoices/partner-financial-report"
  },
  {
-  "text": "إعدادات الربط",
+  "text": "Integration Settings",
   "href": ""
  },
  {
-  "text": "بيانات اعتماد الشريك",
+  "text": "Partner Credentials",
   "href": ""
  },
  {
-  "text": "بيانات اعتماد الشريك",
+  "text": "Partner Credentials",
   "href": "https://restaurant-portal.jahez.net/vendor-remote/restaurant-branches/partner-profile-credentials"
  },
  {
-  "text": "حملات التوصيل",
+  "text": "Offers",
   "href": ""
  },
  {
-  "text": "عرض التوصيل",
+  "text": "Delivery Offers",
   "href": ""
  },
  {
-  "text": "عرض التوصيل",
+  "text": "Delivery Offers",
   "href": "https://restaurant-portal.jahez.net/delivery-offers-remote/self-enrollment"
  },
  {
-  "text": "عروض",
+  "text": "Basket OffersNew",
   "href": ""
  },
  {
-  "text": "عروض",
+  "text": "Basket Offers",
   "href": "https://restaurant-portal.jahez.net/generic-offers-remote/basket-self-enrollment"
- },
- {
-  "text": "النظام القديم",
-  "href": ""
- },
- {
-  "text": "النظام القديم",
-  "href": "https://portal.jahez.net//restaurant/restaurant-homepage.htm?userId=18996948"
  }
 ]

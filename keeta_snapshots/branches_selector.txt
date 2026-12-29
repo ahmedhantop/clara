@@ -1,0 +1,220 @@
+Store
+Home
+Monitor my performance
+Performance
+TOP programme
+Orders
+Financials
+Reviews
+Reports
+Manage my store
+Menu
+Store status
+Opening hours
+Settings
+Grow my business
+Traffic boost
+Promotion centre
+My promotions
+Explore my resources
+Academy
+Help centre
+Notifications
+ديوانية برجر
+Open
+Feedback
+0
+Was this course helpful to you?
+Yes
+No
+Notifications
+Beefo (بيفو ساسكو الزايدي)
+ID: 1430377579
+Beefo (الطايف)
+ID: 1430370421
+Beefo (النوارية)
+ID: 1430384487
+Diwanyat Burger (النسيم)
+ID: 1430392406
+Diwaniya Burger (الروضة)
+ID: 1430431801
+Diwaniyah Burger (المرجااان)
+ID: 1430394382
+Burger Diwaniya (الصفا)
+ID: 1430435765
+Chicken it (المرجاان)
+ID: 1430386390
+chicken it (الحمراء)
+ID: 1430382418
+chicken it (الروضة)
+ID: 1430396862
+chicken it (الصفا)
+ID: 1430390865
+Chicken it (مكة النورية)
+ID: 1430381861
+chicken it (النسيم جده)
+ID: 1430394814
+Beefo | Try the Black Angus Qasdeero 🍔🔥 (الصفا)
+ID: 1430316673
+Beefo | Try the Black Angus Qasdeero 🍔 (الروضة)
+ID: 1430286622
+Beefo | Try the Black Angus Qasdeero 🍔🔥 (النسيم)
+ID: 1430281470
+Chicken It (الطايف )
+ID: 1430269345
+Burger Diwany (الطايف الملك خالد)
+ID: 1430274314
+Beefo | Try the Black Angus Qasdeero 🍔🔥 (المرجان)
+ID: 591388
+DIWANYA BURGER (النواريه)
+ID: 584746
+Diwaniya Burger (جده)
+ID: 574967
+Chicken It (العوالي)
+ID: 486852
+Burger Diwany (العوالى)
+ID: 561722
+-----frame-----
+Items
+Modifiers
+Item status: All
+Preview
+Create item
+Categories
+Burger Section
+4
+Burger
+9
+Sandwiches
+3
+Potatoes
+4
+Appetizers
+3
+Sauces
+8
+Dessert
+1
+Drinks
+7
+Make available
+Make unavailable
+Adjust pricing
+Bulk actions
+	
+	
+Items
+	Status	
+Delivery
+	
+Pickup
+	Action
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+
+
+	
+	
+Crunchy Mega Box
+Recommended
+Bestseller
+	
+	
+SAR
+ 
+42
+SAR
+ 
+68
+38% OFF
+In progress
+	
+SAR
+ 
+68
+	
+Edit
+
+
+	
+	
+Double Combo Crunchy Maple Sriracha
+Bestseller
+	
+	
+SAR
+ 
+59.99
+SAR
+ 
+120
+50% OFF
+In progress
+	
+SAR
+ 
+120
+	
+Edit
+
+
+	
+	
+Crunchy Maple Sriracha Combo XL
+	
+	
+SAR
+ 
+44.99
+SAR
+ 
+57
+21% OFF
+In progress
+	
+SAR
+ 
+57
+	
+Edit
+
+
+	
+	
+Maple Sriracha
+Bestseller
+	
+	
+SAR
+ 
+34.99
+SAR
+ 
+42
+17% OFF
+In progress
+	
+SAR
+ 
+42
+	
+Edit
+Filter
+Reset
+Close
+Copy menu to other stores
+Bulk edit
+Bulk upload images
+Bulk create via Excel
+Batch create via OCR

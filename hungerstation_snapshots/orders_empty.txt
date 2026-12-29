@@ -1,15 +1,15 @@
 Order History
-0
-0
 1
+20
+3
 
 Help Center
 
-A
+NM
 
-Al sufrah Al Arabia - Waly Al Ahd
+Chicken It - Al Awali
 
-<<<<, Mecca, Kingdom of Saudi Arabia
+,,,,,,,,,, Mecca, Kingdom of Saudi Arabia
 
 Dashboard
 Monitor your performance
@@ -25,6 +25,7 @@ Grow your business
 Advertising
 Promotions
 Manage your business
+Payments
 Menu
 Compensations
 Opening Times
@@ -36,17 +37,366 @@ calendar_today
 Last 7 days
 
 Filters
+Download report
 Status
 Order ID
+Restaurant name
 Issues
 Subtotal
-Estimated earnings
-Something's broken!
+COMPLETED
 
-We were unable to get this data for your restaurant. Please check your network connection or try again later.
+2119351143
+
+Today, 08:30
+Chicken It
+SAR 75.00
+COMPLETED
+
+1585969462
+
+Today, 05:18
+Chicken It
+SAR 134.00
+COMPLETED
+
+1890951353
+
+Today, 04:36
+Chicken It
+SAR 54.00
+COMPLETED
+
+1425609202
+
+Today, 04:35
+Chicken It
+SAR 60.00
+COMPLETED
+
+1673627016
+
+Today, 03:42
+Chicken It
+SAR 32.00
+COMPLETED
+
+1649919510
+
+Today, 03:31
+Chicken It
+SAR 75.00
+COMPLETED
+
+1509562270
+
+Today, 03:21
+Chicken It
+SAR 37.00
+COMPLETED
+
+1809153295
+
+Today, 02:28
+Chicken It
+SAR 55.00
+COMPLETED
+
+1461659510
+
+Today, 02:21
+Chicken It
+SAR 39.00
+COMPLETED
+
+1487842978
+
+Today, 02:12
+Chicken It
+SAR 64.85
+COMPLETED
+
+1254972998
+
+Today, 01:50
+Chicken It
+SAR 63.00
+COMPLETED
+
+1199121279
+
+Today, 01:31
+Chicken It
+SAR 58.85
+COMPLETED
+
+2104978552
+
+Today, 00:38
+Chicken It
+SAR 89.00
+COMPLETED
+
+1523163960
+
+Today, 00:21
+Chicken It
+SAR 71.00
+COMPLETED
+
+1580359893
+
+Yesterday, 23:49
+Chicken It
+SAR 32.00
+COMPLETED
+
+1098932800
+
+Yesterday, 23:24
+Chicken It
+SAR 26.00
+COMPLETED
+
+1853472483
+
+Yesterday, 23:19
+Chicken It
+SAR 39.00
+COMPLETED
+
+1111380885
+
+Yesterday, 23:13
+Chicken It
+SAR 55.00
+COMPLETED
+
+1857511329
+
+Yesterday, 21:57
+Chicken It
+SAR 70.00
+COMPLETED
+
+1926808616
+
+Yesterday, 21:46
+Chicken It
+SAR 113.99
+COMPLETED
+
+1405621767
+
+Yesterday, 21:39
+Chicken It
+SAR 58.85
+COMPLETED
+
+1224226883
+
+Yesterday, 21:37
+Chicken It
+SAR 78.00
+COMPLETED
+
+1763059780
+
+Yesterday, 21:19
+Chicken It
+SAR 53.00
+COMPLETED
+
+1475946436
+
+Yesterday, 20:55
+Chicken It
+SAR 34.00
+COMPLETED
+
+1814716008
+
+Yesterday, 20:27
+Chicken It
+SAR 68.00
+COMPLETED
+
+1809554855
+
+Yesterday, 20:18
+Chicken It
+SAR 79.99
+COMPLETED
+
+1366106522
+
+Yesterday, 19:35
+Chicken It
+SAR 49.99
+COMPLETED
+
+1565841900
+
+Yesterday, 18:37
+Chicken It
+SAR 79.99
+COMPLETED
+
+1227398170
+
+Yesterday, 18:31
+Chicken It
+SAR 197.99
+COMPLETED
+
+1129087459
+
+Yesterday, 18:06
+Chicken It
+SAR 83.99
+COMPLETED
+
+1344300410
+
+Yesterday, 16:30
+Chicken It
+SAR 32.00
+COMPLETED
+
+1385884287
+
+Yesterday, 16:05
+Chicken It
+SAR 58.85
+COMPLETED
+
+1800023170
+
+Yesterday, 15:57
+Chicken It
+SAR 34.00
+COMPLETED
+
+1641301134
+
+Yesterday, 15:43
+Chicken It
+SAR 33.00
+COMPLETED
+
+1393803024
+
+Yesterday, 14:50
+Chicken It
+SAR 38.00
+COMPLETED
+
+1421152731
+
+Yesterday, 14:33
+Chicken It
+SAR 59.00
+COMPLETED
+
+1144115036
+
+Yesterday, 14:23
+Chicken It
+SAR 34.00
+COMPLETED
+
+1223833800
+
+Yesterday, 13:39
+Chicken It
+SAR 79.99
+COMPLETED
+
+1162753515
+
+Yesterday, 13:38
+Chicken It
+SAR 59.99
+COMPLETED
+
+1709235407
+
+Yesterday, 12:56
+Chicken It
+SAR 49.00
+COMPLETED
+
+2066234086
+
+Yesterday, 11:46
+Chicken It
+SAR 55.00
+COMPLETED
+
+1131356483
+
+Yesterday, 11:39
+Chicken It
+SAR 58.85
+COMPLETED
+
+1111248281
+
+Yesterday, 11:12
+Chicken It
+SAR 146.99
+COMPLETED
+
+1801490626
+
+Yesterday, 07:46
+Chicken It
+SAR 32.00
+COMPLETED
+
+1304134852
+
+Yesterday, 06:59
+Chicken It
+SAR 106.99
+COMPLETED
+
+1380647106
+
+Yesterday, 04:39
+Chicken It
+SAR 89.99
+COMPLETED
+
+1956686334
+
+Yesterday, 04:32
+Chicken It
+MISSING ITEM
+DEDUCTION
+SAR 84.99
+COMPLETED
+
+1607384949
+
+Yesterday, 04:28
+Chicken It
+SAR 58.85
+COMPLETED
+
+1545013494
+
+Yesterday, 04:08
+Chicken It
+SAR 172.84
+COMPLETED
+
+2103230759
+
+Yesterday, 03:55
+Chicken It
+SAR 58.85
+autorenew
+Load more
 -----frame-----
 
 -----frame-----
-
------parsed-----
-[]

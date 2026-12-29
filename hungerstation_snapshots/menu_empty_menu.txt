@@ -1,5 +1,5 @@
 Menu
-4
+1
 23
 0
 
@@ -7,9 +7,9 @@ Help Center
 
 NM
 
-All stores
+Chicken It - Al Awali
 
-27 stores
+,,,,,,,,,, Mecca, Kingdom of Saudi Arabia
 
 Dashboard
 Monitor your performance
@@ -32,19 +32,136 @@ Opening Times
 Finance
 ‏Financing Solutions
 Settings
-Your business
-20 stores
-Select a store to continue
+Products
+Options
+search
+filter_alt
+Filter
+more_vert
 
-Select a store from the dropdown in the sidebar.
+add
+Add a category
 
-Select store
+Burgers
 
-New! Sort your menu from here
+5 Products
 
-Click here to open the more menu and click on “Sort” to sort categories, products, option groups or options. Once done click on “Done sorting”
+chevron_right
 
-Got it
+Fries And Appetizers
+
+4 Products
+
+chevron_right
+
+Sauces
+
+4 Products
+
+chevron_right
+
+Beverages
+
+5 Products
+
+chevron_right
+
+Desserts
+
+1 Products
+
+chevron_right
+
+Matilda Cake
+
+1 Products
+
+chevron_right
+
+Meals
+
+3 Products
+
+chevron_right
+
+Nashville
+
+2 Products
+
+chevron_right
+
+Our New
+
+3 Products
+
+chevron_right
+Burgers
+stylus
+
+add
+Add
+
+add_a_photo
+
+Crunchy Chicken
+
+Our crunchy chicken, a slice of cheese, white sauce, lettuce, served in bevo's special bread
+
+View options
+
+SAR 27.00
+
+add_a_photo
+
+Double Beef
+
+2 slices of meat, a slice of cheese, bevo sauce, lettuce, served in bevo's special bread
+
+View options
+
+SAR 27.00
+
+add_a_photo
+
+Truffle Beef
+
+Two steak slices with truffle sauce, arugula, fried onions and cheese (if you like truffles, you will love bevo)
+
+No options
+
+SAR 30.00
+
+add_a_photo
+
+Maple Sriracha Burger
+
+The crunchy bevo chicken you love, smothered in a maple sriracha sauce (sweet with a hint of heat), served with lettuce and coleslaw, and of course served in bevo bread.
+
+No options
+
+SAR 30.00
+
+add_a_photo
+
+Super Beefo Offer
+
+Enjoy two burgers of your choice with fries and two sauces of your choice.
+
+View options
+sell
+
+25% OFF
+
+SAR 74.00
+
+Base price
+
+Need help?
+View More
+
+Compliance with SFDA Regulation
+
+SFDA Regulation
 -----frame-----
 
 -----frame-----

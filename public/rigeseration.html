@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Registration — Delivery Hub</title>
+  <style>
+    :root {
+      --bg-page: #f5f6f8;
+      --bg-card: #ffffff;
+      --text-main: #1a1d20;
+      --text-muted: #6c757d;
+      --border-color: #e0e3e7;
+      --accent-orange: #ff6b00;
+      --accent-orange-hover: #e56000;
+      --success-bg: #e8f8f0;
+      --success-text: #137333;
+      --error-bg: #fce8e6;
+      --error-text: #c5221f;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      width: 100%;
+      max-width: 460px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--accent-orange);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      padding: 28px 32px;
+    }
+
+    .card-header {
+      margin-bottom: 24px;
+    }
+
+    .card-header h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card-header p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Portal Selector Grid */
+    .portal-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .portal-option {
+      border: 1.5px solid var(--border-color);
+      border-radius: 8px;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.15s ease;
+      background: #fafafa;
+      user-select: none;
+    }
+
+    .portal-option:hover {
+      border-color: #b8bec6;
+      background: #ffffff;
+    }
+
+    .portal-option.active {
+      border-color: var(--accent-orange);
+      background: #fff7f0;
+      color: var(--accent-orange);
+    }
+
+    /* Form Fields */
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: 7px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .form-group input:focus {
+      border-color: var(--accent-orange);
+    }
+
+    .password-wrapper {
+      position: relative;
+    }
+
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: var(--accent-orange);
+      color: #ffffff;
+      border: none;
+      border-radius: 7px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+      margin-top: 6px;
+    }
+
+    .submit-btn:hover {
+      background-color: var(--accent-orange-hover);
+    }
+
+    .submit-btn:disabled {
+      background-color: #cccccc;
+      cursor: not-allowed;
+    }
+
+    .script-badge {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .script-badge code {
+      background: #f0f2f5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #333;
+      font-family: monospace;
+    }
+
+    /* Status Alert */
+    .status-box {
+      display: none;
+      margin-top: 18px;
+      padding: 12px 14px;
+      border-radius: 7px;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    .status-box.success {
+      display: block;
+      background-color: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid #b7e4c7;
+    }
+
+    .status-box.error {
+      display: block;
+      background-color: var(--error-bg);
+      color: var(--error-text);
+      border: 1px solid #f5c2c7;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <h1>Connect Delivery Portal</h1>
+      <p>Register merchant credentials to save and launch the collector.</p>
+    </div>
+
+    <form id="registerForm">
+      <input type="hidden" id="selectedPortal" name="portal" value="keeta" />
+
+      <span class="portal-label">Select Portal</span>
+      <div class="portal-grid" id="portalGrid">
+        <div class="portal-option active" data-portal="keeta">Keeta</div>
+        <div class="portal-option" data-portal="jahez">Jahez</div>
+        <div class="portal-option" data-portal="ninja">Ninja</div>
+        <div class="portal-option" data-portal="hungerstation">HungerStation</div>
+      </div>
+
+      <div class="form-group">
+        <label id="identifierLabel" for="identifier">Keeta Username or Email</label>
+        <input
+          type="text"
+          id="identifier"
+          name="identifier"
+          placeholder="e.g. merchant@keeta.com or username"
+          required
+          autocomplete="username"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Portal Password</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter portal password"
+            required
+            autocomplete="current-password"
+          />
+          <button type="button" class="toggle-password" id="togglePwdBtn">Show</button>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">
+        Register & Run Keeta Collector
+      </button>
+
+      <div class="script-badge">
+        Target script: <code id="targetScript">keeta_collector.py</code>
+      </div>
+    </form>
+
+    <div id="statusBox" class="status-box"></div>
+  </div>
+
+  <script>
+    const portalConfigs = {
+      keeta: {
+        name: "Keeta",
+        label: "Keeta Username or Email",
+        placeholder: "e.g. merchant@keeta.com or username",
+        script: "keeta_collector.py"
+      },
+      jahez: {
+        name: "Jahez",
+        label: "Jahez Username or Email",
+        placeholder: "e.g. partner@jahez.net",
+        script: "jahez_collector.py"
+      },
+      ninja: {
+        name: "Ninja",
+        label: "Ninja Merchant Email or Username",
+        placeholder: "e.g. store@ananinja.com",
+        script: "ninja_collector.py"
+      },
+      hungerstation: {
+        name: "HungerStation",
+        label: "HungerStation Partner Email",
+        placeholder: "e.g. partner@hungerstation.com",
+        script: "hungerstation_collector.py"
+      }
+    };
+
+    const portalGrid = document.getElementById("portalGrid");
+    const selectedPortalInput = document.getElementById("selectedPortal");
+    const identifierLabel = document.getElementById("identifierLabel");
+    const identifierInput = document.getElementById("identifier");
+    const submitBtn = document.getElementById("submitBtn");
+    const targetScript = document.getElementById("targetScript");
+    const statusBox = document.getElementById("statusBox");
+    const passwordInput = document.getElementById("password");
+    const togglePwdBtn = document.getElementById("togglePwdBtn");
+
+    // Handle portal card selection
+    portalGrid.addEventListener("click", (e) => {
+      const option = e.target.closest(".portal-option");
+      if (!option) return;
+
+      document.querySelectorAll(".portal-option").forEach(el => el.classList.remove("active"));
+      option.classList.add("active");
+
+      const portalKey = option.dataset.portal;
+      const cfg = portalConfigs[portalKey];
+
+      selectedPortalInput.value = portalKey;
+      identifierLabel.textContent = cfg.label;
+      identifierInput.placeholder = cfg.placeholder;
+      submitBtn.textContent = `Register & Run ${cfg.name} Collector`;
+      targetScript.textContent = cfg.script;
+      statusBox.className = "status-box";
+    });
+
+    // Show / Hide password toggle
+    togglePwdBtn.addEventListener("click", () => {
+      const isPassword = passwordInput.type === "password";
+      passwordInput.type = isPassword ? "text" : "password";
+      togglePwdBtn.textContent = isPassword ? "Hide" : "Show";
+    });
+
+    // Submit form to backend
+    document.getElementById("registerForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const portal = selectedPortalInput.value;
+      const identifier = identifierInput.value.trim();
+      const password = passwordInput.value;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = `Starting ${portalConfigs[portal].script}...`;
+      statusBox.className = "status-box";
+
+      try {
+        const response = await fetch("/api/register-portal", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ portal, identifier, password })
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+          statusBox.textContent = data.message || `Registered ${portalConfigs[portal].name} and started ${portalConfigs[portal].script}.`;
+          statusBox.className = "status-box success";
+          passwordInput.value = "";
+        } else {
+          statusBox.textContent = data.error || "Failed to register portal.";
+          statusBox.className = "status-box error";
+        }
+      } catch (err) {
+        statusBox.textContent = "Could not connect to the backend server (app.py).";
+        statusBox.className = "status-box error";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = `Register & Run ${portalConfigs[portal].name} Collector`;
+      }
+    });
+  </script>
+
+</body>
+</html>

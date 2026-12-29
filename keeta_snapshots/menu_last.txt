@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,18 +8,21 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-Shawarma Um Ghaidaa
+Beefo
 Open
+Feedback
 0
 Was this course helpful to you?
 Yes
@@ -32,18 +35,20 @@ Item status: All
 Preview
 Create item
 Categories
-Meals
-4
-Shawarma
-6
-Malfof
-1
-Fries
+our new
 2
-Sauces
+BeefoOffers
 5
-Beverages
+Burger Section
+5
+Potatoes and Appetizers Section
 4
+Sauces Section
+4
+Beverages Section
+5
+Sweets
+1
 Make available
 Make unavailable
 Adjust pricing
@@ -73,64 +78,22 @@ Pickup
 
 	
 	
-Pepsi
+Matilda Cake
+Bestseller
 	
 	
 SAR
  
-4.5
+34.99
+SAR
+ 
+49
+29% OFF
+In progress
 	
 SAR
  
-4.5
-	
-Edit
-
-
-	
-	
-Diet Pepsi
-	
-	
-SAR
- 
-4.5
-	
-SAR
- 
-4.5
-	
-Edit
-
-
-	
-	
-7 Up
-	
-	
-SAR
- 
-4.5
-	
-SAR
- 
-4.5
-	
-Edit
-
-
-	
-	
-Mirinda Orange
-	
-	
-SAR
- 
-4.5
-	
-SAR
- 
-4.5
+34
 	
 Edit
 Filter

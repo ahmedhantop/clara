@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,17 +8,20 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3/3 stores
+23/23 stores
+Feedback
 0
 Was this course helpful to you?
 Yes
@@ -30,22 +33,24 @@ TOP programme
 Join the TOP programme to earn exclusive traffic and Keeta certification! Learn more about levels and benefits
 
 Current and expected levels of your stores
-Next update: 1 Dec 2026
-Current level (Nov)
+Next update: 1 Jan 2027
+Current level (Dec)
+0
+Expected level (Jan)
+0
+Current level (Dec)
+16
+Expected level (Jan)
+17
 1
-Expected level (Dec)
-1
-Current level (Nov)
-1
-Expected level (Dec)
-1
-Current level (Nov)
-1
-Expected level (Dec)
+Current level (Dec)
+7
+Expected level (Jan)
+6
 1
 Selected: 0
 Download
-	Store	Current level (Nov)	Expected level (Dec)	This month’s metric performance	Action
+	Store	Current level (Dec)	Expected level (Jan)	This month’s metric performance	Action
 
  
 	
@@ -61,46 +66,143 @@ Download
 
 
 	
-Shawarma Um Ghaidaa(البديع)
-ID: 1430261808
-	
-TOP
-	
-TOP
-	
-All on track
-	
-View
-
-
-	
-Om Ghida Shawarma(المنسك)
-ID: 1430271782
+Burger Diwaniya(الصفا)
+ID: 1430435765
 	
 L2
 	
 L2
 	
-Avoidable cancellation rate
 Avoidable wait time
 	
 View
 
 
 	
-Om Ghida Shawarma(المحالة)
-ID: 1430282808
+chicken it(الروضة)
+ID: 1430396862
 	
-L1
+L2
 	
-L1
+L2
 	
-Avoidable cancellation rate
 Avoidable wait time
 Complaint rate for missing/wrong items
 	
 View
+
+
+	
+chicken it(النسيم جده)
+ID: 1430394814
+	
+L2
+	
+L2
+	
+Avoidable wait time
+	
+View
+
+
+	
+Diwanyat Burger(النسيم)
+ID: 1430392406
+	
+L2
+	
+L2
+	
+Avoidable wait time
+Complaint rate for missing/wrong items
+	
+View
+
+
+	
+Beefo(النوارية)
+ID: 1430384487
+	
+L2
+	
+L2
+	
+Menu score
+Avoidable wait time
+	
+View
+
+
+	
+chicken it(الحمراء)
+ID: 1430382418
+	
+L2
+	
+L2
+	
+Avoidable wait time
+	
+View
+
+
+	
+Chicken it(مكة النورية)
+ID: 1430381861
+	
+L2
+	
+L2
+	
+Avoidable wait time
+	
+View
+
+
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+ID: 1430316673
+	
+L2
+	
+L2
+	
+Menu score
+Avoidable wait time
+	
+View
+
+
+	
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
+ID: 1430286622
+	
+L2
+	
+L2
+	
+Avoidable cancellation rate
+Menu score
+Avoidable wait time
+	
+View
+
+
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+ID: 1430281470
+	
+L2
+	
+L2
+	
+Menu score
+Avoidable wait time
+	
+View
 1
+2
+3
 Filter
 Reset
 Close

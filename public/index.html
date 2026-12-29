@@ -3,21 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Restaurant Hub</title>
-<link rel="stylesheet" href="css/hub.css">
+  <title>Clara Platform</title>
+  <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
   <aside class="sidebar">
-    <div class="brand">Restaurant Hub</div>
+    <div class="brand">Clara Platform</div>
     <nav id="nav">
       <a href="#home" data-view="home">Home</a>
       <a href="#orders" data-view="orders"><span class="nav-label">Orders<span class="nav-badge" id="orders-badge"></span></span></a>
       <a href="#refunds" data-view="refunds"><span class="nav-label">Refunds<span class="nav-badge" id="refunds-badge"></span></span></a>
   
-      <a href="#menu" data-view="menu">Menu</a>
+      <a href="#menu" data-view="Item Sales">Item Sales</a>
+      <a href="#products" data-view="products">products</a>
+      
       <a href="#reports" data-view="reports">Reports</a>
+      <a href="#dash" data-view="dash">Dashboard</a>
+      <a href="#analysis" data-view="analysis">Item analysis</a>
+      <a href="#monitor" data-view="monitor">Order monitor</a>
+      <a href="#proof" data-view="proof">Order photos</a>
+      <a href="#profit" data-view="profit">Profit & accounts</a>
+      <a href="#clients" data-view="clients">Clients & permissions</a>
+      <a href="#repcenter" data-view="repcenter">Report center</a>
+      <a href="#deletedata" data-view="deletedata">Delete data</a>
+      <a href="#register" data-view="register">Regist user</a>
     </nav>
-
+  
   </aside>
 
   <main>
@@ -62,6 +73,12 @@
       <div class="cards" id="portal-cards"></div>
     </section>
 
+
+<section id="orders-section">
+  <!-- Existing Orders section -->
+</section>
+
+
     <section id="view-orders" class="view">
       <div class="tabs" id="tabs">
         <button data-tab="all">All <span></span></button>
@@ -81,12 +98,24 @@
 
     <section id="view-menu" class="view"><div id="menu-box"></div></section>
 
+    <section id="view-products" class="view"></section>
     <section id="view-reports" class="view"><div id="reports-box"></div></section>
+    <section id="view-dash" class="view exec-view" dir="rtl"></section>
+    <section id="view-analysis" class="view exec-view" dir="rtl"></section>
+    <section id="view-monitor" class="view exec-view" dir="rtl"></section>
+    <section id="view-proof" class="view exec-view" dir="rtl"></section>
+    <section id="view-profit" class="view exec-view" dir="rtl"></section>
+    <section id="view-clients" class="view exec-view" dir="rtl"></section>
+    <section id="view-repcenter" class="view exec-view" dir="rtl"></section>
+    <section id="view-deletedata" class="view exec-view"></section>
+
+    <section id="view-register" class="view"></section>
   </main>
 
   <div id="overlay" class="overlay"></div>
   <aside id="panel" class="panel"></aside>
- <script type="module" src="js/hub.js"></script>
-  </script>
-</body>
-</html>
+
+  <script type="module" src="js/hub.js"></script>
+  <script type="module" src="js/exec.js"></script>
+  <script type="module" src="js/exec2.js"></script>
+  <script type="module" src="js/delete_data.js"></script>

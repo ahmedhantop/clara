@@ -1,12 +1,15 @@
 Finance
+1
+23
+0
 
 Help Center
 
-A
+NM
 
-Al sufrah Al Arabia - Waly Al Ahd
+Chicken It - Al Awali
 
-<<<<, Mecca, Kingdom of Saudi Arabia
+,,,,,,,,,, Mecca, Kingdom of Saudi Arabia
 
 Dashboard
 Monitor your performance
@@ -22,6 +25,7 @@ Grow your business
 Advertising
 Promotions
 Manage your business
+Payments
 Menu
 Compensations
 Opening Times
@@ -34,8 +38,9 @@ Credit Memos
 Order Disputes Refunds
 Statement of Account
 2026
-Nov 2026
+Dec 2026
 Your last invoices will be generated soon and you will automatically be able to download them from here.
+Nov 2026
 Oct 2026
 Sep 2026
 Aug 2026

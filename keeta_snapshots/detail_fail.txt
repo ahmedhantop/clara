@@ -10,29 +10,32 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3/3 stores
+23/23 stores
+Feedback
 Order history
 Download
 -
 Filter
 All
-21
+1297
 Completed
-20
+1282
 In progress
-0
+8
 Cancelled
-1
+7
 Status	Order ID	
 Store name
 	Store ID	Issue	
@@ -41,364 +44,522 @@ Item total
 Earnings
 
 
-Completed
+Preparing
 	
-5956823966807016
-#7016;
-25 Nov at 23:35 (GMT+3)
+6196820510831366
+#1366;
+Today, 18:35 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
 	
-1430261808
+1430281470
+	
+	
+SAR 55.00
+1 item
+	
+SAR 23.40
+
+
+Preparing
+	
+6196820656156259
+#6259;
+Today, 18:29 (GMT+3)
+	
+Burger Diwany(الطايف الملك خالد)
+	
+1430274314
+	
+	
+SAR 80.00
+1 item
+	
+SAR 33.49
+
+
+Preparing
+	
+6196822426957390
+#7390;
+Today, 18:27 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
+	
+1430286622
 	
 	
 SAR 69.00
-2 items
+1 item
 	
-SAR 29.42
+SAR 23.40
 
 
-Completed
+Preparing
 	
-5956820395984362
-#4362;
-25 Nov at 23:32 (GMT+3)
+6196820944303247
+#3247;
+Today, 18:23 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
 	
-1430261808
+1430286622
 	
 	
 SAR 55.00
 1 item
 	
-SAR 19.61
+SAR 24.40
 
 
-Completed
+Preparing
 	
-5956823145158361
-#8361;
-25 Nov at 23:19 (GMT+3)
+6196821449576013
+#6013;
+Today, 18:21 (GMT+3)
 	
-Om Ghida Shawarma(المنسك)
+Chicken It(الطايف )
 	
-1430271782
-	
-	
-SAR 30.50
-2 items
-	
-SAR 16.62
-
-
-Completed
-	
-5956822212307242
-#7242;
-25 Nov at 22:56 (GMT+3)
-	
-Om Ghida Shawarma(المنسك)
-	
-1430271782
+1430269345
 	
 	
-SAR 35.00
-2 items
-	
-SAR 16.95
-
-
-Completed
-	
-5956821719907024
-#7024;
-25 Nov at 22:51 (GMT+3)
-	
-Om Ghida Shawarma(المنسك)
-	
-1430271782
-	
-	
-SAR 130.00
-1 item
-	
-SAR 48.98
-
-
-Completed
-	
-5956820065821121
-#1121;
-25 Nov at 21:02 (GMT+3)
-	
-Shawarma Um Ghaidaa(البديع)
-	
-1430261808
-	
-	
-SAR 76.90
+SAR 98.00
 3 items
 	
-SAR 38.90
+SAR 65.47
 
 
-Completed
+Out for delivery
 	
-5956824075818962
-#8962;
-25 Nov at 20:55 (GMT+3)
+6196820245103854
+#3854;
+Today, 18:20 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
 	
-1430261808
-	
-	
-SAR 58.00
-2 items
-	
-SAR 25.61
-
-
-Completed
-	
-5946820624912720
-#2720;
-24 Nov at 22:19 (GMT+3)
-	
-Shawarma Um Ghaidaa(البديع)
-	
-1430261808
+1430281470
 	
 	
-SAR 120.00
-4 items
-	
-SAR 56.89
-
-
-Completed
-	
-5946820871208881
-#8881;
-24 Nov at 22:06 (GMT+3)
-	
-Shawarma Um Ghaidaa(البديع)
-	
-1430261808
-	
-	
-SAR 37.00
-4 items
-	
-SAR 18.27
-
-
-Completed
-	
-5946820897080846
-#0846;
-24 Nov at 20:59 (GMT+3)
-	
-Shawarma Um Ghaidaa(البديع)
-	
-1430261808
-	
-	
-SAR 161.90
-3 items
-	
-SAR 68.61
-
-
-Completed
-	
-5946823384112431
-#2431;
-24 Nov at 20:58 (GMT+3)
-	
-Om Ghida Shawarma(المنسك)
-	
-1430271782
-	
-	
-SAR 130.00
+SAR 69.00
 1 item
 	
-SAR 49.07
+SAR 24.40
+
+
+Out for delivery
+	
+6196822646026093
+#6093;
+Today, 18:20 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 49.00
+1 item
+	
+SAR 23.50
 
 
 Completed
 	
-5946820169008626
-#8626;
-24 Nov at 20:27 (GMT+3)
+6196821797039954
+#9954;
+Today, 18:17 (GMT+3)
 	
-Om Ghida Shawarma(المنسك)
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
 	
-1430271782
+1430281470
+	
+	
+SAR 49.00
+1 item
+	
+SAR 24.40
+
+
+Preparing
+	
+6196821024801499
+#1499;
+Today, 18:17 (GMT+3)
+	
+Chicken It(الطايف )
+	
+1430269345
+	
+	
+SAR 174.00
+4 items
+	
+SAR 90.79
+
+
+Completed
+	
+6196823384458364
+#8364;
+Today, 17:58 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 49.00
+1 item
+	
+SAR 24.50
+
+
+Completed
+	
+6196821943682295
+#2295;
+Today, 17:56 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
 	
 	
 SAR 55.00
 1 item
 	
-SAR 20.50
+SAR 24.40
 
 
 Completed
 	
-5936823191016119
-#6119;
-24 Nov at 16:19 (GMT+3)
+6196820398733120
+#3120;
+Today, 17:54 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
 	
-1430261808
+1430316673
 	
-Preparation delayed
+	
+SAR 49.00
+1 item
+	
+SAR 24.40
+
+
+Completed
+	
+6196822107628028
+#8028;
+Today, 17:28 (GMT+3)
+	
+Diwaniya Burger(جده)
+	
+574967
+	
+	
+SAR 39.99
+2 items
+	
+SAR 23.37
+
+
+Completed
+	
+6196823815044831
+#4831;
+Today, 17:27 (GMT+3)
+	
+Diwaniya Burger(جده)
+	
+574967
+	
+	
+SAR 49.00
+2 items
+	
+SAR 23.27
+
+
+Completed
+	
+6196822277919381
+#9381;
+Today, 17:22 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
 Delivery delayed
 	
+SAR 59.00
+1 item
+	
+SAR 23.40
+
+
+Completed
+	
+6196822384064558
+#4558;
+Today, 17:21 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
 SAR 55.00
 1 item
 	
-SAR 20.50
+SAR 24.40
 
 
 Completed
 	
-5936823303625317
-#5317;
-24 Nov at 00:29 (GMT+3)
+6196823636379118
+#9118;
+Today, 17:11 (GMT+3)
 	
-Om Ghida Shawarma(المنسك)
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
 	
-1430271782
-	
-	
-SAR 56.90
-4 items
-	
-SAR 32.99
-
-
-Completed
-	
-5936821178264777
-#4777;
-24 Nov at 00:29 (GMT+3)
-	
-Shawarma Um Ghaidaa(البديع)
-	
-1430261808
+1430281470
 	
 	
-SAR 70.00
-4 items
-	
-SAR 41.11
-
-
-Completed
-	
-5936821129531591
-#1591;
-23 Nov at 20:13 (GMT+3)
-	
-Shawarma Um Ghaidaa(البديع)
-	
-1430261808
-	
-	
-SAR 152.90
+SAR 79.00
 2 items
 	
-SAR 66.79
+SAR 36.83
 
 
 Completed
 	
-5936824287000751
-#0751;
-23 Nov at 19:45 (GMT+3)
+6196821815363511
+#3511;
+Today, 17:07 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
 	
-1430261808
+1430286622
 	
 	
-SAR 55.00
+SAR 49.00
 1 item
 	
-SAR 19.61
+SAR 24.40
 
 
 Completed
 	
-5926820863077493
-#7493;
-23 Nov at 17:07 (GMT+3)
+6196820356005613
+#5613;
+Today, 16:41 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
 	
-1430261808
+1430286622
 	
 	
-SAR 41.00
+SAR 160.00
 4 items
 	
-SAR 22.46
+SAR 91.50
+
+
+Completed
+	
+6196823173213048
+#3048;
+Today, 16:37 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 76.00
+2 items
+	
+SAR 29.63
+
+
+Completed
+	
+6196820440431987
+#1987;
+Today, 16:21 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 49.00
+1 item
+	
+SAR 24.40
+
+
+Completed
+	
+6196824238844992
+#4992;
+Today, 16:32 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
+	
+1430281470
+	
+	
+SAR 49.00
+1 item
+	
+SAR 23.40
+
+
+Completed
+	
+6196822007706983
+#6983;
+Today, 16:12 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔🔥(الصفا)
+	
+1430316673
+	
+	
+SAR 48.00
+3 items
+	
+SAR 27.96
+
+
+Completed
+	
+6196822963681315
+#1315;
+Today, 16:07 (GMT+3)
+	
+DIWANYA BURGER(النواريه)
+	
+584746
+	
+	
+SAR 104.00
+2 items
+	
+SAR 47.89
+
+
+Completed
+	
+6196822255916292
+#6292;
+Today, 15:56 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
+	
+1430286622
+	
+	
+SAR 139.00
+3 items
+	
+SAR 66.24
+
+
+Completed
+	
+6196822463009884
+#9884;
+Today, 15:54 (GMT+3)
+	
+chicken it(النسيم جده)
+	
+1430394814
+	
+	
+SAR 88.00
+1 item
+	
+SAR 27.05
+
+
+Completed
+	
+6196823318896643
+#6643;
+Today, 15:49 (GMT+3)
+	
+Beefo | Try the Black Angus Qasdeero 🍔(الروضة)
+	
+1430286622
+	
+	
+SAR 59.00
+1 item
+	
+SAR 24.40
 
 
 Cancelled
 	
-5926822345069528
-#9528;
-23 Nov at 01:33 (GMT+3)
+6196822424133447
+#3447;
+Today, 15:44 (GMT+3)
 	
-Om Ghida Shawarma(المنسك)
+chicken it(النسيم جده)
 	
-1430271782
+1430394814
 	
 Full refund
 	
-SAR 55.00
+SAR 57.00
 1 item
 	
-SAR 20.61
+SAR 23.39
 
 
 Completed
 	
-5926822071151934
-#1934;
-23 Nov at 01:08 (GMT+3)
+6196823769295403
+#5403;
+Today, 15:43 (GMT+3)
 	
-Om Ghida Shawarma(المنسك)
+Burger Diwany(الطايف الملك خالد)
 	
-1430271782
+1430274314
 	
 	
-SAR 70.00
-2 items
+SAR 120.00
+1 item
 	
-SAR 32.88
+SAR 37.63
 
 
 Completed
 	
-5926820920461964
-#1964;
-23 Nov at 00:40 (GMT+3)
+6196821224604301
+#4301;
+Today, 15:36 (GMT+3)
 	
-Shawarma Um Ghaidaa(البديع)
+Beefo | Try the Black Angus Qasdeero 🍔🔥(النسيم)
 	
-1430261808
+1430281470
 	
 	
-SAR 139.00
-2 items
+SAR 49.00
+1 item
 	
-SAR 57.27
+SAR 23.50
+1
+2
+3
+4
+5
+44
 0
 Was this course helpful to you?
 Yes
@@ -411,11 +572,21 @@ Delivery
 Delivery provider
 Keeta delivery
 Store delivery
+Special order
+Large order
+New customer
+Refund type
+Full refund
+Partial refund
 Order cancelled by
-Other
 Merchant
 Customer
 Customer Service
+Other
+Operational issues
+Order preparation delayed
+Delivery delayed
+Avoidable cancellation
 Campaign type
 Meal for one
 Percentage off
@@ -426,82 +597,59 @@ Promo items
 New customer discount
 Free delivery on all orders
 Stacked discounts
-Customer type
-New customer
-Special order
-Large order
-Transaction issues
-Refund
-Operational issues
-Order preparation delayed
-Delivery delayed
-Avoidable cancellation
 Reset
 Apply
 #
-4362
-5956820395984362
+1987
+6196820440431987
 Keeta delivery
-***
+Ghidaa Alghamdi
 New customer
+‭+966 561542215‬
 Customer address: ***
 Courier
-25 Nov at 23:56 - Order delivered
+16:53 - Order delivered
 Order completed
 Order placed
-25 Nov at 23:32 (GMT+3)
+20 Dec at 16:21 (GMT+3)
 Order to be accepted
-25 Nov at 23:32 (GMT+3)
+20 Dec at 16:35 (GMT+3)
 Order accepted
-25 Nov at 23:32 (GMT+3)
+20 Dec at 16:35 (GMT+3)
 Finding courier
-25 Nov at 23:35 (GMT+3)
+20 Dec at 16:35 (GMT+3)
 Order accepted by courier
-25 Nov at 23:36 (GMT+3)
+20 Dec at 16:35 (GMT+3)
 Courier arrived at store
-25 Nov at 23:37 (GMT+3)
+20 Dec at 16:36 (GMT+3)
 Detailed process
 Item details1 item
 Upload meal-ready proof
 Customer note
 Need cutlery
 1x
-كومبو الشاورما
-كومبو الشاورما
-Promo item, 30% off, now SAR 38.50
-SAR 55.00
-1x
-Arabic Shawarma
-Arabic Shawarma
-SAR 0.00
-1x
-Classic Shawarma
-Classic Shawarma
-SAR 0.00
-1x
-Pepsi
-Pepsi
-SAR 0.00
+Matilda Cake
+Matilda Cake
+Promo item, 29% off, now SAR 34.99
+SAR 49.00
 Total (VAT incl.)
-SAR 55.00
+SAR 49.00
 Promotion funded by merchant
--SAR 27.50
+-SAR 18.01
 Promo items
--SAR 16.50
+-SAR 14.01
 Delivery fee discounts
--SAR 11.00
+-SAR 4.00
 Commission
--SAR 6.78
+-SAR 5.58
 Basic commission
--SAR 5.78
-Distance fee
--SAR 1.00
+-SAR 5.58
 Online payment fee
--SAR 1.11
+-SAR 1.01
 Top-up to minimum
 SAR 0.00
 Earnings
-SAR 19.61
-Customer paid SAR 40.15 with Apple Pay
+SAR 24.40
+Customer paid SAR 37.20 with Apple Pay
 Need help? Go to Help centre for assistance
 Block the courier

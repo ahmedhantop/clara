@@ -1,6 +1,7 @@
 body { font-family: Arial, sans-serif; background: #f4f7f6; margin: 0; padding: 20px; }
 h1, h2 { color: #333; }
 
+
 /* Top Summary Cards Styling */
 .summary-grid { display: flex; gap: 15px; margin-bottom: 30px; }
 .summary-card-link {
@@ -104,3 +105,14 @@ h1, h2 { color: #333; }
 .filter-bar button:hover { border-color: #007bff; }
 .filter-bar button.active { background: #007bff; border-color: #007bff; color: white; }
 .fcount { margin-left: 6px; opacity: 0.75; font-size: 12px; }
+#contact .grid{grid-template-columns:repeat(4,1fr)}
+#contact a.card{text-decoration:none;color:inherit;display:block}
+#contact .card b{display:block;margin-top:12px;color:var(--teal);font-size:16px;unicode-bidi:plaintext}
+#contact .card::before{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;
+  margin-bottom:14px;font-size:22px;background:color-mix(in srgb,var(--teal) 14%,var(--card))}
+#contact .card:nth-child(1)::before{content:"\1F4AC"}  /* speech bubble */
+#contact .card:nth-child(2)::before{content:"\1F4DE"}  /* phone */
+#contact .card:nth-child(3)::before{content:"\2709\FE0F"} /* envelope */
+#contact .card:nth-child(4)::before{content:"\1F4CD"}  /* pin */
+@media (max-width:1000px){#contact .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){#contact .grid{grid-template-columns:1fr}}

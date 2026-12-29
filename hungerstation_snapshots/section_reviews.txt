@@ -1,5 +1,5 @@
 Reviews
-4
+1
 23
 0
 
@@ -7,9 +7,9 @@ Help Center
 
 NM
 
-All stores
+Chicken It - Al Awali
 
-27 stores
+,,,,,,,,,, Mecca, Kingdom of Saudi Arabia
 
 Dashboard
 Monitor your performance
@@ -32,6 +32,26 @@ Opening Times
 Finance
 ‏Financing Solutions
 Settings
+Store
+	
+Store rating
+	
+No. of reviews
+	
+1-star ratings
+
+
+Chicken It - Al Awali
+	
+4.5
+	
+1531
+	
+71
+-----frame-----
+
+-----frame-----
+
 -----frame-----
 
 -----frame-----

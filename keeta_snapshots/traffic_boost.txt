@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,20 +8,282 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-3 stores
+23 stores
+Feedback
 0
 Was this course helpful to you?
 Yes
 No
 Notifications
 -----frame-----
+Performance boost
+Performance
+Last ‭30‬ days
+Last ‭7‬ days
+Yesterday
+Custom
+-
+Selected stores (‭17‬)
+Period: 26 Nov 2026 – 25 Dec 2026
+Impressions
+0
+Clicks
+0
+Orders
+0
+Traffic boost earnings
+SAR 0.00
+ROI
+0.0
+Traffic boost cost
+SAR 0.00
+Traffic boost campaign status
+Activated stores
+Deactivated stores
+Bulk select by ID
+	Store name	Status	Campaign duration	Account balance	Traffic boost budget	Cost per click	Free trial credit	Action
+
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+	
+ 
+
+
+	
+Diwanyat Burger
+ID: 1430392406
+	
+Active
+	
+26 Dec 2026–15 Jan 2027
+	
+SAR 0.00
+	
+SAR 210.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+Diwaniya Burger
+ID: 1430431801
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 100.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+Diwaniyah Burger
+ID: 1430394382
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 100.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+Burger Diwaniya
+ID: 1430435765
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 200.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+Chicken it
+ID: 1430386390
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 100.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+chicken it
+ID: 1430382418
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 140.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+chicken it
+ID: 1430396862
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 100.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+chicken it
+ID: 1430390865
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 200.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+chicken it
+ID: 1430394814
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 200.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+
+
+	
+Chicken it
+ID: 1430381861
+	
+Active
+	
+26 Dec 2026–10 Jan 2027
+	
+SAR 0.00
+	
+SAR 210.00
+ (SAR 0.00 used)
+	
+Automatic bidding
+	
+SAR 0.00
+	
+Deactivate
+Edit
+1
+2
+Edit traffic boost campaign
+Cancel
+Save

@@ -1698,10 +1698,10 @@
    "COLUMNS": "Select Columns",
    "BANK_OFFERS_MENU_TITLE": "عروض البنوك",
    "CONTRIBUTION_HUB_MENU_TITLE": "مركز المساهمة",
-   "GENERIC_OFFERS_MENU_TITLE": "عروض",
+   "GENERIC_OFFERS_MENU_TITLE": "عروض السلة",
    "DELIVERY_OFFERS_MENU_TITLE": "عروض التوصيل",
    "COLLECTION_TIERS_MENU_TITLE": "نطاق المجموعة",
-   "SELF_ENROLLMENT_MENU_TITLE": "حملات التوصيل",
+   "SELF_ENROLLMENT_MENU_TITLE": "العروض",
    "+_ADD_RESTAURANT": "+ Add Restaurant",
    "ADD_NEW_COUPON": "Add New Coupon",
    "ADD_NEW_TYPE ": "Add New Type",
@@ -1766,7 +1766,7 @@
    "REFUND_DRIVER_WITH_BALANCE_BECAUSE_OF_RESTAURANT_FAULT": "تعويض المندوب برصيد بسبب خطأ في المطعم",
    "REFUSED_TO_DELIVER_THE_ORDER": "رفض تسليم الطلب",
    "REMOVE_THIS_ATTRIBUTE_GROUP_WILL_REMOVE_IT_FROM_PRIME_LIST": "Remove This Attribute Group Will Remove It From List",
-   "REQUIRED_FIELD": "This field is required",
+   "REQUIRED_FIELD": "هذا الحقل مطلوب",
    "RESTAURANT_BULK_REQUIRED": "Please Upload CSV File",
    "RESTAURANT_END_DATE_CANNOT_EXCEED_COUNTRY_END_DATE": "The end date of the restaurant offer cannot exceed the end date of the country offer.",
    "RESTAURANT_END_DATE_CANNOT_EXCEED_COUNTRY_START_DATE": "The end date of the restaurant offer cannot exceed the start date of the country offer.",
@@ -1849,6 +1849,7 @@
    "SECURITY_NOTICE_P2": "لن يطلب منك ممثلو جاهز أبداً فتح روابط خارج البوابة الرسمية للمطعم أو التطبيق لتحديث معلوماتك.",
    "SECURITY_NOTICE_P3": "ولأمانك، تأكد دائماً من أن أي تواصل رسمي يأتي من عنوان بريد إلكتروني ينتهي بـ “jahez.net”.",
    "PARTNER_LIST": "قائمة الشركاء",
+   "PARTNER_USERS": "مستخدمو الشركاء",
    "PARTNER_CONFIGRATIONS": "أعدادات الشركاء",
    "INTEGRATION_SETTINGS": "إعدادات الربط",
    "ROLE_MANAGEMENT": "إدارة الأدوار",
@@ -1860,7 +1861,19 @@
    "INVALID_INPUT_INJECTION_DETECTED": "تم اكتشاف إدخال غير صالح. يرجى إزالة أي وسوم HTML أو محتوى نصي مشبوه والمحاولة مرة أخرى.",
    "AREA_MANAGEMENT_MENU_TITLE": "إدارة المناطق",
    "CITY_MANAGEMENT_MENU_TITLE": "البلدان و المدن",
-   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "مناطق التسويق"
+   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "مناطق التسويق",
+   "FOODICS_INTEGRATION_HINT": "سجّل الدخول عبر Foodics لبدء الربط",
+   "LOGIN_TO_FOODICS": "تسجيل الدخول إلى Foodics",
+   "EMAILS_DO_NOT_MATCH": "البريد الإلكتروني غير متطابق",
+   "MOBILES_DO_NOT_MATCH": "رقم الجوال غير متطابق",
+   "CONTACT_UNVERIFIED_NOTICE": "سيصبح بريدك الإلكتروني ورقم جوالك غير موثّقين بعد التغيير.",
+   "DISCARD": "تجاهل",
+   "CONTACT_UPDATED_SUCCESSFULLY": "تم تحديث البريد الإلكتروني ورقم الجوال بنجاح",
+   "PASSWORD_POLICY_HINT": "٨ رموز على الأقل، وتشمل حرفاً كبيراً وحرفاً صغيراً ورقماً وأحد الرموز @#$%^&+=",
+   "PASSWORDS_DO_NOT_MATCH": "الرمز السري غير متطابق",
+   "PASSWORD_CHANGED_SUCCESSFULLY": "تم تغيير الرمز السري بنجاح",
+   "CHANGE_CONTACT": "تغيير البريد الإلكتروني والجوال",
+   "API_INTEGRATION": "تكامل API"
   }
  },
  {
@@ -2130,7 +2143,7 @@
    "OFFER_DEACTIVATED_SUCCESSFULLY": "Offer Deactivated successfully",
    "OFFER_DELETED_SUCCESSFULLY": "Offer Deleted successfully",
    "FILL_ALL_REQUIRED_FIELDS_TO_PROCEED": "Please fill out all required fields to proceed",
-   "REPEATE_NEW_EMAIL_IS_REQUIRED": "Repeate New Email IS Required",
+   "REPEATE_NEW_EMAIL_IS_REQUIRED": "Repeat New Email Is Required",
    "BRANH": "Branch",
    "SELECT_A_BRANCH": "Select A Branch",
    "BRANCH_IS_REQUIRED": "Branch Is Required",
@@ -2150,21 +2163,21 @@
    "THE_MIN_LENGTH_IS_8_CHARS": "The Min Length Is 8 Chars",
    "THE_MAX_LENGTH_IS_20_CHARS": "The Max Length Is 20 Chars",
    "THE_PASSWORD_IS_INVALID": "The Password Is Invalid",
-   "REPEATE_NEW_PASSWORD": "Repeate New Password",
-   "REPEATE_NEW_PASSWORD_IS_REQUIRED": "Repeate New Password Is Required",
+   "REPEATE_NEW_PASSWORD": "Repeat New Password",
+   "REPEATE_NEW_PASSWORD_IS_REQUIRED": "Repeat New Password Is Required",
    "CHANGE_EMAIL": "Change Email",
    "CURRENT_EMAIL": "Current Email",
    "NEW_EMAIL": "New Email",
    "NEW_EMAIL_IS_REQUIRED": "New Email Is Required",
    "NEW_EMAIL_IS_INVALID": "New Email Is Invalid",
-   "REPEATE_NEW_EMAIL": "Repeate New Email",
+   "REPEATE_NEW_EMAIL": "Repeat New Email",
    "CHANGE_MOBILE": "Change Mobile",
    "CURRENT_MOBILE": "Current Mobile",
    "NEW_MOBILE": "New Mobile",
-   "NEW_MOBILE_IS_REQUIRED": "NEW Mobile Is Required",
+   "NEW_MOBILE_IS_REQUIRED": "New Mobile Is Required",
    "NEW_MOBILE_IS_INVALID": "New Mobile Is Invalid",
-   "REPEATE_NEW_MOBILE": "Repeate New Mobile",
-   "REPEATE_NEW_MOBILE_IS_REQUIRED": "Repeate New Mobile Is Required",
+   "REPEATE_NEW_MOBILE": "Repeat New Mobile",
+   "REPEATE_NEW_MOBILE_IS_REQUIRED": "Repeat New Mobile Is Required",
    "NEW_CATEGORY": "New Category",
    "CATEGORY_NAME_[EN]": "Category Name [EN]",
    "PLEASE_ENTER_CATEGORY_NAME": "Please Enter Category Name",
@@ -3748,7 +3761,7 @@
    "GENERIC_OFFERS_MENU_TITLE": "Basket Offers",
    "DELIVERY_OFFERS_MENU_TITLE": "Delivery Offers",
    "COLLECTION_TIERS_MENU_TITLE": "Collection Tiers",
-   "SELF_ENROLLMENT_MENU_TITLE": "Self Enrollment",
+   "SELF_ENROLLMENT_MENU_TITLE": "Offers",
    "New": "New",
    "New Orders": "New Orders",
    "Out For Delivery": "Out For Delivery",
@@ -3808,6 +3821,7 @@
    "SECURITY_NOTICE_P2": "Jahez representatives will never ask you to open external links outside of the official restaurant portal or app to update your information.",
    "SECURITY_NOTICE_P3": "For your security, always verify that any official communication comes from an email address ending in “jahez.net”.",
    "PARTNER_LIST": "Partner List",
+   "PARTNER_USERS": "Partner Users",
    "PARTNER_CONFIGRATIONS": "Partner Configurations",
    "INTEGRATION_SETTINGS": "Integration Settings",
    "ROLE_MANAGEMENT": "Role Management",
@@ -3819,7 +3833,1266 @@
    "INVALID_INPUT_INJECTION_DETECTED": "Invalid input detected. Please remove any HTML tags or script content and try again.",
    "AREA_MANAGEMENT_MENU_TITLE": "Zone Management",
    "CITY_MANAGEMENT_MENU_TITLE": "Country & Cities",
-   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "Marketing Zone"
+   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "Marketing Zone",
+   "FOODICS_INTEGRATION_HINT": "Login with Foodics to start the integration",
+   "LOGIN_TO_FOODICS": "Login to Foodics",
+   "EMAILS_DO_NOT_MATCH": "Emails do not match",
+   "MOBILES_DO_NOT_MATCH": "Mobile numbers do not match",
+   "CONTACT_UNVERIFIED_NOTICE": "Your email and mobile number will be marked as unverified after the change.",
+   "DISCARD": "Discard",
+   "CONTACT_UPDATED_SUCCESSFULLY": "Email and mobile updated successfully",
+   "NEW_PASSWORD": "New Password",
+   "PASSWORD_POLICY_HINT": "At least 8 characters, with an uppercase letter, a lowercase letter, a number and one of @#$%^&+=",
+   "PASSWORDS_DO_NOT_MATCH": "Passwords do not match",
+   "PASSWORD_CHANGED_SUCCESSFULLY": "Password changed successfully",
+   "CHANGE_CONTACT": "Change Email & Mobile",
+   "API_INTEGRATION": "API Integration"
+  }
+ },
+ {
+  "url": "https://sso.jahez.net/auth/realms/admin/.well-known/openid-configuration",
+  "data": {
+   "issuer": "https://sso.jahez.net/auth/realms/admin",
+   "authorization_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/auth",
+   "token_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token",
+   "introspection_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token/introspect",
+   "userinfo_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/userinfo",
+   "end_session_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/logout",
+   "frontchannel_logout_session_supported": true,
+   "frontchannel_logout_supported": true,
+   "jwks_uri": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/certs",
+   "check_session_iframe": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/login-status-iframe.html",
+   "grant_types_supported": [
+    "authorization_code",
+    "implicit",
+    "refresh_token",
+    "password",
+    "client_credentials",
+    "urn:openid:params:grant-type:ciba",
+    "urn:ietf:params:oauth:grant-type:device_code"
+   ],
+   "acr_values_supported": [
+    "0",
+    "1"
+   ],
+   "response_types_supported": [
+    "code",
+    "none",
+    "id_token",
+    "token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+   ],
+   "subject_types_supported": [
+    "public",
+    "pairwise"
+   ],
+   "id_token_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+   ],
+   "id_token_encryption_alg_values_supported": [
+    "RSA-OAEP",
+    "RSA-OAEP-256",
+    "RSA1_5"
+   ],
+   "id_token_encryption_enc_values_supported": [
+    "A256GCM",
+    "A192GCM",
+    "A128GCM",
+    "A128CBC-HS256",
+    "A192CBC-HS384",
+    "A256CBC-HS512"
+   ],
+   "userinfo_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512",
+    "none"
+   ],
+   "userinfo_encryption_alg_values_supported": [
+    "RSA-OAEP",
+    "RSA-OAEP-256",
+    "RSA1_5"
+   ],
+   "userinfo_encryption_enc_values_supported": [
+    "A256GCM",
+    "A192GCM",
+    "A128GCM",
+    "A128CBC-HS256",
+    "A192CBC-HS384",
+    "A256CBC-HS512"
+   ],
+   "request_object_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512",
+    "none"
+   ],
+   "request_object_encryption_alg_values_supported": [
+    "RSA-OAEP",
+    "RSA-OAEP-256",
+    "RSA1_5"
+   ],
+   "request_object_encryption_enc_values_supported": [
+    "A256GCM",
+    "A192GCM",
+    "A128GCM",
+    "A128CBC-HS256",
+    "A192CBC-HS384",
+    "A256CBC-HS512"
+   ],
+   "response_modes_supported": [
+    "query",
+    "fragment",
+    "form_post",
+    "query.jwt",
+    "fragment.jwt",
+    "form_post.jwt",
+    "jwt"
+   ],
+   "registration_endpoint": "https://sso.jahez.net/auth/realms/admin/clients-registrations/openid-connect",
+   "token_endpoint_auth_methods_supported": [
+    "private_key_jwt",
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth",
+    "client_secret_jwt"
+   ],
+   "token_endpoint_auth_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+   ],
+   "introspection_endpoint_auth_methods_supported": [
+    "private_key_jwt",
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth",
+    "client_secret_jwt"
+   ],
+   "introspection_endpoint_auth_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+   ],
+   "authorization_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+   ],
+   "authorization_encryption_alg_values_supported": [
+    "RSA-OAEP",
+    "RSA-OAEP-256",
+    "RSA1_5"
+   ],
+   "authorization_encryption_enc_values_supported": [
+    "A256GCM",
+    "A192GCM",
+    "A128GCM",
+    "A128CBC-HS256",
+    "A192CBC-HS384",
+    "A256CBC-HS512"
+   ],
+   "claims_supported": [
+    "aud",
+    "sub",
+    "iss",
+    "auth_time",
+    "name",
+    "given_name",
+    "family_name",
+    "preferred_username",
+    "email",
+    "acr"
+   ],
+   "claim_types_supported": [
+    "normal"
+   ],
+   "claims_parameter_supported": true,
+   "scopes_supported": [
+    "openid",
+    "web-origins",
+    "jahez_admin_scope",
+    "address",
+    "roles",
+    "acr",
+    "microprofile-jwt",
+    "profile",
+    "phone",
+    "email",
+    "offline_access"
+   ],
+   "request_parameter_supported": true,
+   "request_uri_parameter_supported": true,
+   "require_request_uri_registration": true,
+   "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+   ],
+   "tls_client_certificate_bound_access_tokens": true,
+   "revocation_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/revoke",
+   "revocation_endpoint_auth_methods_supported": [
+    "private_key_jwt",
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth",
+    "client_secret_jwt"
+   ],
+   "revocation_endpoint_auth_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+   ],
+   "backchannel_logout_supported": true,
+   "backchannel_logout_session_supported": true,
+   "device_authorization_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/auth/device",
+   "backchannel_token_delivery_modes_supported": [
+    "poll",
+    "ping"
+   ],
+   "backchannel_authentication_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/ciba/auth",
+   "backchannel_authentication_request_signing_alg_values_supported": [
+    "PS384",
+    "ES384",
+    "RS384",
+    "ES256",
+    "RS256",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+   ],
+   "require_pushed_authorization_requests": false,
+   "pushed_authorization_request_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/par/request",
+   "mtls_endpoint_aliases": {
+    "token_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token",
+    "revocation_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/revoke",
+    "introspection_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token/introspect",
+    "device_authorization_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/auth/device",
+    "registration_endpoint": "https://sso.jahez.net/auth/realms/admin/clients-registrations/openid-connect",
+    "userinfo_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/userinfo",
+    "pushed_authorization_request_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/par/request",
+    "backchannel_authentication_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/ciba/auth"
+   },
+   "authorization_response_iss_parameter_supported": true
+  }
+ },
+ {
+  "url": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/certs",
+  "data": {
+   "keys": [
+    {
+     "kid": "aU-RqqxnTxqtluABNmdpafSI5-xMr6HaZ5ctZmDFqhQ",
+     "kty": "RSA",
+     "alg": "RSA-OAEP",
+     "use": "enc",
+     "n": "prq2J7hJRvkpqcPknHdiSjVM5_oWLHAxNp3Jq0KOQu-F_OnsvZK4SDANT64WoHnQx28RCoqMYR54UBXip4Pu3elnSWVX-1B0314njJwPVMpvio7eSPrkvMY6QCV55CJhzc6WJUI2V1ViwLELpbCPppQlQS6XRePBT6qLXO2SkVXmuk16ch6u5SyGoXRQio4MLQhPJvBCnoaGYHWkWUdrglONq-d14VHBPdG6maP0FPW1FN6KkrCu-uwzfRJix9FYXXpRIma_spDvctIxriKl8CaSA4EIGy-elbt-NszsumWNquqnKYtbQOtOTSPBlVrBtVEPpWgzvzWt09xUnkE3qw",
+     "e": "AQAB",
+     "x5c": [
+      "MIICmTCCAYECBgGFlwpB8TANBgkqhkiG9w0BAQsFADAQMQ4wDAYDVQQDDAVhZG1pbjAeFw0yMzAxMDkxNDU2NTBaFw0zMzAxMDkxNDU4MzBaMBAxDjAMBgNVBAMMBWFkbWluMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAprq2J7hJRvkpqcPknHdiSjVM5/oWLHAxNp3Jq0KOQu+F/OnsvZK4SDANT64WoHnQx28RCoqMYR54UBXip4Pu3elnSWVX+1B0314njJwPVMpvio7eSPrkvMY6QCV55CJhzc6WJUI2V1ViwLELpbCPppQlQS6XRePBT6qLXO2SkVXmuk16ch6u5SyGoXRQio4MLQhPJvBCnoaGYHWkWUdrglONq+d14VHBPdG6maP0FPW1FN6KkrCu+uwzfRJix9FYXXpRIma/spDvctIxriKl8CaSA4EIGy+elbt+NszsumWNquqnKYtbQOtOTSPBlVrBtVEPpWgzvzWt09xUnkE3qwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQANKJmtU8vWlXISsKxneTf6SgdxtNr42cliN25sMuPtyl2t4BE2Wvdrn2/r0vV3R7AjgPcGFcIxmp30toWfdVqbfvr//8MFFvgw7HvKfY4dRz4qX6fTWndh9WSIQ9sVB9SO6BkACmrksaiBNr3IvcO5dQP7cp2IZ5pCXCiooRsfC+8Liz4A59PK+pgdsvh860+37e/xns1Q66D+MzUNgqSy9kXGaBsN/Zuxvl03PP2vrUCns95sUjxuFCxPoHlrtXJqM4vN/0ylLEAECDHy3EyTnCSb21rdn+xC2B44Yzg4hTXf25I6KVoRmly/2TErRPRWFKJ+y/83r11xbLxwCV6V"
+     ],
+     "x5t": "KAISGh9sVcj3XF3O_vfuBpKztqA",
+     "x5t#S256": "oGCTQuRHfC6V60c5hoAzb5Lg0QBnpr6BS6y7TD_q544"
+    },
+    {
+     "kid": "73ngPHhx1ch_r0K9wGVuvpNCBWzWWlBpR_UkVmvtzxc",
+     "kty": "RSA",
+     "alg": "RS256",
+     "use": "sig",
+     "n": "uS26BfuigJeR5cbRoKjFRUbzMdxK0Xb1BA-h61Oq5mX6W8UIS3-Q-WYVxPaWiruJ7ygEBBvvbnx11bXwrR81AGOu5G9z7851a3VpqqCat8R43BylthjdEmbiH1pYhCbZdiXiTkPfw59r9Rn9lPo8JT5wCI3--MGc51nRcC1uNGdQeQwIN5shBjl8rmLRs3WCwNcE1KzXObGf8a8knyh2-rFc3j4sDC5v94rLGD21L_zKfScCF0U2qMR3V-Yj9Z9sEnxDwGemI_EtW4kiIcjWrfNQkqe8_8iMK1MbFksPelD9_2fUFA5oOyfy7DoXYDtmRXRyzP5Fo2ypqf-7tsyYnw",
+     "e": "AQAB",
+     "x5c": [
+      "MIICmTCCAYECBgGFlwpBpDANBgkqhkiG9w0BAQsFADAQMQ4wDAYDVQQDDAVhZG1pbjAeFw0yMzAxMDkxNDU2NDlaFw0zMzAxMDkxNDU4MjlaMBAxDjAMBgNVBAMMBWFkbWluMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuS26BfuigJeR5cbRoKjFRUbzMdxK0Xb1BA+h61Oq5mX6W8UIS3+Q+WYVxPaWiruJ7ygEBBvvbnx11bXwrR81AGOu5G9z7851a3VpqqCat8R43BylthjdEmbiH1pYhCbZdiXiTkPfw59r9Rn9lPo8JT5wCI3++MGc51nRcC1uNGdQeQwIN5shBjl8rmLRs3WCwNcE1KzXObGf8a8knyh2+rFc3j4sDC5v94rLGD21L/zKfScCF0U2qMR3V+Yj9Z9sEnxDwGemI/EtW4kiIcjWrfNQkqe8/8iMK1MbFksPelD9/2fUFA5oOyfy7DoXYDtmRXRyzP5Fo2ypqf+7tsyYnwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQB/V7zqc5EWeKmNHvzmksEwRiNEOHNtRtUdv6oItg5fOQf8iPj0XtrnVgCrBufEr4kn8unyg1njQV21ITNdtzMLA/a6Q2zfk2x7y42Krx5Zesmy1xvn5m+aJb5xzeEgn/dwDFwJHzolOXGHhN/fInLBfesTa7+e0LVIKdTUDMZ3pgyuvFQ9TnYMZubnop8z25LBabl3KFN2/VN71jidftA3hxOdqr1RjLqXfQZAYCLA958qpAujDfD1bFFA4k7LgSnFXvtvJyLGCdU/uFbCyT8NSF6M4+76+7k1fQnY8NUUtLb0gID9KtlqrJQ+32XXsQylqVJmcWc2If+gx9A+BuDA"
+     ],
+     "x5t": "1vOOPqwsmeXpw0Y0SFJzUHSYRqg",
+     "x5t#S256": "YbKWel19A0VUnZIT8uZxy7F-So04CT_cD53sI_gI_f4"
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/partner-portal/Restaurant-migrated/44505",
+  "data": {
+   "content": {
+    "isMigrated": true,
+    "isApproved": true
+   },
+   "statusCode": 200,
+   "message": "",
+   "isSuccess": true
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/partner-portal/restaurants/44505/classification-configuration",
+  "data": {
+   "partnerId": 44505,
+   "partnerName": "BEEFO - بيفو",
+   "restaurantType": 1,
+   "theme": 1
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/partner-portal/44505/is-not-umc",
+  "data": true
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/restaurantApi/api/restaurant/restaurant-features?restaurantId=44505",
+  "data": {
+   "totalElements": null,
+   "status": "OK",
+   "data": []
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/partner-portal/profile/restaurant",
+  "data": {
+   "content": {
+    "restaurantId": 44505,
+    "restaurantName": "BEEFO - بيفو",
+    "nameEn": "beefo",
+    "nameAr": "بيفو",
+    "logo": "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",
+    "email": null,
+    "mobile": "966544080148"
+   },
+   "statusCode": 200,
+   "message": "",
+   "isSuccess": true
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/menu-portal/categories?search=&pageSize=10&pageNumber=1",
+  "data": {
+   "content": {
+    "currency": "SAR",
+    "categoryList": [
+     {
+      "integrationId": "f8fcf570-cb52-4636-9143-124adba05104",
+      "arabicName": "العروض",
+      "englishName": "Offers",
+      "storeId": "44505",
+      "index": 1,
+      "status": 1,
+      "productTotalCount": 5,
+      "productPageSize": 10,
+      "productTotalPages": 0,
+      "productCurrentPage": 1,
+      "products": []
+     },
+     {
+      "integrationId": "292431",
+      "arabicName": "البرجر​",
+      "englishName": "Burger​",
+      "storeId": "44505",
+      "index": 2,
+      "status": 1,
+      "productTotalCount": 4,
+      "productPageSize": 10,
+      "productTotalPages": 0,
+      "productCurrentPage": 1,
+      "products": []
+     },
+     {
+      "integrationId": "292432",
+      "arabicName": "البطاطس​",
+      "englishName": "Fries​",
+      "storeId": "44505",
+      "index": 3,
+      "status": 1,
+      "productTotalCount": 3,
+      "productPageSize": 10,
+      "productTotalPages": 0,
+      "productCurrentPage": 1,
+      "products": []
+     },
+     {
+      "integrationId": "305797",
+      "arabicName": "الحلى​",
+      "englishName": "Sweets​",
+      "storeId": "44505",
+      "index": 4,
+      "status": 1,
+      "productTotalCount": 1,
+      "productPageSize": 10,
+      "productTotalPages": 0,
+      "productCurrentPage": 1,
+      "products": []
+     },
+     {
+      "integrationId": "292433",
+      "arabicName": "الصوصات​",
+      "englishName": "Sauces​",
+      "storeId": "44505",
+      "index": 5,
+      "status": 1,
+      "productTotalCount": 4,
+      "productPageSize": 10,
+      "productTotalPages": 0,
+      "productCurrentPage": 1,
+      "products": []
+     },
+     {
+      "integrationId": "292434",
+      "arabicName": "المشروبات​",
+      "englishName": "Beverages​",
+      "storeId": "44505",
+      "index": 6,
+      "status": 1,
+      "productTotalCount": 1,
+      "productPageSize": 10,
+      "productTotalPages": 0,
+      "productCurrentPage": 1,
+      "products": []
+     }
+    ],
+    "categoryTotalCount": 6,
+    "pageSize": 10,
+    "totalPages": 1,
+    "currentPage": 1
+   },
+   "statusCode": 200,
+   "message": null,
+   "fileName": null,
+   "fileContentBase64": null,
+   "contentType": null
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/menu-portal/menu-availability-slot",
+  "data": {
+   "content": [],
+   "statusCode": 200
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/menu-portal/menu-item",
+  "data": {
+   "content": [
+    {
+     "productId": "2713585",
+     "arabicName": " دبل بيفو",
+     "englishName": "Double Beefo ",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/49fc6107-b3d3-4fd7-9cae-087903b65585-MxM.webp",
+     "categoryId": "292431",
+     "categoryArabicName": "البرجر​",
+     "categoryEnglishName": "Burger​",
+     "price": 26,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713586",
+     "arabicName": "دجاج كرنشى",
+     "englishName": "Crunchy Beefo ",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/82f3418d-de4d-4112-8cc3-713638f84284-MxM.webp",
+     "categoryId": "292431",
+     "categoryArabicName": "البرجر​",
+     "categoryEnglishName": "Burger​",
+     "price": 26,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713587",
+     "arabicName": "بطاطس بيفو",
+     "englishName": "Fries ",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/93843fc1-b7bc-4208-aac8-5ba72dd0265a-MxM.webp",
+     "categoryId": "292432",
+     "categoryArabicName": "البطاطس​",
+     "categoryEnglishName": "Fries​",
+     "price": 11,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713588",
+     "arabicName": "بطاطس المرجان",
+     "englishName": "Mourjan Fries",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/16ac90f9-272f-4ad3-abdf-8e54e998b9c6-MxM.webp",
+     "categoryId": "292432",
+     "categoryArabicName": "البطاطس​",
+     "categoryEnglishName": "Fries​",
+     "price": 24,
+     "isHaveValidDiscount": false,
+     "status": 5
+    },
+    {
+     "productId": "2713589",
+     "arabicName": "بطاطس بالجبن",
+     "englishName": "Cheese Fries ",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/3148340e-1a0a-4f9f-bcb4-d8254623216a-MxM.webp",
+     "categoryId": "292432",
+     "categoryArabicName": "البطاطس​",
+     "categoryEnglishName": "Fries​",
+     "price": 17,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713590",
+     "arabicName": "Original Sauce - أوريجنال صوص",
+     "englishName": "Original Sauce - أوريجنال صوص",
+     "defaultImage": "46bc2147-9d23-4832-aee4-daaba20b8e63/8098fc4e-0097-420d-9460-17427c675af3.webp",
+     "categoryId": "292433",
+     "categoryArabicName": "الصوصات​",
+     "categoryEnglishName": "Sauces​",
+     "price": 4,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713591",
+     "arabicName": "Almorjan Sauce - المرجان صوص",
+     "englishName": "Almorjan Sauce - المرجان صوص",
+     "defaultImage": "46bc2147-9d23-4832-aee4-daaba20b8e63/68da0248-43ca-4563-9133-de7a63b8480d.webp",
+     "categoryId": "292433",
+     "categoryArabicName": "الصوصات​",
+     "categoryEnglishName": "Sauces​",
+     "price": 4,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713592",
+     "arabicName": "Garlic Parmesan - قارلك بارميزان",
+     "englishName": "Garlic Parmesan - قارلك بارميزان",
+     "defaultImage": "46bc2147-9d23-4832-aee4-daaba20b8e63/26c772fd-c5c2-482e-9437-adb7780184b0.webp",
+     "categoryId": "292433",
+     "categoryArabicName": "الصوصات​",
+     "categoryEnglishName": "Sauces​",
+     "price": 4,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713593",
+     "arabicName": "Fire Sauce - فاير صوص",
+     "englishName": "Fire Sauce - فاير صوص",
+     "defaultImage": "46bc2147-9d23-4832-aee4-daaba20b8e63/4a8654ba-01dc-4c61-a1b6-29ec01861117.webp",
+     "categoryId": "292433",
+     "categoryArabicName": "الصوصات​",
+     "categoryEnglishName": "Sauces​",
+     "price": 4,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2713594",
+     "arabicName": "Soft Drinks - مشروبات غازية",
+     "englishName": "Soft Drinks - مشروبات غازية",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/1f6952f8-4783-4068-8dc3-d75f843d66a8-MxM.webp",
+     "categoryId": "292434",
+     "categoryArabicName": "المشروبات​",
+     "categoryEnglishName": "Beverages​",
+     "price": 8,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "2894121",
+     "arabicName": "ماتيلدا كيك",
+     "englishName": "ماتيلدا كيك",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/8c50ba12-6310-47fb-8c52-4675717c7cb5-MxM.webp",
+     "categoryId": "305797",
+     "categoryArabicName": "الحلى​",
+     "categoryEnglishName": "Sweets​",
+     "price": 59,
+     "isHaveValidDiscount": false,
+     "status": 5
+    },
+    {
+     "productId": "a3bbeb71-a9e9-4a8a-b99f-f7c73c8bdc28",
+     "arabicName": "ترافل بيف",
+     "englishName": "Truffle beef",
+     "defaultImage": "46bc2147-9d23-4832-aee4-daaba20b8e63/bb0b6958-8052-461c-b365-c99b6b93edfa.webp",
+     "categoryId": "292431",
+     "categoryArabicName": "البرجر​",
+     "categoryEnglishName": "Burger​",
+     "price": 29,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "10d3dde2-e906-4bd4-a415-7ea59f067c86",
+     "arabicName": "ميبل سيراتشا برجر",
+     "englishName": "Maple Sriracha",
+     "defaultImage": "46bc2147-9d23-4832-aee4-daaba20b8e63/093629cc-2e6f-4fde-abe9-edb23785aa38.webp",
+     "categoryId": "292431",
+     "categoryArabicName": "البرجر​",
+     "categoryEnglishName": "Burger​",
+     "price": 29,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "ed4302ed-0304-4dec-9c1f-3d2a0e263532",
+     "arabicName": "كومبو كرنشي ميبل سيراتشا XL",
+     "englishName": "Crunchy Maple Sriracha Combo XL",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/5f1ae572-526d-43db-9cd6-4475858811b8-MxM.webp",
+     "categoryId": "f8fcf570-cb52-4636-9143-124adba05104",
+     "categoryArabicName": "العروض",
+     "categoryEnglishName": "Offers",
+     "price": 57,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "d600c84f-e0b5-40a1-90ec-f3e2b87021b6",
+     "arabicName": "عرض سوبر بيفو 🔥🔥",
+     "englishName": "Super Beefo Offer 🔥🔥",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/696a5ca9-6856-4cfa-a024-67c7d25dde3b-MxM.webp",
+     "categoryId": "f8fcf570-cb52-4636-9143-124adba05104",
+     "categoryArabicName": "العروض",
+     "categoryEnglishName": "Offers",
+     "price": 71,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "d30d8fc5-7e47-42af-a4f5-15ea30267ffb",
+     "arabicName": "ناشفيل كومبو كرنشي ",
+     "englishName": "Nashville Crunchy Combo",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/0efad63a-cd5d-4a91-a954-98f5b421d246-MxM.webp",
+     "categoryId": "f8fcf570-cb52-4636-9143-124adba05104",
+     "categoryArabicName": "العروض",
+     "categoryEnglishName": "Offers",
+     "price": 70,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "d5fe8773-0943-4ce6-9a3b-3c84201a808f",
+     "arabicName": "قصديرو ",
+     "englishName": "Qasdeero",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/cefb83be-8c49-41d2-ac5c-5acb0fb5a205-MxM.webp",
+     "categoryId": "f8fcf570-cb52-4636-9143-124adba05104",
+     "categoryArabicName": "العروض",
+     "categoryEnglishName": "Offers",
+     "price": 45,
+     "isHaveValidDiscount": false,
+     "status": 2
+    },
+    {
+     "productId": "12f83026-582f-46e2-8ba1-c1c71cee1ba4",
+     "arabicName": "قصديرو بلاك انجوس ميل ( جديدنا ✨✨🔥🔥)",
+     "englishName": "Qasdiro Black Angus Meal",
+     "defaultImage": "https://d2sdbeqrqgwwdu.cloudfront.net/46bc2147-9d23-4832-aee4-daaba20b8e63/17cb9115-c5e6-4205-915d-dbcd2e172ca6-MxM.webp",
+     "categoryId": "f8fcf570-cb52-4636-9143-124adba05104",
+     "categoryArabicName": "العروض",
+     "categoryEnglishName": "Offers",
+     "price": 84,
+     "isHaveValidDiscount": false,
+     "status": 2
+    }
+   ],
+   "statusCode": 200
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/menu-portal/menu-modifier?pageSize=10&pageNumber=1",
+  "data": {
+   "content": {
+    "currency": "SAR",
+    "modifiersList": [
+     {
+      "id": "16164627",
+      "arabicName": "اضف ​",
+      "englishName": "Add to ​",
+      "usedInProducts": [],
+      "status": 1,
+      "minimumOptions": 0,
+      "maximumOptions": 2,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": true,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "33505593",
+        "arabicName": "بصل مقلى​",
+        "englishName": "Fried Onion​",
+        "price": 4,
+        "status": 1,
+        "index": 0,
+        "isModifierOptionProduct": false,
+        "productStringId": null,
+        "metadataHolder": {
+         "calories": 0,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "33505591",
+        "arabicName": "بيكن​",
+        "englishName": "Bacon​",
+        "price": 5,
+        "status": 1,
+        "index": 0,
+        "isModifierOptionProduct": false,
+        "productStringId": null,
+        "metadataHolder": {
+         "calories": 0,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "33505592",
+        "arabicName": "هالبينو​",
+        "englishName": "Jalapeno​",
+        "price": 4,
+        "status": 1,
+        "index": 0,
+        "isModifierOptionProduct": false,
+        "productStringId": null,
+        "metadataHolder": {
+         "calories": 0,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "16164628",
+      "arabicName": "اضف ​",
+      "englishName": "Add to ​",
+      "usedInProducts": [],
+      "status": 1,
+      "minimumOptions": 0,
+      "maximumOptions": 2,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": true,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "33505595",
+        "arabicName": "هالبينو​",
+        "englishName": "Jalapeno​",
+        "price": 4,
+        "status": 1,
+        "index": 0,
+        "isModifierOptionProduct": false,
+        "productStringId": null,
+        "metadataHolder": {
+         "calories": 0,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "33505594",
+        "arabicName": "بيكن​",
+        "englishName": "Bacon​",
+        "price": 5,
+        "status": 1,
+        "index": 0,
+        "isModifierOptionProduct": false,
+        "productStringId": null,
+        "metadataHolder": {
+         "calories": 0,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "33505596",
+        "arabicName": "بصل مقلى​",
+        "englishName": "Fried Onion​",
+        "price": 4,
+        "status": 1,
+        "index": 0,
+        "isModifierOptionProduct": false,
+        "productStringId": null,
+        "metadataHolder": {
+         "calories": 0,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "ed63fade-13d7-43ef-9884-9d3fe5d8d81c",
+      "arabicName": "البرجر",
+      "englishName": "burger",
+      "usedInProducts": [
+       {
+        "productId": "d30d8fc5-7e47-42af-a4f5-15ea30267ffb",
+        "arabicName": "ناشفيل كومبو كرنشي ",
+        "englishName": "Nashville Crunchy Combo"
+       }
+      ],
+      "status": 1,
+      "minimumOptions": 1,
+      "maximumOptions": 1,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": false,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "ee1b8552-e641-4692-bd97-7b74e9243c39",
+        "arabicName": "ناشفيل برجر",
+        "englishName": "Nashville burger",
+        "price": 0,
+        "status": 1,
+        "index": 1,
+        "isModifierOptionProduct": true,
+        "productStringId": "",
+        "metadataHolder": {
+         "calories": 300,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "90a5a241-e61d-4171-863e-99fbdbc0f414",
+      "arabicName": "بطاطس ",
+      "englishName": "frise",
+      "usedInProducts": [
+       {
+        "productId": "d30d8fc5-7e47-42af-a4f5-15ea30267ffb",
+        "arabicName": "ناشفيل كومبو كرنشي ",
+        "englishName": "Nashville Crunchy Combo"
+       },
+       {
+        "productId": "12f83026-582f-46e2-8ba1-c1c71cee1ba4",
+        "arabicName": "قصديرو بلاك انجوس ميل ( جديدنا ✨✨🔥🔥)",
+        "englishName": "Qasdiro Black Angus Meal"
+       }
+      ],
+      "status": 1,
+      "minimumOptions": 1,
+      "maximumOptions": 1,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": false,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "6a8eb6c4-c85e-4bf4-88af-b624973cbc22",
+        "arabicName": "Fries - بطاطس بيفو",
+        "englishName": "Fries - بطاطس بيفو",
+        "price": 0,
+        "status": 1,
+        "index": 1,
+        "isModifierOptionProduct": true,
+        "productStringId": "2713587",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "671e7520-2c69-4bcb-9cba-775f1e0afa80",
+      "arabicName": "الصوص",
+      "englishName": "Sauce ",
+      "usedInProducts": [
+       {
+        "productId": "d30d8fc5-7e47-42af-a4f5-15ea30267ffb",
+        "arabicName": "ناشفيل كومبو كرنشي ",
+        "englishName": "Nashville Crunchy Combo"
+       }
+      ],
+      "status": 1,
+      "minimumOptions": 1,
+      "maximumOptions": 1,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": false,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "a231f3b8-528b-4013-b7e8-4721091fec5e",
+        "arabicName": "صوص العسل",
+        "englishName": "honey sauce",
+        "price": 0,
+        "status": 1,
+        "index": 5,
+        "isModifierOptionProduct": true,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "ddd9005f-8d83-460b-852d-628f552cb6be",
+        "arabicName": "Almorjan Sauce - المرجان صوص",
+        "englishName": "Almorjan Sauce - المرجان صوص",
+        "price": 0,
+        "status": 1,
+        "index": 2,
+        "isModifierOptionProduct": true,
+        "productStringId": "2713591",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "2abf1541-5687-445d-a9a3-8d9c4d680ec8",
+        "arabicName": "Original Sauce - أوريجنال صوص",
+        "englishName": "Original Sauce - أوريجنال صوص",
+        "price": 0,
+        "status": 1,
+        "index": 1,
+        "isModifierOptionProduct": true,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "4ad6a330-7b30-43b2-8538-a6a8888387c6",
+        "arabicName": "Garlic Parmesan - قارلك بارميزان",
+        "englishName": "Garlic Parmesan - قارلك بارميزان",
+        "price": 0,
+        "status": 1,
+        "index": 3,
+        "isModifierOptionProduct": true,
+        "productStringId": "2713592",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "ff18c191-0409-4a41-99e4-46361d389a87",
+        "arabicName": "Fire Sauce - فاير صوص",
+        "englishName": "Fire Sauce - فاير صوص",
+        "price": 0,
+        "status": 1,
+        "index": 4,
+        "isModifierOptionProduct": true,
+        "productStringId": "2713593",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "2732fa42-849b-4030-bb0b-02dd2027f50c",
+      "arabicName": "المشروبات ",
+      "englishName": "drinks",
+      "usedInProducts": [
+       {
+        "productId": "d30d8fc5-7e47-42af-a4f5-15ea30267ffb",
+        "arabicName": "ناشفيل كومبو كرنشي ",
+        "englishName": "Nashville Crunchy Combo"
+       },
+       {
+        "productId": "12f83026-582f-46e2-8ba1-c1c71cee1ba4",
+        "arabicName": "قصديرو بلاك انجوس ميل ( جديدنا ✨✨🔥🔥)",
+        "englishName": "Qasdiro Black Angus Meal"
+       }
+      ],
+      "status": 1,
+      "minimumOptions": 1,
+      "maximumOptions": 1,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": false,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "762e8236-eee2-42b0-99b7-89ffe8274fcb",
+        "arabicName": "ماء",
+        "englishName": "water",
+        "price": 0,
+        "status": 1,
+        "index": 6,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "0bb06b1b-dab9-417a-af88-fda187ac8695",
+        "arabicName": "ميرندا حمضيات",
+        "englishName": "Citrus",
+        "price": 0,
+        "status": 1,
+        "index": 3,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "39c64d2e-0446-4c67-9b0c-e1e1f471e1dc",
+        "arabicName": "بيبسي",
+        "englishName": "pepsi",
+        "price": 0,
+        "status": 1,
+        "index": 1,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "2072806e-a5c9-4648-b7b3-5c5821d6dc32",
+        "arabicName": "بدون مشروب",
+        "englishName": "without drink",
+        "price": 0,
+        "status": 1,
+        "index": 7,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "b4c57d43-d5e1-45b1-8f3a-f651f97d3724",
+        "arabicName": "بيبسي دايت",
+        "englishName": "pepsi dite",
+        "price": 0,
+        "status": 1,
+        "index": 2,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "4f8dde71-ed55-4af9-bb90-fb953c5659c0",
+        "arabicName": "ميرندا برتقال",
+        "englishName": "Miranda Orange",
+        "price": 0,
+        "status": 1,
+        "index": 4,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       },
+       {
+        "id": "e78b339e-c7ec-4791-bdf9-bf94b4cf8343",
+        "arabicName": "سفن اب",
+        "englishName": "7up",
+        "price": 0,
+        "status": 1,
+        "index": 5,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "d8502ea4-3afc-48f7-be40-ad85345a8211",
+      "arabicName": "صوص ماتيلدا",
+      "englishName": "Matilda Sauce",
+      "usedInProducts": [
+       {
+        "productId": "2894121",
+        "arabicName": "ماتيلدا كيك",
+        "englishName": "ماتيلدا كيك"
+       }
+      ],
+      "status": 1,
+      "minimumOptions": 0,
+      "maximumOptions": 4,
+      "maxQuantity": 4,
+      "isRequired": false,
+      "isMulti": true,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "9112c258-c7cf-47fb-8915-cf8ce8cd6564",
+        "arabicName": "صوص شوكلت",
+        "englishName": "Chocolate Sauce",
+        "price": 4,
+        "status": 1,
+        "index": 1,
+        "isModifierOptionProduct": true,
+        "productStringId": "",
+        "metadataHolder": {
+         "calories": 50,
+         "caloriesBurnRate": null,
+         "allergenIds": [],
+         "tagTypesIds": [],
+         "nutritionFactsIds": []
+        },
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     },
+     {
+      "id": "051bb7ff-e6cd-4561-ae0a-511d08a3a251",
+      "arabicName": "اختر قصديرو",
+      "englishName": "Qasdeero",
+      "usedInProducts": [
+       {
+        "productId": "12f83026-582f-46e2-8ba1-c1c71cee1ba4",
+        "arabicName": "قصديرو بلاك انجوس ميل ( جديدنا ✨✨🔥🔥)",
+        "englishName": "Qasdiro Black Angus Meal"
+       }
+      ],
+      "status": 1,
+      "minimumOptions": 1,
+      "maximumOptions": 1,
+      "maxQuantity": 1,
+      "isRequired": false,
+      "isMulti": false,
+      "isVisible": false,
+      "hiddenFromBranchesV2": [],
+      "modifierOptions": [
+       {
+        "id": "f38b629c-3b6d-4b48-b10f-679256f7b16c",
+        "arabicName": "قصديرو ",
+        "englishName": "Qasdeero",
+        "price": 0,
+        "status": 1,
+        "index": 1,
+        "isModifierOptionProduct": false,
+        "productStringId": "",
+        "metadataHolder": null,
+        "isVisible": false,
+        "hiddenFromBranchesV2": []
+       }
+      ]
+     }
+    ],
+    "totalCount": 8,
+    "pageSize": 10,
+    "totalPages": 1,
+    "currentPage": 1
+   },
+   "statusCode": 200,
+   "message": null,
+   "fileName": null,
+   "fileContentBase64": null,
+   "contentType": null
+  }
+ },
+ {
+  "url": "https://restaurant-portal.jahez.net/partnerApi/api/v1/partner-portal/salesforce-chat/portal-token",
+  "data": {
+   "content": {
+    "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6InNhbGVzZm9yY2Vfa2V5XzEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiIyMzM5MzgwNiIsImlzcyI6IkphaGV6LXNhbGVzZm9yY2UtSlNPTi1rZXktSXNzdWVyIiwiaWF0IjoxNzk3ODUzNzQ0LCJleHAiOjE3OTc4NTczNDQsInJlc3RhdXJhbnRJZCI6IjQ0NTA1IiwicGxhdGZvcm0iOiJwb3J0YWwifQ.iyv6Uh7vWBk8XMTahN-enrPaqjAvwiStRIP3Rg0L3hNbEjNi2yQ7ybLOvu4QhRdIGQr94NC6JkPykbrhLgBseMWVrGqXE7dZfRg1pVH4-ydBb6HHCmm-Z7aXbif2XGqFeqbB-y8kziZ1-fDh5lAXLyeeqEw4x8tAiBqwGuS9gb15gZZ657Qq7E_ZO-gKCUhNbV5Lucz_a3SMDKtNgXdeGfPmxiewdkvj38Qsgc4MviAKXBuetmaKV8yIA3bejsTPjDa98ztJ6PWEM_f789biJok37uXlUzzQqTdW7KasjC5AzOcTBNn4JMzrNfwh1txYawMKwUch1GcnattqFlYBGQ",
+    "expiresIn": 3600,
+    "expiresAt": "2026-12-21T12:49:04.3070486Z"
+   },
+   "statusCode": 200,
+   "message": "",
+   "isSuccess": true
   }
  }
 ]

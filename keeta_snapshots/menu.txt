@@ -1,4 +1,4 @@
-Brand
+Store
 Home
 Monitor my performance
 Performance
@@ -8,160 +8,24 @@ Financials
 Reviews
 Reports
 Manage my store
-Store status
-Settings
 Menu
+Store status
+Opening hours
+Settings
 Grow my business
 Traffic boost
 Promotion centre
 My promotions
 Explore my resources
 Academy
+Help centre
 Notifications
-Shawarma Um Ghaidaa
+Beefo
 Open
+Feedback
 0
 Was this course helpful to you?
 Yes
 No
 Notifications
 -----frame-----
-Items
-Modifiers
-Item status: All
-Preview
-Create item
-Categories
-Meals
-4
-Shawarma
-6
-Malfof
-1
-Fries
-2
-Sauces
-5
-Beverages
-4
-Make available
-Make unavailable
-Adjust pricing
-Bulk actions
-	
-	
-Items
-	Status	
-Delivery
-	
-Pickup
-	Action
- 
-	
- 
-	
- 
-	
- 
-	
- 
-	
- 
-	
- 
-
-
-	
-	
-كومبو الشاورما
-Recommended
-	
-	
-SAR
- 
-38.5
-SAR
- 
-55
-30% OFF
-In progress
-	
-SAR
- 
-39
-	
-Edit
-
-
-	
-	
-Delicious Combo
-Recommended
-Bestseller
-	
-	
-SAR
- 
-34.99
-SAR
- 
-42
-17% OFF
-In progress
-	
-SAR
- 
-42
-	
-Edit
-
-
-	
-	
-Saroukh Shawarma Mea
-Recommended
-	
-	
-SAR
- 
-24.8
-SAR
- 
-31
-20% OFF
-In progress
-	
-SAR
- 
-31
-	
-Edit
-
-
-	
-	
-Crispy Shawarma Meal
-	
-	
-SAR
- 
-32
-SAR
- 
-44
-27% OFF
-In progress
-	
-SAR
- 
-44
-	
-Edit
-Filter
-Reset
-Close
-Copy menu to other stores
-Bulk edit
-Bulk upload images
-Bulk create via Excel
-Batch create via OCR

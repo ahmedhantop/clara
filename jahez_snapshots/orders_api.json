@@ -1698,10 +1698,10 @@
    "COLUMNS": "Select Columns",
    "BANK_OFFERS_MENU_TITLE": "عروض البنوك",
    "CONTRIBUTION_HUB_MENU_TITLE": "مركز المساهمة",
-   "GENERIC_OFFERS_MENU_TITLE": "عروض",
+   "GENERIC_OFFERS_MENU_TITLE": "عروض السلة",
    "DELIVERY_OFFERS_MENU_TITLE": "عروض التوصيل",
    "COLLECTION_TIERS_MENU_TITLE": "نطاق المجموعة",
-   "SELF_ENROLLMENT_MENU_TITLE": "حملات التوصيل",
+   "SELF_ENROLLMENT_MENU_TITLE": "العروض",
    "+_ADD_RESTAURANT": "+ Add Restaurant",
    "ADD_NEW_COUPON": "Add New Coupon",
    "ADD_NEW_TYPE ": "Add New Type",
@@ -1766,7 +1766,7 @@
    "REFUND_DRIVER_WITH_BALANCE_BECAUSE_OF_RESTAURANT_FAULT": "تعويض المندوب برصيد بسبب خطأ في المطعم",
    "REFUSED_TO_DELIVER_THE_ORDER": "رفض تسليم الطلب",
    "REMOVE_THIS_ATTRIBUTE_GROUP_WILL_REMOVE_IT_FROM_PRIME_LIST": "Remove This Attribute Group Will Remove It From List",
-   "REQUIRED_FIELD": "This field is required",
+   "REQUIRED_FIELD": "هذا الحقل مطلوب",
    "RESTAURANT_BULK_REQUIRED": "Please Upload CSV File",
    "RESTAURANT_END_DATE_CANNOT_EXCEED_COUNTRY_END_DATE": "The end date of the restaurant offer cannot exceed the end date of the country offer.",
    "RESTAURANT_END_DATE_CANNOT_EXCEED_COUNTRY_START_DATE": "The end date of the restaurant offer cannot exceed the start date of the country offer.",
@@ -1849,6 +1849,7 @@
    "SECURITY_NOTICE_P2": "لن يطلب منك ممثلو جاهز أبداً فتح روابط خارج البوابة الرسمية للمطعم أو التطبيق لتحديث معلوماتك.",
    "SECURITY_NOTICE_P3": "ولأمانك، تأكد دائماً من أن أي تواصل رسمي يأتي من عنوان بريد إلكتروني ينتهي بـ “jahez.net”.",
    "PARTNER_LIST": "قائمة الشركاء",
+   "PARTNER_USERS": "مستخدمو الشركاء",
    "PARTNER_CONFIGRATIONS": "أعدادات الشركاء",
    "INTEGRATION_SETTINGS": "إعدادات الربط",
    "ROLE_MANAGEMENT": "إدارة الأدوار",
@@ -1860,7 +1861,19 @@
    "INVALID_INPUT_INJECTION_DETECTED": "تم اكتشاف إدخال غير صالح. يرجى إزالة أي وسوم HTML أو محتوى نصي مشبوه والمحاولة مرة أخرى.",
    "AREA_MANAGEMENT_MENU_TITLE": "إدارة المناطق",
    "CITY_MANAGEMENT_MENU_TITLE": "البلدان و المدن",
-   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "مناطق التسويق"
+   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "مناطق التسويق",
+   "FOODICS_INTEGRATION_HINT": "سجّل الدخول عبر Foodics لبدء الربط",
+   "LOGIN_TO_FOODICS": "تسجيل الدخول إلى Foodics",
+   "EMAILS_DO_NOT_MATCH": "البريد الإلكتروني غير متطابق",
+   "MOBILES_DO_NOT_MATCH": "رقم الجوال غير متطابق",
+   "CONTACT_UNVERIFIED_NOTICE": "سيصبح بريدك الإلكتروني ورقم جوالك غير موثّقين بعد التغيير.",
+   "DISCARD": "تجاهل",
+   "CONTACT_UPDATED_SUCCESSFULLY": "تم تحديث البريد الإلكتروني ورقم الجوال بنجاح",
+   "PASSWORD_POLICY_HINT": "٨ رموز على الأقل، وتشمل حرفاً كبيراً وحرفاً صغيراً ورقماً وأحد الرموز @#$%^&+=",
+   "PASSWORDS_DO_NOT_MATCH": "الرمز السري غير متطابق",
+   "PASSWORD_CHANGED_SUCCESSFULLY": "تم تغيير الرمز السري بنجاح",
+   "CHANGE_CONTACT": "تغيير البريد الإلكتروني والجوال",
+   "API_INTEGRATION": "تكامل API"
   }
  },
  {
@@ -2130,7 +2143,7 @@
    "OFFER_DEACTIVATED_SUCCESSFULLY": "Offer Deactivated successfully",
    "OFFER_DELETED_SUCCESSFULLY": "Offer Deleted successfully",
    "FILL_ALL_REQUIRED_FIELDS_TO_PROCEED": "Please fill out all required fields to proceed",
-   "REPEATE_NEW_EMAIL_IS_REQUIRED": "Repeate New Email IS Required",
+   "REPEATE_NEW_EMAIL_IS_REQUIRED": "Repeat New Email Is Required",
    "BRANH": "Branch",
    "SELECT_A_BRANCH": "Select A Branch",
    "BRANCH_IS_REQUIRED": "Branch Is Required",
@@ -2150,21 +2163,21 @@
    "THE_MIN_LENGTH_IS_8_CHARS": "The Min Length Is 8 Chars",
    "THE_MAX_LENGTH_IS_20_CHARS": "The Max Length Is 20 Chars",
    "THE_PASSWORD_IS_INVALID": "The Password Is Invalid",
-   "REPEATE_NEW_PASSWORD": "Repeate New Password",
-   "REPEATE_NEW_PASSWORD_IS_REQUIRED": "Repeate New Password Is Required",
+   "REPEATE_NEW_PASSWORD": "Repeat New Password",
+   "REPEATE_NEW_PASSWORD_IS_REQUIRED": "Repeat New Password Is Required",
    "CHANGE_EMAIL": "Change Email",
    "CURRENT_EMAIL": "Current Email",
    "NEW_EMAIL": "New Email",
    "NEW_EMAIL_IS_REQUIRED": "New Email Is Required",
    "NEW_EMAIL_IS_INVALID": "New Email Is Invalid",
-   "REPEATE_NEW_EMAIL": "Repeate New Email",
+   "REPEATE_NEW_EMAIL": "Repeat New Email",
    "CHANGE_MOBILE": "Change Mobile",
    "CURRENT_MOBILE": "Current Mobile",
    "NEW_MOBILE": "New Mobile",
-   "NEW_MOBILE_IS_REQUIRED": "NEW Mobile Is Required",
+   "NEW_MOBILE_IS_REQUIRED": "New Mobile Is Required",
    "NEW_MOBILE_IS_INVALID": "New Mobile Is Invalid",
-   "REPEATE_NEW_MOBILE": "Repeate New Mobile",
-   "REPEATE_NEW_MOBILE_IS_REQUIRED": "Repeate New Mobile Is Required",
+   "REPEATE_NEW_MOBILE": "Repeat New Mobile",
+   "REPEATE_NEW_MOBILE_IS_REQUIRED": "Repeat New Mobile Is Required",
    "NEW_CATEGORY": "New Category",
    "CATEGORY_NAME_[EN]": "Category Name [EN]",
    "PLEASE_ENTER_CATEGORY_NAME": "Please Enter Category Name",
@@ -3748,7 +3761,7 @@
    "GENERIC_OFFERS_MENU_TITLE": "Basket Offers",
    "DELIVERY_OFFERS_MENU_TITLE": "Delivery Offers",
    "COLLECTION_TIERS_MENU_TITLE": "Collection Tiers",
-   "SELF_ENROLLMENT_MENU_TITLE": "Self Enrollment",
+   "SELF_ENROLLMENT_MENU_TITLE": "Offers",
    "New": "New",
    "New Orders": "New Orders",
    "Out For Delivery": "Out For Delivery",
@@ -3808,6 +3821,7 @@
    "SECURITY_NOTICE_P2": "Jahez representatives will never ask you to open external links outside of the official restaurant portal or app to update your information.",
    "SECURITY_NOTICE_P3": "For your security, always verify that any official communication comes from an email address ending in “jahez.net”.",
    "PARTNER_LIST": "Partner List",
+   "PARTNER_USERS": "Partner Users",
    "PARTNER_CONFIGRATIONS": "Partner Configurations",
    "INTEGRATION_SETTINGS": "Integration Settings",
    "ROLE_MANAGEMENT": "Role Management",
@@ -3819,335 +3833,20 @@
    "INVALID_INPUT_INJECTION_DETECTED": "Invalid input detected. Please remove any HTML tags or script content and try again.",
    "AREA_MANAGEMENT_MENU_TITLE": "Zone Management",
    "CITY_MANAGEMENT_MENU_TITLE": "Country & Cities",
-   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "Marketing Zone"
-  }
- },
- {
-  "url": "https://sso.jahez.net/auth/realms/admin/.well-known/openid-configuration",
-  "data": {
-   "issuer": "https://sso.jahez.net/auth/realms/admin",
-   "authorization_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/auth",
-   "token_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token",
-   "introspection_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token/introspect",
-   "userinfo_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/userinfo",
-   "end_session_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/logout",
-   "frontchannel_logout_session_supported": true,
-   "frontchannel_logout_supported": true,
-   "jwks_uri": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/certs",
-   "check_session_iframe": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/login-status-iframe.html",
-   "grant_types_supported": [
-    "authorization_code",
-    "implicit",
-    "refresh_token",
-    "password",
-    "client_credentials",
-    "urn:openid:params:grant-type:ciba",
-    "urn:ietf:params:oauth:grant-type:device_code"
-   ],
-   "acr_values_supported": [
-    "0",
-    "1"
-   ],
-   "response_types_supported": [
-    "code",
-    "none",
-    "id_token",
-    "token",
-    "id_token token",
-    "code id_token",
-    "code token",
-    "code id_token token"
-   ],
-   "subject_types_supported": [
-    "public",
-    "pairwise"
-   ],
-   "id_token_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512"
-   ],
-   "id_token_encryption_alg_values_supported": [
-    "RSA-OAEP",
-    "RSA-OAEP-256",
-    "RSA1_5"
-   ],
-   "id_token_encryption_enc_values_supported": [
-    "A256GCM",
-    "A192GCM",
-    "A128GCM",
-    "A128CBC-HS256",
-    "A192CBC-HS384",
-    "A256CBC-HS512"
-   ],
-   "userinfo_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512",
-    "none"
-   ],
-   "userinfo_encryption_alg_values_supported": [
-    "RSA-OAEP",
-    "RSA-OAEP-256",
-    "RSA1_5"
-   ],
-   "userinfo_encryption_enc_values_supported": [
-    "A256GCM",
-    "A192GCM",
-    "A128GCM",
-    "A128CBC-HS256",
-    "A192CBC-HS384",
-    "A256CBC-HS512"
-   ],
-   "request_object_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512",
-    "none"
-   ],
-   "request_object_encryption_alg_values_supported": [
-    "RSA-OAEP",
-    "RSA-OAEP-256",
-    "RSA1_5"
-   ],
-   "request_object_encryption_enc_values_supported": [
-    "A256GCM",
-    "A192GCM",
-    "A128GCM",
-    "A128CBC-HS256",
-    "A192CBC-HS384",
-    "A256CBC-HS512"
-   ],
-   "response_modes_supported": [
-    "query",
-    "fragment",
-    "form_post",
-    "query.jwt",
-    "fragment.jwt",
-    "form_post.jwt",
-    "jwt"
-   ],
-   "registration_endpoint": "https://sso.jahez.net/auth/realms/admin/clients-registrations/openid-connect",
-   "token_endpoint_auth_methods_supported": [
-    "private_key_jwt",
-    "client_secret_basic",
-    "client_secret_post",
-    "tls_client_auth",
-    "client_secret_jwt"
-   ],
-   "token_endpoint_auth_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512"
-   ],
-   "introspection_endpoint_auth_methods_supported": [
-    "private_key_jwt",
-    "client_secret_basic",
-    "client_secret_post",
-    "tls_client_auth",
-    "client_secret_jwt"
-   ],
-   "introspection_endpoint_auth_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512"
-   ],
-   "authorization_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512"
-   ],
-   "authorization_encryption_alg_values_supported": [
-    "RSA-OAEP",
-    "RSA-OAEP-256",
-    "RSA1_5"
-   ],
-   "authorization_encryption_enc_values_supported": [
-    "A256GCM",
-    "A192GCM",
-    "A128GCM",
-    "A128CBC-HS256",
-    "A192CBC-HS384",
-    "A256CBC-HS512"
-   ],
-   "claims_supported": [
-    "aud",
-    "sub",
-    "iss",
-    "auth_time",
-    "name",
-    "given_name",
-    "family_name",
-    "preferred_username",
-    "email",
-    "acr"
-   ],
-   "claim_types_supported": [
-    "normal"
-   ],
-   "claims_parameter_supported": true,
-   "scopes_supported": [
-    "openid",
-    "web-origins",
-    "jahez_admin_scope",
-    "address",
-    "roles",
-    "acr",
-    "microprofile-jwt",
-    "profile",
-    "phone",
-    "email",
-    "offline_access"
-   ],
-   "request_parameter_supported": true,
-   "request_uri_parameter_supported": true,
-   "require_request_uri_registration": true,
-   "code_challenge_methods_supported": [
-    "plain",
-    "S256"
-   ],
-   "tls_client_certificate_bound_access_tokens": true,
-   "revocation_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/revoke",
-   "revocation_endpoint_auth_methods_supported": [
-    "private_key_jwt",
-    "client_secret_basic",
-    "client_secret_post",
-    "tls_client_auth",
-    "client_secret_jwt"
-   ],
-   "revocation_endpoint_auth_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "HS256",
-    "HS512",
-    "ES256",
-    "RS256",
-    "HS384",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512"
-   ],
-   "backchannel_logout_supported": true,
-   "backchannel_logout_session_supported": true,
-   "device_authorization_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/auth/device",
-   "backchannel_token_delivery_modes_supported": [
-    "poll",
-    "ping"
-   ],
-   "backchannel_authentication_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/ciba/auth",
-   "backchannel_authentication_request_signing_alg_values_supported": [
-    "PS384",
-    "ES384",
-    "RS384",
-    "ES256",
-    "RS256",
-    "ES512",
-    "PS256",
-    "PS512",
-    "RS512"
-   ],
-   "require_pushed_authorization_requests": false,
-   "pushed_authorization_request_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/par/request",
-   "mtls_endpoint_aliases": {
-    "token_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token",
-    "revocation_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/revoke",
-    "introspection_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/token/introspect",
-    "device_authorization_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/auth/device",
-    "registration_endpoint": "https://sso.jahez.net/auth/realms/admin/clients-registrations/openid-connect",
-    "userinfo_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/userinfo",
-    "pushed_authorization_request_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/par/request",
-    "backchannel_authentication_endpoint": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/ext/ciba/auth"
-   },
-   "authorization_response_iss_parameter_supported": true
-  }
- },
- {
-  "url": "https://sso.jahez.net/auth/realms/admin/protocol/openid-connect/certs",
-  "data": {
-   "keys": [
-    {
-     "kid": "aU-RqqxnTxqtluABNmdpafSI5-xMr6HaZ5ctZmDFqhQ",
-     "kty": "RSA",
-     "alg": "RSA-OAEP",
-     "use": "enc",
-     "n": "prq2J7hJRvkpqcPknHdiSjVM5_oWLHAxNp3Jq0KOQu-F_OnsvZK4SDANT64WoHnQx28RCoqMYR54UBXip4Pu3elnSWVX-1B0314njJwPVMpvio7eSPrkvMY6QCV55CJhzc6WJUI2V1ViwLELpbCPppQlQS6XRePBT6qLXO2SkVXmuk16ch6u5SyGoXRQio4MLQhPJvBCnoaGYHWkWUdrglONq-d14VHBPdG6maP0FPW1FN6KkrCu-uwzfRJix9FYXXpRIma_spDvctIxriKl8CaSA4EIGy-elbt-NszsumWNquqnKYtbQOtOTSPBlVrBtVEPpWgzvzWt09xUnkE3qw",
-     "e": "AQAB",
-     "x5c": [
-      "MIICmTCCAYECBgGFlwpB8TANBgkqhkiG9w0BAQsFADAQMQ4wDAYDVQQDDAVhZG1pbjAeFw0yMzAxMDkxNDU2NTBaFw0zMzAxMDkxNDU4MzBaMBAxDjAMBgNVBAMMBWFkbWluMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAprq2J7hJRvkpqcPknHdiSjVM5/oWLHAxNp3Jq0KOQu+F/OnsvZK4SDANT64WoHnQx28RCoqMYR54UBXip4Pu3elnSWVX+1B0314njJwPVMpvio7eSPrkvMY6QCV55CJhzc6WJUI2V1ViwLELpbCPppQlQS6XRePBT6qLXO2SkVXmuk16ch6u5SyGoXRQio4MLQhPJvBCnoaGYHWkWUdrglONq+d14VHBPdG6maP0FPW1FN6KkrCu+uwzfRJix9FYXXpRIma/spDvctIxriKl8CaSA4EIGy+elbt+NszsumWNquqnKYtbQOtOTSPBlVrBtVEPpWgzvzWt09xUnkE3qwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQANKJmtU8vWlXISsKxneTf6SgdxtNr42cliN25sMuPtyl2t4BE2Wvdrn2/r0vV3R7AjgPcGFcIxmp30toWfdVqbfvr//8MFFvgw7HvKfY4dRz4qX6fTWndh9WSIQ9sVB9SO6BkACmrksaiBNr3IvcO5dQP7cp2IZ5pCXCiooRsfC+8Liz4A59PK+pgdsvh860+37e/xns1Q66D+MzUNgqSy9kXGaBsN/Zuxvl03PP2vrUCns95sUjxuFCxPoHlrtXJqM4vN/0ylLEAECDHy3EyTnCSb21rdn+xC2B44Yzg4hTXf25I6KVoRmly/2TErRPRWFKJ+y/83r11xbLxwCV6V"
-     ],
-     "x5t": "KAISGh9sVcj3XF3O_vfuBpKztqA",
-     "x5t#S256": "oGCTQuRHfC6V60c5hoAzb5Lg0QBnpr6BS6y7TD_q544"
-    },
-    {
-     "kid": "73ngPHhx1ch_r0K9wGVuvpNCBWzWWlBpR_UkVmvtzxc",
-     "kty": "RSA",
-     "alg": "RS256",
-     "use": "sig",
-     "n": "uS26BfuigJeR5cbRoKjFRUbzMdxK0Xb1BA-h61Oq5mX6W8UIS3-Q-WYVxPaWiruJ7ygEBBvvbnx11bXwrR81AGOu5G9z7851a3VpqqCat8R43BylthjdEmbiH1pYhCbZdiXiTkPfw59r9Rn9lPo8JT5wCI3--MGc51nRcC1uNGdQeQwIN5shBjl8rmLRs3WCwNcE1KzXObGf8a8knyh2-rFc3j4sDC5v94rLGD21L_zKfScCF0U2qMR3V-Yj9Z9sEnxDwGemI_EtW4kiIcjWrfNQkqe8_8iMK1MbFksPelD9_2fUFA5oOyfy7DoXYDtmRXRyzP5Fo2ypqf-7tsyYnw",
-     "e": "AQAB",
-     "x5c": [
-      "MIICmTCCAYECBgGFlwpBpDANBgkqhkiG9w0BAQsFADAQMQ4wDAYDVQQDDAVhZG1pbjAeFw0yMzAxMDkxNDU2NDlaFw0zMzAxMDkxNDU4MjlaMBAxDjAMBgNVBAMMBWFkbWluMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuS26BfuigJeR5cbRoKjFRUbzMdxK0Xb1BA+h61Oq5mX6W8UIS3+Q+WYVxPaWiruJ7ygEBBvvbnx11bXwrR81AGOu5G9z7851a3VpqqCat8R43BylthjdEmbiH1pYhCbZdiXiTkPfw59r9Rn9lPo8JT5wCI3++MGc51nRcC1uNGdQeQwIN5shBjl8rmLRs3WCwNcE1KzXObGf8a8knyh2+rFc3j4sDC5v94rLGD21L/zKfScCF0U2qMR3V+Yj9Z9sEnxDwGemI/EtW4kiIcjWrfNQkqe8/8iMK1MbFksPelD9/2fUFA5oOyfy7DoXYDtmRXRyzP5Fo2ypqf+7tsyYnwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQB/V7zqc5EWeKmNHvzmksEwRiNEOHNtRtUdv6oItg5fOQf8iPj0XtrnVgCrBufEr4kn8unyg1njQV21ITNdtzMLA/a6Q2zfk2x7y42Krx5Zesmy1xvn5m+aJb5xzeEgn/dwDFwJHzolOXGHhN/fInLBfesTa7+e0LVIKdTUDMZ3pgyuvFQ9TnYMZubnop8z25LBabl3KFN2/VN71jidftA3hxOdqr1RjLqXfQZAYCLA958qpAujDfD1bFFA4k7LgSnFXvtvJyLGCdU/uFbCyT8NSF6M4+76+7k1fQnY8NUUtLb0gID9KtlqrJQ+32XXsQylqVJmcWc2If+gx9A+BuDA"
-     ],
-     "x5t": "1vOOPqwsmeXpw0Y0SFJzUHSYRqg",
-     "x5t#S256": "YbKWel19A0VUnZIT8uZxy7F-So04CT_cD53sI_gI_f4"
-    }
-   ]
+   "MARKETING_AREA_MANAGEMENT_MENU_TITLE": "Marketing Zone",
+   "FOODICS_INTEGRATION_HINT": "Login with Foodics to start the integration",
+   "LOGIN_TO_FOODICS": "Login to Foodics",
+   "EMAILS_DO_NOT_MATCH": "Emails do not match",
+   "MOBILES_DO_NOT_MATCH": "Mobile numbers do not match",
+   "CONTACT_UNVERIFIED_NOTICE": "Your email and mobile number will be marked as unverified after the change.",
+   "DISCARD": "Discard",
+   "CONTACT_UPDATED_SUCCESSFULLY": "Email and mobile updated successfully",
+   "NEW_PASSWORD": "New Password",
+   "PASSWORD_POLICY_HINT": "At least 8 characters, with an uppercase letter, a lowercase letter, a number and one of @#$%^&+=",
+   "PASSWORDS_DO_NOT_MATCH": "Passwords do not match",
+   "PASSWORD_CHANGED_SUCCESSFULLY": "Password changed successfully",
+   "CHANGE_CONTACT": "Change Email & Mobile",
+   "API_INTEGRATION": "API Integration"
   }
  }
 ]
