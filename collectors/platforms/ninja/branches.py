@@ -3,7 +3,7 @@ import re, time
 from collectors.common.store import save_branches, register_branch_alias
 from collectors.platforms.ninja.config import BASE, SNAP, nav_links
 from collectors.platforms.ninja.core import goto, open_item, read_tables, save_debug
-from collectors.platforms.ninja.menu import next_page, page_signature
+from collectors.platforms.ninja.menu import next_page
 
 BRANCHES_RE = re.compile(r"^branches$|الفروع", re.I)
 

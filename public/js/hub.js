@@ -81,12 +81,35 @@ const AR = {
   'est. earnings': 'الأرباح التقديرية', 'valid orders': 'الطلبات الصحيحة', 'open stores': 'المتاجر المفتوحة',
   'Food cost dialog': 'تكلفة الطعام', 'Language': 'اللغة', 'Select Language': 'اختر اللغة', 'Click to change the name': 'اضغط لتغيير الاسم',
   'Notifications': 'الإشعارات', 'No new notifications.': 'لا توجد إشعارات جديدة.', 'New order': 'طلب جديد',
+  'Previous': 'السابق', 'Next': 'التالي', 'Pages': 'الصفحات', 'Rows per page': 'عدد السطور في الصفحة',
+  'Products': 'المنتجات', 'Add-ons': 'الإضافات', 'Add-on': 'الإضافة', 'Group': 'المجموعة',
+  'Loading products…': 'جارٍ تحميل المنتجات…', 'Loading add-ons…': 'جارٍ تحميل الإضافات…',
+  'No products have been collected yet.': 'لم يتم جمع أي منتجات بعد.',
+  'No products match these filters.': 'لا توجد منتجات تطابق هذه الفلاتر.',
+  'Search by item name or category': 'ابحث باسم الصنف أو التصنيف', 'Restaurant': 'المطعم', 'All restaurants': 'كل المطاعم',
+  'Search restaurants': 'ابحث عن مطعم', 'All categories': 'كل التصنيفات', 'Search categories': 'ابحث عن تصنيف', 'No categories yet.': 'لا توجد تصنيفات بعد.',
+  'Price (SAR)': 'السعر (ر.س)', 'Lowest price': 'أقل سعر', 'Highest price': 'أعلى سعر', 'Min': 'من', 'Max': 'إلى', 'Discounted only': 'المخفّض فقط',
+  'Default order': 'الترتيب الأصلي', 'Name: A to Z': 'الاسم: أبجديًا', 'Sort by': 'الترتيب', 'Delivery app': 'تطبيق التوصيل', 'Price: low to high': 'السعر: من الأقل للأعلى', 'Price: high to low': 'السعر: من الأعلى للأقل',
+  'Clear all filters': 'مسح كل الفلاتر', 'Remove this filter': 'إزالة هذا الفلتر',
+  'No add-ons have been collected for Ninja yet.': 'لم يتم جمع إضافات نينجا بعد.',
+  'Could not load the products. Check your connection and permissions.': 'تعذّر تحميل المنتجات. تأكد من الاتصال والصلاحيات.',
+  'Could not load the add-ons. Check your connection and permissions.': 'تعذّر تحميل الإضافات. تأكد من الاتصال والصلاحيات.',
   'Refund request': 'طلب استرجاع', 'Orders in progress': 'طلبات قيد التنفيذ', 'Refunds pending': 'مرتجعات قيد المراجعة',
 };
 const P_AR = n => AR[n] || n;
 const AR_PATTERNS = [
   [/^SAR (-?[\d,]+(?:\.\d+)?)$/, m => `${m[1]} ر.س`],
   [/^All (\d+)$/, m => `الكل ${m[1]}`],
+  // Products page
+  [/^(\d+) products$/, m => `عدد المنتجات: ${m[1]}`],
+  [/^(\d+) of (\d+) products$/, m => `${m[1]} من أصل ${m[2]} منتج`],
+  [/^(\d+) branches chosen$/, m => `${m[1]} فروع مختارة`],
+  [/^From ([\d.]+) SAR$/, m => `من ${m[1]} ر.س`],
+  [/^Up to ([\d.]+) SAR$/, m => `حتى ${m[1]} ر.س`],
+  [/^(\d+) to (\d+) of (\d+)$/, m => `${m[1]} إلى ${m[2]} من أصل ${m[3]}`],
+  [/^(\d+) of (\d+) branches$/, m => `الفروع: ${m[1]} من ${m[2]}`],
+  [/^Show (\d+) branch(?:es)?$/, m => `عرض ${m[1]} فرع`],
+  [/^No products have been collected for (Keeta|HungerStation|Jahez|Ninja) yet\.$/, m => `لم يتم جمع منتجات ${P_AR(m[1])} بعد.`],
   [/^(\d+)% off$/, m => `خصم ${m[1]}٪`],
   [/^(Keeta|HungerStation|Jahez|Ninja): (.+)$/, m => `${P_AR(m[1])}: ${trAr(m[2])}`],
   [/^(Keeta|HungerStation|Jahez|Ninja) · (.+)$/, m => `${P_AR(m[1])} · ${trAr(m[2])}`],
@@ -382,6 +405,57 @@ try {
   restFilter = localStorage.getItem('hubRest') || 'all';
   branchFilter = localStorage.getItem('hubBranch') || 'all';
 } catch (e) {}
+// ---------- pages under a long table (Products) ----------
+const PAGE_SIZES = [10, 20, 50], pageAt = {};
+let pageSize = 20;
+try { const n = Number(localStorage.getItem('hubPageSize')); if (PAGE_SIZES.includes(n)) pageSize = n; } catch (e) {}
+// Puts one page of `rows` in `tbody` and returns the bar with the page buttons. `key` names the table. A new `sig`
+// (another filter or tab) goes back to page 1; a live refresh keeps the page.
+function paged(key, sig, rows, tbody, makeRow) {
+  const at = pageAt[key] && pageAt[key].sig === sig ? pageAt[key] : (pageAt[key] = { sig, page: 1 });
+  const bar = el('nav', 'pager');
+  bar.setAttribute('aria-label', 'Pages');
+  const draw = moved => {
+    const pages = Math.max(1, Math.ceil(rows.length / pageSize));
+    at.page = Math.min(Math.max(1, at.page), pages);
+    const from = (at.page - 1) * pageSize, part = rows.slice(from, from + pageSize);
+    tbody.innerHTML = '';
+    part.forEach(r => tbody.appendChild(makeRow(r)));
+    bar.innerHTML = '';
+    bar.hidden = rows.length <= PAGE_SIZES[0];
+    if (bar.hidden) return;
+    const go = n => { at.page = n; draw(true); };
+    const step = (label, n) => { const b = el('button', 'pager-step', label); b.type = 'button'; b.disabled = n < 1 || n > pages; b.onclick = () => go(n); return b; };
+    const nums = el('div', 'pager-nums');
+    nums.appendChild(step('Previous', at.page - 1));
+    let last = 0;
+    for (let n = 1; n <= pages; n++) {
+      if (n !== 1 && n !== pages && Math.abs(n - at.page) > 1) continue;
+      if (n - last > 1) nums.appendChild(el('span', 'pager-gap', '…'));
+      const b = el('button', n === at.page ? 'active' : '', String(n)); b.type = 'button';
+      if (n === at.page) b.setAttribute('aria-current', 'page');
+      b.onclick = () => go(n); nums.appendChild(b); last = n;
+    }
+    nums.appendChild(step('Next', at.page + 1));
+    const size = el('label', 'pager-size'), sel = document.createElement('select');
+    PAGE_SIZES.forEach(n => sel.appendChild(new Option(n, n))); sel.value = pageSize;
+    sel.onchange = () => {
+      pageSize = Number(sel.value); at.page = Math.floor(from / pageSize) + 1;
+      try { localStorage.setItem('hubPageSize', pageSize); } catch (e) {}
+      draw(true);
+    };
+    size.append(el('span', '', 'Rows per page'), sel);
+    bar.append(el('span', 'pager-info', `${from + 1} to ${from + part.length} of ${rows.length}`), nums, size);
+    if (moved) {
+      const table = tbody.closest('table');
+      if (table.getBoundingClientRect().top < 0) table.scrollIntoView({ block: 'start' });
+      bar.querySelector('[aria-current]').focus({ preventScroll: true });
+    }
+  };
+  draw(false);
+  return bar;
+}
+
 const CITY_SPLIT = /\s+[-–]\s*/;
 function rawRest(r) {
   let s = String(r.restaurant || '').trim();
@@ -481,30 +555,33 @@ function branchMatch(r) {
   if (Array.isArray(r.branches) && r.branches.some(x => branchSet.has(x))) return true;
   return !!restOf(r) && [...branchSet].some(n => restOf({ branch: n }) === restOf(r));
 }
-function branchMulti(options) {
+function branchMulti(options, { chosen = branchSet, needOne = false, text = {} } = {}) {
+  const T = { count: (n, all) => `${n}/${all} branches`, search: 'Search branch name', all: 'Select all',
+              showAll: 'Show all branches', confirm: n => `Confirm (${n})`, ...text };
   const valid = options.filter(Boolean);
-  const draft = new Set(branchSet.size ? valid.filter(b => branchSet.has(b)) : valid);
-  const wrap = el('div', 'dd' + (branchSet.size ? ' dd-on' : ''));
+  const draft = new Set(chosen.size ? valid.filter(b => chosen.has(b)) : valid);
+  const wrap = el('div', 'dd' + (chosen.size ? ' dd-on' : ''));
   const btn = el('button', 'dd-btn'); btn.type = 'button';
-  btn.append(el('span', 'dd-val', `${draft.size}/${valid.length} branches`), el('span', 'dd-caret', '▾'));
+  btn.append(el('span', 'dd-val', T.count(draft.size, valid.length)), el('span', 'dd-caret', '▾'));
   const confirmBtn = el('button', 'bm-confirm'); confirmBtn.type = 'button';
 
   const buildPanel = () => {
     const panel = el('div', 'dd-panel bm-panel');
-    const q = el('input', 'dd-search'); q.placeholder = 'Search branch name'; q.dir = 'auto';
+    const q = el('input', 'dd-search'); q.placeholder = T.search; q.dir = 'auto';
     const allRow = el('label', 'bm-row');
     const allCb = document.createElement('input'); allCb.type = 'checkbox';
-    allRow.append(allCb, el('span', '', 'Select all'));
+    allRow.append(allCb, el('span', '', T.all));
     const list = el('div', 'bm-list');
     const foot = el('div', 'bm-foot');
-    const showAll = el('button', 'bm-all', 'Show all branches'); showAll.type = 'button';
+    const showAll = el('button', 'bm-all', T.showAll); showAll.type = 'button';
     foot.append(showAll, confirmBtn);
 
     const shown = () => valid.filter(b => !q.value.trim() || b.toLowerCase().includes(q.value.trim().toLowerCase()));
     const sync = () => {
       const sh = shown();
       allCb.checked = sh.length > 0 && sh.every(b => draft.has(b));
-      confirmBtn.textContent = `Confirm (${draft.size})`;
+      confirmBtn.textContent = T.confirm(draft.size);
+      confirmBtn.disabled = needOne && !draft.size;
     };
     const draw = () => {
       list.innerHTML = '';
@@ -521,11 +598,11 @@ function branchMulti(options) {
     allCb.onchange = () => { shown().forEach(b => allCb.checked ? draft.add(b) : draft.delete(b)); draw(); };
     q.oninput = draw;
     confirmBtn.onclick = () => {
-      branchSet.clear();
-      if (draft.size && draft.size < valid.length) draft.forEach(b => branchSet.add(b));
+      chosen.clear();
+      if (draft.size && draft.size < valid.length) draft.forEach(b => chosen.add(b));
       openDD = null; render();
     };
-    showAll.onclick = () => { branchSet.clear(); openDD = null; render(); };
+    showAll.onclick = () => { chosen.clear(); openDD = null; render(); };
     panel.append(q, allRow, list, foot);
     draw();
     setTimeout(() => q.focus(), 0);
@@ -582,8 +659,10 @@ function buildPlaceFilter() {
       if (openDD && !e.target.closest('.dd')) { openDD = null; buildPlaceFilter(); }
     });
   }
+  bar.classList.toggle('pf', view === 'products');
   bar.style.display = (view === 'keeta' || view === 'register' || EXEC_VIEWS.includes(view)) ? 'none' : '';
   if (openDD) return;
+  if (view === 'products') { buildProductFilter(bar); return; }
   const { rests, branches } = placeOptions();
   bar.innerHTML = '';
   bar.append(
@@ -634,6 +713,199 @@ function dropdown(key, allLabel, searchLabel, current, options, emptyText, onPic
   };
   wrap.appendChild(btn);
   return wrap;
+}
+// ---------- Products page: stores and branches ----------
+// Only the Products page uses this. The other pages keep restOf() and their own filter.
+let productStore = 'all', productCat = 'all', productSale = false, productSort = '';
+let productQuery = '', productMin = '', productMax = '';   // as typed
+const productBranches = new Set();
+function clearProductPlace() { productStore = 'all'; productCat = 'all'; productBranches.clear(); }
+function clearProductFilters() { clearProductPlace(); productSale = false; productQuery = productMin = productMax = ''; }
+const ownStoreName = r => r.ownStore === undefined ? r.restaurant : r.ownStore;
+// The brand inside a portal name: "Beefo | Try the new ... (city)", "Burger Diwany - Mecca - Al-Awali" -> what comes first.
+const BRAND_MARK = /\s+[-–]\s*|\s*\||\s*[(（]/;
+function brandPart(t) { return String(t || '').trim().split(BRAND_MARK)[0].trim(); }
+// Spelling, letter case and word order do not make another brand ("Diwaniya Burger" = "Burger Diwany").
+const brandKey = t => (String(t || '').toLowerCase().match(/[\p{L}\p{N}]+/gu) || []).sort().join('');
+function sameBrand(a, b) {
+  if (a === b) return true;
+  const len = Math.min(a.length, b.length), max = len >= 12 ? 2 : len >= 6 ? 1 : 0;
+  if (!max || Math.abs(a.length - b.length) > max) return false;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++)
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length] <= max;
+}
+let brandNames = [], storeLabel = {}, branchStore = {};   // names the portals write, spelling -> shown name, branch id -> store
+function knownBrand(text) {
+  const t = String(text || '').trim(), low = t.toLowerCase();
+  const hit = brandNames.find(b => low.startsWith(b.toLowerCase()) && !/[\p{L}\p{N}]/u.test(low.charAt(b.length)));
+  return hit ? t.slice(0, hit.length) : '';
+}
+// A branch name that is only a place ("Naseem") is not a brand.
+function brandInBranch(text) { return knownBrand(text) || (BRAND_MARK.test(String(text || '').trim()) ? brandPart(text) : ''); }
+function buildProductStores() {
+  const recs = [...orders, ...refunds];
+  brandNames = [...new Set([...recs, ...menuItems].map(r => brandPart(ownStoreName(r))).filter(Boolean))].sort((a, b) => b.length - a.length);
+  const places = {};                                    // spelling -> the branches that use it
+  const note = (name, place) => { if (name) { const p = places[name] = places[name] || new Set(); if (place) p.add(place); } };
+  brandNames.forEach(n => note(n));
+  recs.forEach(r => note(brandPart(r.restaurant) || brandInBranch(r.branch), r.branchId));
+  branchDocs.forEach(b => note(brandInBranch(b.name), b.storeId));
+  const groups = {};
+  Object.entries(places).forEach(([name, p]) => {
+    const k = brandKey(name), g = groups[k] = groups[k] || { k, n: 0, names: [] };
+    g.n += p.size; g.names.push([name, p.size]);
+  });
+  const brands = [];
+  Object.values(groups).sort((a, b) => b.n - a.n || a.k.localeCompare(b.k)).forEach(g => {
+    const same = brands.find(b => b.keys.some(k => sameBrand(k, g.k)));
+    if (same) { same.keys.push(g.k); same.names.push(...g.names); return; }
+    brands.push({ keys: [g.k], names: [...g.names], label: g.names.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0] });
+  });
+  storeLabel = {};
+  brands.forEach(b => b.names.forEach(([name]) => { storeLabel[name] = b.label; }));
+  const sold = {};                                      // branch id -> brands of its own menu
+  menuItems.forEach(i => { const n = brandPart(ownStoreName(i)); if (n && i.branchId) (sold[i.branchId] = sold[i.branchId] || new Set()).add(storeLabel[n] || n); });
+  branchStore = {};
+  branchDocs.forEach(b => {
+    const only = sold[b.storeId] && sold[b.storeId].size === 1 ? [...sold[b.storeId]][0] : '';
+    const n = knownBrand(b.name) || only || brandInBranch(b.name);
+    if (n) branchStore[b.storeId] = storeLabel[n] || n;
+  });
+}
+function productStoreOf(i) {
+  const own = brandPart(ownStoreName(i));
+  return own ? (storeLabel[own] || own) : (branchStore[i.branchId] || '');
+}
+// The chosen store: the item names it, and its branch does not belong to another one.
+function inProductStore(i) {
+  return productStore === 'all' ||
+    (productStoreOf(i) === productStore && (!branchStore[i.branchId] || branchStore[i.branchId] === productStore));
+}
+function inProductPlace(i) {
+  return inProductStore(i) && (!productBranches.size || productBranches.has(branchOf(i)));
+}
+// Ninja dishes learned from orders have no category ("From orders" in older rows): the type comes from the name.
+const DISH_TYPES = [                      // first match wins: "Shrimp Sauce" is a sauce, "Burger & Wings Combo" an offer
+  ['Add-on choices', /\(\d{6,}\)\s*$|^\d{6,}\s*\(/],
+  ['Sauces', /\bsauce|صوص/i],
+  ['Offers', /\b(offer|combo|meal|box|gatherings?)\b|عرض|كومبو|وجبة|بوكس|جمعات/i],
+  ['Beverages', /\b(pepsi|cola|coke|7 ?up|sprite|mirinda|miranda|fanta|mountain dew|citrus|water|juice)\b|بيبسي|كولا|ميرندا|فانتا|سبرايت|عصير/i],
+  ['Fries', /\bfries\b|بطاطس|فرايز/i],
+  ['Sandwiches', /\bsandwich|ساندويتش/i],
+  ['Burger', /\bburger\b|برجر/i],
+  ['Bites', /\bbites\b|بايتس/i],
+  ['Strips', /\bstrips\b|ستربس/i],
+  ['Wings', /\bwings\b|وينجز|وينغز/i],
+  ['Shrimp', /\bshrimp\b|شرمب/i],
+  ['Bao', /\bbao\b|باو/i],
+  ['Mac and Cheese', /\bmac (and|&) cheese\b/i],
+  ['Dessert', /\b(cake|cookies?|brownie)\b|كيك/i],
+];
+const productCategory = i => {
+  const own = String(i.category || '').trim();
+  if (own && own !== 'From orders') return own;
+  const type = i.store === 'ninja' && DISH_TYPES.find(([, words]) => words.test(i.name || ''));
+  return type ? type[0] : 'Other';
+};
+// Search ignores letter case, Arabic marks and the ways to write alef, taa marbuta and yaa.
+function plainText(t) {
+  return String(t || '').normalize('NFKD').replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670]/g, '').toLowerCase()
+    .replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+}
+const productText = new WeakMap();
+function productMatches(i, words) {
+  let t = productText.get(i);
+  if (t === undefined) productText.set(i, t = plainText(`${i.name || ''} ${productCategory(i)}`));
+  return words.every(w => t.includes(w));
+}
+function typedPrice(t) { const n = parseFloat(plainText(t).replace(/[,٫]/, '.')); return Number.isFinite(n) ? n : null; }
+function filteredProducts(list) {
+  const words = plainText(productQuery).split(/\s+/).filter(Boolean), min = typedPrice(productMin), max = typedPrice(productMax);
+  const price = i => Number(i.price) || 0;
+  const rows = list.filter(i => inProductPlace(i) && (productCat === 'all' || productCategory(i) === productCat) &&
+    (!productSale || mainPrice(i) > 0) && (min === null || price(i) >= min) && (max === null || price(i) <= max) &&
+    (!words.length || productMatches(i, words)));
+  const byName = new Intl.Collator('ar', { numeric: true }).compare;
+  if (productSort === 'name') rows.sort((a, b) => byName(a.name || '', b.name || ''));
+  if (productSort === 'low') rows.sort((a, b) => price(a) - price(b));
+  if (productSort === 'high') rows.sort((a, b) => price(b) - price(a));
+  return rows;
+}
+function buildProductFilter(bar) {
+  const was = bar.contains(document.activeElement) ? document.activeElement : null;   // a live refresh must not stop the typing
+  const caret = was && was.tagName === 'INPUT' && was.type !== 'checkbox' ? [was.selectionStart, was.selectionEnd] : null;
+  bar.innerHTML = '';
+  if (store === 'ninja' && ninjaProductsSubTab === 'addons') { bar.style.display = 'none'; return; }
+  const sort = a => [...new Set(a.filter(Boolean))].sort((x, y) => x.localeCompare(y, 'ar'));
+  const docs = branchDocs.filter(b => b.storeId !== 'unassigned' && (store === 'all' || b.platform === store));
+  const items = byPortal(branchProducts);
+  const stores = sort([...items.map(productStoreOf), ...docs.map(b => branchStore[b.storeId])]);
+  const branches = sort([...docs.filter(b => productStore === 'all' || branchStore[b.storeId] === productStore).map(b => b.name),
+                         ...items.filter(inProductStore).map(branchOf)]);
+  const cats = sort(items.filter(inProductPlace).map(productCategory));
+  if (productCat !== 'all' && loaded.has('products') && !cats.includes(productCat)) productCat = 'all';
+
+  const field = (label, ...parts) => { const f = el('div', 'pf-field'); f.append(el('span', 'pf-label', label), ...parts); return f; };
+  const typed = (id, type, hint, value, set, name = hint) => {
+    const i = el('input', 'pf-input'); i.id = id; i.type = type; i.value = value; i.placeholder = hint; i.dir = 'auto'; i.autocomplete = 'off';
+    i.setAttribute('aria-label', name);
+    i.oninput = () => { set(i.value); renderProducts(); };
+    return i;
+  };
+  const search = typed('pf-search', 'search', 'Search by item name or category', productQuery, v => { productQuery = v; });
+  const min = typed('pf-min', 'text', 'Min', productMin, v => { productMin = v; }, 'Lowest price');
+  const max = typed('pf-max', 'text', 'Max', productMax, v => { productMax = v; }, 'Highest price');
+  min.inputMode = max.inputMode = 'decimal';
+  const prices = el('div', 'pf-prices'); prices.append(min, max);
+  const order = el('select', 'pf-input'); order.id = 'pf-sort'; order.setAttribute('aria-label', 'Sort by');
+  [['', 'Default order'], ['name', 'Name: A to Z'], ['low', 'Price: low to high'], ['high', 'Price: high to low']].forEach(([v, t]) => order.appendChild(new Option(t, v)));
+  order.value = productSort;
+  order.onchange = () => { productSort = order.value; renderProducts(); };
+  const sale = el('label', 'pf-check'), box = el('input'); box.id = 'pf-sale'; box.type = 'checkbox'; box.checked = productSale;
+  box.onchange = () => { productSale = box.checked; renderProducts(); };
+  sale.append(box, el('span', '', 'Discounted only'));
+
+  const fields = el('div', 'pf-fields');
+  fields.append(
+    field('Restaurant', dropdown('rest', 'All restaurants', 'Search restaurants', productStore, stores, 'No stores in the collected data yet.',
+      v => { clearProductPlace(); productStore = v; render(); })),
+    field('Branch', branchMulti(branches, { chosen: productBranches, needOne: true, text: {
+      count: (n, all) => n === all ? 'All branches' : `${n} of ${all} branches`, search: 'Search branches', all: 'All', showAll: 'All branches',
+      confirm: n => `Show ${n} ${n === 1 ? 'branch' : 'branches'}` } })),
+    field('Category', dropdown('cat', 'All categories', 'Search categories', productCat, cats, 'No categories yet.',
+      v => { productCat = v; render(); })),
+    field('Price (SAR)', prices), field('Sort by', order));
+  const top = el('div', 'pf-top'); top.append(search, sale);
+  bar.append(top, fields);
+  const now = was && was.id && document.getElementById(was.id);
+  if (now) { now.focus({ preventScroll: true }); if (caret) now.setSelectionRange(...caret); }
+}
+// What is filtered now, above the table: one button per filter that removes it.
+function productChips() {
+  const on = [];
+  if (productQuery.trim()) on.push([`“${productQuery.trim()}”`, () => { productQuery = ''; }]);
+  if (productStore !== 'all') on.push([productStore, () => { productStore = 'all'; }]);
+  if (productBranches.size) on.push([productBranches.size === 1 ? [...productBranches][0] : `${productBranches.size} branches chosen`, () => productBranches.clear()]);
+  if (productCat !== 'all') on.push([productCat, () => { productCat = 'all'; }]);
+  if (typedPrice(productMin) !== null) on.push([`From ${typedPrice(productMin)} SAR`, () => { productMin = ''; }]);
+  if (typedPrice(productMax) !== null) on.push([`Up to ${typedPrice(productMax)} SAR`, () => { productMax = ''; }]);
+  if (productSale) on.push(['Discounted only', () => { productSale = false; }]);
+  const chips = on.map(([label, off]) => {
+    const b = el('button', 'pf-chip'), t = el('span', '', label); t.dir = 'auto'; b.type = 'button'; b.title = 'Remove this filter';
+    b.append(t, el('span', 'pf-x', '×')); b.onclick = () => { off(); render(); };
+    return b;
+  });
+  if (chips.length) {
+    const all = el('button', 'pf-clear', 'Clear all filters'); all.type = 'button';
+    all.onclick = () => { clearProductFilters(); render(); }; chips.push(all);
+  }
+  return chips;
 }
 function visibleOrders() { return byStore(orders); }
 function card(label, value, sub) {
@@ -1857,6 +2129,7 @@ function render() {
   const sf = document.getElementById('store-filter');
   if (sf) sf.style.display = (view === 'register' || view === 'home' || EXEC_VIEWS.includes(view)) ? 'none' : '';
   buildRestAlias();
+  if (view === 'products') buildProductStores();
   buildPlaceFilter();
   updateBadges();
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('show', v.id === 'view-' + view));
@@ -1880,134 +2153,53 @@ function renderProducts() {
   const box = document.getElementById('view-products');
   if (!box) return;
   box.innerHTML = '';
-
-  const allProds = typeof branchProducts !== 'undefined' ? branchProducts : [];
-  const curStore = typeof store !== 'undefined' ? store : 'all';
-  const curBranch = typeof branchFilter !== 'undefined' ? branchFilter : 'all';
-  const setCount = typeof branchSet !== 'undefined' && branchSet ? branchSet.size : 0;
-  const lastErr = typeof lastFirestoreError !== 'undefined' && lastFirestoreError ? lastFirestoreError : '';
-
-  const info = el(
-    'div',
-    'muted',
-    `Products loaded: ${allProds.length} | Store: ${curStore} | Branch: ${curBranch} | Picked branches: ${setCount}` +
-      (lastErr ? ` | Error: ${lastErr}` : '')
-  );
-  info.style.marginBottom = '10px';
-  box.appendChild(info);
-
-  const isNinja = String(curStore || '').toLowerCase() === 'ninja';
-  if (isNinja && typeof renderNinjaProductsTabsHtml === 'function') {
-    const tabWrap = document.createElement('div');
-    tabWrap.innerHTML = renderNinjaProductsTabsHtml(
-      typeof ninjaProductsSubTab !== 'undefined' ? ninjaProductsSubTab : 'products'
-    );
+  if (store === 'ninja') {
+    const tabWrap = el('div');
+    tabWrap.innerHTML = renderNinjaProductsTabsHtml(ninjaProductsSubTab);
     box.appendChild(tabWrap);
-    if (typeof mountNinjaProductsSubTabs === 'function') {
-      mountNinjaProductsSubTabs(tabWrap, () => renderProducts());
-    }
-    if (typeof ninjaProductsSubTab !== 'undefined' && ninjaProductsSubTab === 'addons') {
-      const addonBox = document.createElement('div');
-      addonBox.innerHTML = typeof renderNinjaAddonsTableHtml === 'function'
-        ? renderNinjaAddonsTableHtml(typeof ninjaAddonsCache !== 'undefined' ? ninjaAddonsCache : [])
-        : '';
+    mountNinjaProductsSubTabs(tabWrap, render);
+    if (ninjaProductsSubTab === 'addons') {
+      const addonBox = el('div');
+      addonBox.innerHTML = renderNinjaAddonsTableHtml(ninjaAddonsCache);
       box.appendChild(addonBox);
-      if (typeof loadNinjaAddonsDoc === 'function' && typeof ninjaAddonsLoaded !== 'undefined' && !ninjaAddonsLoaded) {
-        loadNinjaAddonsDoc().then(() => {
-          if (String(store || '').toLowerCase() === 'ninja' && ninjaProductsSubTab === 'addons') {
-            renderProducts();
-          }
-        });
-      }
+      if (!ninjaAddonsLoaded && !ninjaAddonsFailed) loadNinjaAddonsDoc().then(() => {
+        if (view === 'products' && store === 'ninja' && ninjaProductsSubTab === 'addons') renderProducts();
+      });
       return;
     }
   }
-
-  if (!allProds.length) {
-    box.appendChild(
-      el('p', 'muted', 'No branch products loaded yet. Check Firestore rules/index or ensure products/current exists.')
-    );
-    return;
+  const say = text => box.appendChild(el('p', 'muted', text));
+  const inPortal = byPortal(branchProducts), rows = filteredProducts(inPortal);
+  if (!inPortal.length) {
+    if (loadFailed.has('products')) return say('Could not load the products. Check your connection and permissions.');
+    if (!loaded.has('products')) return say('Loading products…');
+    return say(store === 'all' ? 'No products have been collected yet.' : `No products have been collected for ${STORE_NAMES[store] || store} yet.`);
   }
+  const head = el('div', 'pf-head');
+  head.append(el('span', 'pf-count', rows.length === inPortal.length ? `${rows.length} products` : `${rows.length} of ${inPortal.length} products`), ...productChips());
+  box.appendChild(head);
+  if (!rows.length) return say('No products match these filters.');
 
-  const baseList = typeof byPortal === 'function' ? byPortal(allProds) : allProds;
-
-  const rows = baseList.filter(item => {
-    if (curStore && curStore !== 'all') {
-      const s = String(item.store || item.portalId || '').toLowerCase();
-      if (s && s !== String(curStore).toLowerCase()) return false;
-    }
-    if (typeof restFilter !== 'undefined' && restFilter && restFilter !== 'all') {
-      const rName = typeof restOf === 'function' ? restOf(item) : (item.restaurant || '');
-      if (rName !== restFilter) return false;
-    }
-    if (typeof branchSet !== 'undefined' && branchSet && branchSet.size > 0) {
-      const bId = String(item.branchId || item.storeId || '').trim();
-      const matched = (typeof branchMatch === 'function' ? branchMatch(item) : true) || (bId && branchSet.has(bId));
-      if (!matched) return false;
-    }
-    if (curBranch && curBranch !== 'all') {
-      if (typeof inBranch === 'function') {
-        if (!inBranch(item)) return false;
-      } else {
-        const bName = String((typeof branchOf === 'function' && branchOf(item)) || item.branch || '').trim();
-        const bId = String(item.branchId || item.storeId || '').trim();
-        if (bName !== String(curBranch) && bId !== String(curBranch)) return false;
-      }
-    }
-    return true;
-  });
-
-  if (!rows.length) {
-    const storeCounts = allProds.reduce((m, x) => {
-      const k = String(x.store || x.portalId || '(none)').toLowerCase();
-      m[k] = (m[k] || 0) + 1;
-      return m;
-    }, {});
-    const breakdown = Object.entries(storeCounts).map(([k, v]) => `${k}: ${v}`).join(', ');
-    box.appendChild(el(
-      'p',
-      'muted',
-      `Items exist in branchProducts (${breakdown}), but current filters hid all of them.`
-    ));
-    return;
-  }
-  const table = el('table', 'orders');
-  const thead = el('thead');
-  const hr = el('tr');
-  ['Item', 'Store', 'Branch', 'Category', 'Main price', 'Price'].forEach((h, idx) => {
-    hr.appendChild(el('th', idx >= 4 ? 'r' : '', h));
-  });
-  thead.appendChild(hr);
-  table.appendChild(thead);
-
-  const tbody = el('tbody');
-  rows.forEach(item => {
-    const tr = el('tr');
-    const cur = Number(item.price) || 0;
-    const orig = Number(item.original) || 0;
-    const mp = typeof mainPrice === 'function'
-      ? mainPrice(item)
-      : (orig > 0 && orig - cur > 0.004 ? orig : 0);
-
+  const table = el('table', 'orders'), thead = el('thead'), hr = el('tr'), tbody = el('tbody');
+  ['Item', 'Delivery app', 'Branch', 'Category', 'Main price', 'Price'].forEach((h, i) => hr.appendChild(el('th', i >= 4 ? 'r' : '', h)));
+  thead.appendChild(hr); table.append(thead, tbody); box.appendChild(table);
+  box.appendChild(paged('products', JSON.stringify([store, productStore, [...productBranches], productCat, productQuery, productMin, productMax, productSale, productSort]), rows, tbody, item => {
+    const tr = el('tr'), mp = mainPrice(item);
     tr.append(
-      el('td', '', item.name || item.title || '-'),
-      el('td', '', (typeof STORE_NAMES !== 'undefined' && STORE_NAMES[item.store]) || item.store || 'keeta'),
-      el('td', 'branch', (typeof branchOf === 'function' && branchOf(item)) || item.branch || item.branchId || '-'),
-      el('td', '', item.category || '-'),
+      el('td', '', item.name || '-'),
+      el('td', '', STORE_NAMES[item.store] || item.store),
+      el('td', 'branch', branchOf(item) || item.branchId || '-'),
+      el('td', '', productCategory(item)),
       el('td', 'r was', mp ? sar(mp) : ''),
-      el('td', 'r', sar(cur))
-    );
-    tbody.appendChild(tr);
-  });
-
-  table.appendChild(tbody);
-  box.appendChild(table);
+      el('td', 'r', sar(Number(item.price) || 0)));
+    return tr;
+  }));
 }
 document.querySelectorAll('#store-filter button').forEach(b => b.onclick = () => {
   store = b.dataset.store;
   menuCat = 'All';
   restFilter = 'all'; branchFilter = 'all'; branchSet.clear();
+  clearProductPlace();
   try { localStorage.setItem('hubRest', 'all'); localStorage.setItem('hubBranch', 'all'); } catch (e) {}
   try { localStorage.setItem('hubStore', store); } catch (e) {}
   render();
@@ -2139,6 +2331,10 @@ const GROUPED = ['orders', 'refunds', 'products', 'menu'];
 const NESTED_PLATFORMS = ['keeta', 'jahez'];
 let myUser = null, branchDocs = [], BRANCH_NAME = {};
 let flatMenu = [], branchProducts = [];
+// route() draws the page while this file is still loading, so everything a view reads must be declared above it.
+let ninjaProductsSubTab = 'products';   // 'products' | 'addons'
+let ninjaAddonsCache = [], ninjaAddonsLoaded = false, ninjaAddonsFailed = false;
+const loaded = new Set(), loadFailed = new Set();   // names of the live collections
 
 const inferPortalFromPath = p => {
   const m = String(p || '').match(/^portals\/([^/]+)\//);
@@ -2175,17 +2371,16 @@ function groupQueries(name) {
 }
 function sub(name, fn) {
   const toRow = d => ({ ...d.data(), __id: d.id, __path: d.ref.path });
+  const failed = err => { console.error('Firestore', name, err.message); loadFailed.add(name); refreshSoon(); };
   if (!GROUPED.includes(name)) {
     unsubs.push(onSnapshot(collection(db, name),
-      snap => { fn(snap.docs.map(toRow)); refreshSoon(); },
-      err => console.error('Firestore', name, err.message)));
+      snap => { loaded.add(name); fn(snap.docs.map(toRow)); refreshSoon(); }, failed));
     return;
   }
   const qs = groupQueries(name), parts = new Map();
   qs.forEach((q, i) => unsubs.push(onSnapshot(q,
-    snap => { parts.set(i, snap.docs.filter(keepDoc).map(toRow)); fn([...parts.values()].flat()); refreshSoon(); },
-    err => console.error('Firestore', name, err.message))));
-  if (!qs.length) fn([]);
+    snap => { parts.set(i, snap.docs.filter(keepDoc).map(toRow)); loaded.add(name); fn([...parts.values()].flat()); refreshSoon(); }, failed)));
+  if (!qs.length) { loaded.add(name); fn([]); }
 }
 function rebuildMenu() {
   const moved = new Set(branchProducts.map(i => String(i.store || '').toLowerCase()).filter(Boolean));
@@ -2224,6 +2419,7 @@ function startLive() {
       store: st,
       branch: resolvedBranch,
       branchId: itemBranchId,
+      ownStore: String(i.restaurant || '').trim(),       // as the portal wrote it (Products page)
       restaurant: String(i.restaurant || resolvedBranch || '').replace(/\s*[(（][^()（）]*[)）]\s*$/, '').trim()
     };
   };
@@ -2260,7 +2456,7 @@ function startLive() {
       if (s === 'keeta') sections = m;
     });
 }
-function stopLive() { unsubs.forEach(u => u()); unsubs = []; }
+function stopLive() { unsubs.forEach(u => u()); unsubs = []; loaded.clear(); loadFailed.clear(); }
 
 // ---------- login screen ----------
 // ---------- logout button ----------
@@ -2654,9 +2850,6 @@ window.renderExecView = view => {
   if (view === 'analysis') { const b = document.getElementById('view-analysis'); if (b && !b.querySelector('input[type=file]:focus')) renderItems(b); }
 };
 
-let ninjaProductsSubTab = "products"; // "products" | "addons"
-let ninjaAddonsCache = [];
-let ninjaAddonsLoaded = false;
 
 function escapeHubHtml(value) {
   return String(value ?? "")
@@ -2678,10 +2871,10 @@ async function loadNinjaAddonsDoc() {
         ? data.addons
         : [];
     ninjaAddonsCache = rawItems;
-    ninjaAddonsLoaded = true;
+    ninjaAddonsLoaded = true; ninjaAddonsFailed = false;
   } catch (err) {
     console.warn("ninja addons read failed:", err);
-    ninjaAddonsCache = [];
+    ninjaAddonsCache = []; ninjaAddonsFailed = true;
   }
   return ninjaAddonsCache;
 }
@@ -2712,7 +2905,8 @@ function renderNinjaAddonsTableHtml(addons) {
   if (!Array.isArray(addons) || addons.length === 0) {
     return `
       <div class="hub-empty-state" style="padding:16px;opacity:0.8;">
-        No Ninja add-ons synced yet (<code>portals/ninja/addons/current</code> is empty).
+        ${ninjaAddonsFailed ? 'Could not load the add-ons. Check your connection and permissions.'
+          : ninjaAddonsLoaded ? 'No add-ons have been collected for Ninja yet.' : 'Loading add-ons…'}
       </div>
     `;
   }

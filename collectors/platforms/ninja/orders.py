@@ -3,31 +3,20 @@ from collectors.platforms.ninja.config import SNAP
 import os, re, json, time, requests
 from playwright.sync_api import sync_playwright
 import hashlib
-from collectors.common.store import post, db
+from collectors.common.store import norm_name, portal_ref, post
 from collectors.common.recent import recent
-from collectors.common.settings import PORTAL_ID
 
 from collectors.platforms.ninja.config import DETAILS_FILE, DETAIL_COLS, DISHES_FILE, MAX_NEW_DETAILS, ORDER_PAGE, STORE, dishes, urls
 from collectors.platforms.ninja.core import _save, discover, fees_from_lines, go, goto, page_lines, read_tables, save_debug, to_float, wait_rows
 from collectors.platforms.ninja.state import detail_tries, order_details
 
 
-def _saved_branch_names():
-    try:
-        col = db.collection("portals").document(PORTAL_ID).collection("branches")
-        return [
-            (d.to_dict() or {}).get("name", "")
-            for d in col.stream()
-            if d.id != "unassigned" and (d.to_dict() or {}).get("name")
-        ]
-    except Exception as e:
-        print("  _saved_branch_names error:", str(e)[:100])
-        return []
-
-
 def restaurant_of(branch):
     """'Burger Diwany - Jeddah - Al Murjan (Cloud Inside Beefo)' -> 'Burger Diwany'"""
-    return re.split(r"\s+[-–]\s+", branch or "")[0].strip()
+    return re.split(r"\s+[-–]\s*", branch or "")[0].strip()
+
+
+OPTION_LINE_RE = re.compile(r"\(\d{6,}\)\s*$|^\d{6,}\s*\(")    # "Sauce - الصوص (7785657)": an add-on group, not a dish
 
 
 def learn_dishes(detail, restaurant=""):
@@ -38,6 +27,8 @@ def learn_dishes(detail, restaurant=""):
     for it in detail.get("items", []):
         if not 1 <= int(it.get("qty") or 1) <= 500 or not it.get("name"):
             continue                      # an ID read as a quantity: not a dish
+        if OPTION_LINE_RE.search(it["name"]):
+            continue
         if (it.get("price") or 0) <= 0:
             continue
         key = f"{rest}|{it['name']}"
@@ -55,33 +46,28 @@ def learn_dishes(detail, restaurant=""):
 
 
 def post_menu_from_dishes():
-    raw_items = [
-        {
-            "name": d["name"],
-            "category": "From orders",
-            "price": d["price"],
-            "original": None,
-            "discount": None,
-            "available": None,
-            "restaurant": d["restaurant"],
-            "branch": (d["branches"][0] if d.get("branches") else ""),
-            "branches": d["branches"],
-            "tag": "",
-        }
-        for d in dishes.values()
-        if (d.get("price") or 0) > 0
-    ]
-    if not raw_items:
+    """Stand-in until the real menu was read once: every dish goes only to the branches that sold it.
+    Order pages do not name a category, so it stays empty and the Products page works the type out from the name."""
+    try:
+        saved = {norm_name(d.to_dict().get("name")): (d.id, d.to_dict().get("name"))
+                 for d in portal_ref().collection("branches").stream()
+                 if d.id != "unassigned" and (d.to_dict() or {}).get("name")}
+    except Exception as e:
+        print("  menu from orders: branches not read -", str(e)[:100])
         return
-    branches = _saved_branch_names()
-    if branches:
-        for bname in branches:
-            tagged = [{**it, "branch": bname} for it in raw_items]
-            post("/api/menu", {"store": STORE, "items": tagged})
-        print(f"  menu: {len(raw_items)} dishes posted to {len(branches)} branch(es)")
-    else:
-        post("/api/menu", {"store": STORE, "items": raw_items})
-        print(f"  menu: {len(raw_items)} dishes (from orders)")
+    by_branch = {}
+    for d in dishes.values():
+        for bname in d["branches"]:
+            if norm_name(bname) in saved:
+                by_branch.setdefault(saved[norm_name(bname)], []).append({
+                    # the id earlier versions gave the same dish, so its row is corrected and not added a second time
+                    "id": f"{saved[norm_name(bname)][0]}_From orders_{d['name']}",
+                    "name": d["name"], "category": "", "price": d["price"], "original": None,
+                    "discount": None, "available": None, "restaurant": d["restaurant"], "tag": ""})
+    for (sid, bname), items in by_branch.items():
+        post("/api/products", {"store": STORE, "storeId": sid, "branch": bname,
+                               "items": [{**it, "branch": bname} for it in items]})
+    print(f"  menu from orders: {sum(map(len, by_branch.values()))} dishes in {len(by_branch)} branch(es)")
 
 
 def label_value(lines, labels):
