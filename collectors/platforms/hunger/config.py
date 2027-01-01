@@ -19,6 +19,9 @@ BASE = "https://partner-app.hungerstation.com/"
 DEFAULT_VENDOR_ID = os.environ.get("HUNGERSTATION_VENDOR_ID", "200748")
 DEFAULT_CATALOG_ID = os.environ.get("HUNGERSTATION_CATALOG_ID", "112088")
 
+# Extra store numbers (comma separated), for stores the menu reader does not find by itself.
+VENDOR_IDS = [v.strip() for v in os.environ.get("HUNGERSTATION_VENDOR_IDS", DEFAULT_VENDOR_ID).split(",") if v.strip()]
+
 MENU_URL = os.environ.get(
     "HUNGERSTATION_MENU_URL",
     f"{BASE}menu-management-v2?vendor=HS_SA%3B{DEFAULT_VENDOR_ID}&activeMenuId={DEFAULT_CATALOG_ID}",

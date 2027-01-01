@@ -146,7 +146,7 @@ ORDER_PAGE = "https://restaurant-portal.ananinja.com/restaurants/orders/{id}"
 
 MAX_NEW_DETAILS = 6                 # order pages opened per round
 
-MENU_FROM_ORDERS = True             # Ninja has no menu page: its dishes come from the order pages
+MENU_FROM_ORDERS = True             # the menu pages are not read as sections: collect_menus() uses the portal's API
 
 DETAILS_FILE = os.path.join(SNAP, "order_details.json")
 
@@ -384,4 +384,7 @@ CDP_URL = os.environ.get("HUB_CHROME", "http://127.0.0.1:9222")
 REQUIRE_HUB = os.environ.get("HUB_CHROME_REQUIRED") == "1"
 
 PRODUCTS_URL = os.environ.get("NINJA_PRODUCTS_URL", "https://restaurant-portal.ananinja.com/restaurants/products")
-ADDONS_URL = os.environ.get("NINJA_ADDONS_URL", "https://restaurant-portal.ananinja.com/restaurants/addons")
+
+MENU_EVERY = 3600           # menus change rarely; a failed read is tried again with the next sections
+
+MENU_READ_FILE = os.path.join(SNAP, "menu_read.json")   # exists once the real menu was saved: dishes from orders are then no longer added

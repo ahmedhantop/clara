@@ -258,6 +258,8 @@ def _post_nested(path, data):
 
     elif path == "/api/overview":
         ref = portal_ref().collection("overview").document("current")
+    elif path == f"/api/{settings.PLATFORM}/addons":
+        ref = portal_ref().collection("addons").document("current")        # the Add-ons tab reads this document
     else:
         return
 
